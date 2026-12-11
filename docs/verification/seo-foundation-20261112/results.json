@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "width": 320,
+      "path": "/",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "path": "/kontakt",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "path": "/dostavka",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "path": "/about",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "path": "/impressum",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "path": "/instagram",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "path": "/kontakt",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "path": "/dostavka",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "path": "/about",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "path": "/impressum",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "path": "/instagram",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "path": "/kontakt",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "path": "/dostavka",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "path": "/about",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "path": "/impressum",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 1440,
+      "path": "/instagram",
+      "overflow": false,
+      "pageErrors": []
+    }
+  ],
+  "frameworkAndDataBoundariesMocked": true,
+  "realPageComponentsAndProjectCss": true,
+  "productionWrites": false
+}

@@ -1,0 +1,19 @@
+{
+  "route":"/links",
+  "config":"src/config/links.ts",
+  "tests":{"passed":4,"failed":0,"skipped":0},
+  "typecheck":"passed",
+  "eslint":"passed",
+  "productionBuild":"passed",
+  "httpChecks":{"mobileUserAgent":200,"shareBotUserAgent":200,"serverRenderedLinks":true,"canonicalAndOpenGraph":true,"shareImage":200},
+  "browser":{"widths":[320,390,1280],"horizontalOverflow":false,"minimumLinkHeightPx":78,"skipLinkAndKeyboardFocus":"passed","consoleErrors":0,"actualInstagramDeviceTested":false},
+  "newDependencies":0,
+  "newPageClientComponents":0,
+  "productionDataChanged":false,
+  "realMessagesOrEmailsSent":false,
+  "deployment":"published at https://galerie.apps.dadakaev.tech/links via PR52 / 2e674355; see release.json",
+  "screenshotsStage":"Initial visual baseline, before the user supplied WhatsApp contacts",
+  "sourceManifestStage":"Initial built snapshot at08a3d365, before the WhatsApp configuration follow-up",
+  "whatsappContacts":{"austria":"https://wa.me/436781228875","almatyCamilla":"https://wa.me/77051785535","source":"User screenshot; local Kazakhstan number prefixed with +7","messagesSent":false},
+  "placeholders":{"miniApp":"configured URL, disabled","tiktok":"empty URL, disabled","phone":"empty URL, disabled","location":"empty URL, disabled"}
+}

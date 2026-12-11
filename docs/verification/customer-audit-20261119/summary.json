@@ -1,0 +1,74 @@
+{
+  "project": "Galerie du Temps",
+  "branch": "audit/telegram-customer-20261119",
+  "baseCommit": "7e198a13",
+  "verifiedAtUtc": "2026-11-19T15:29:13.869Z",
+  "sourceManifestMatched": true,
+  "fullTests": {
+    "files": 216,
+    "total": 1494,
+    "passed": 1494,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checks": {
+    "tests": 0,
+    "typecheck": 0,
+    "lint": 0,
+    "dependencyAudit": 0,
+    "build": 0
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 4
+  },
+  "productionDependencyAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "versions": {
+    "next": "16.4.6",
+    "next-auth": "5.0.0-beta.32",
+    "@auth/core": "0.41.3",
+    "sharp": "0.35.5",
+    "@sentry/nextjs": "10.78.0"
+  },
+  "browser": {
+    "passed": 11,
+    "engine": "Installed Chrome; production build; synthetic Telegram SDK/identities; isolated PostgreSQL with TLS",
+    "scenarios": [
+      "Registration through actual profile UI creates a customer session",
+      "Product → save favourite → wishlist works with real API and isolated PostgreSQL",
+      "Favourite → cart synchronizes to the Telegram customer; absent payment provider fails safely",
+      "Same Telegram identity on a second browser retains favourites at 320px dark",
+      "Another Telegram customer cannot read the first customer’s favourites",
+      "A different website login in the same browser cannot replace the Telegram customer’s cart",
+      "Cross-site wishlist writes, forged Telegram identity and malformed auth requests are rejected",
+      "Missing email provider shows a real failure and does not attach the proposed email",
+      "Logged-out email confirmation page is reachable without losing its token",
+      "Contact form saves a real normalized image; customer access cannot read the private photo endpoint",
+      "Unlinking Telegram immediately revokes an existing unexpired client session"
+    ]
+  },
+  "migrations": {
+    "new": "130_customer_pending_email.sql",
+    "productionApplied": false,
+    "customsPr49NumberConflict": "Renumber the unpublished customs migration before its later integration"
+  },
+  "production": {
+    "changed": false,
+    "baseline": "c22eeda928b8bdf5ed5ca5ebc9bd55020911c655",
+    "realEmailsSent": false,
+    "realBotMessagesSent": false,
+    "paymentsMade": false
+  },
+  "remainingReleaseGates": [
+    "Explicit main/Coolify authorization",
+    "Controlled backup/migration/deployment",
+    "Native customer Telegram login and real email receipt after release"
+  ]
+}

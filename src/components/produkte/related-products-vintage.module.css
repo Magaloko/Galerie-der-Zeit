@@ -1,0 +1,263 @@
+.section {
+  background-color: #F7F3EB;
+  padding: 20px 14px 96px;
+  color: #2C2A24;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 36px 40px 80px;
+  }
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9E6240;
+  margin-bottom: 6px;
+}
+
+.eyebrowScroll {
+  width: 28px;
+  height: 9px;
+  flex-shrink: 0;
+}
+
+.eyebrowScrollFlipped {
+  transform: scaleX(-1);
+}
+
+.title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(28px, 6vw, 36px);
+  font-weight: 600;
+  line-height: 1.12;
+  color: #2C2A24;
+  margin: 0;
+}
+
+/* 2-Column Mobile Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 14px 12px;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Vintage Framed Card */
+.card {
+  position: relative;
+  background: #FBF8F1;
+  border: 1.5px solid #B69B66;
+  border-radius: 6px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 14px rgba(62, 52, 34, 0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(62, 52, 34, 0.11);
+}
+
+/* Baroque Corner Ornaments */
+.corner {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.cornerTopLeft { top: 2px; left: 2px; }
+.cornerTopRight { top: 2px; right: 2px; transform: scaleX(-1); }
+.cornerBottomLeft { bottom: 2px; left: 2px; transform: scaleY(-1); }
+.cornerBottomRight { bottom: 2px; right: 2px; transform: scale(-1, -1); }
+
+.inner {
+  position: relative;
+  border: 1px solid #C8B182;
+  border-radius: 4px;
+  padding: 14px 8px 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Top Category Pill */
+.badge {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #FBF8F1;
+  border: 1px solid #C8B182;
+  border-radius: 999px;
+  padding: 2px 6px;
+  font-size: 7px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #5C533D;
+  white-space: nowrap;
+  max-width: 92%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 4;
+}
+
+/* Inner Picture Frame */
+.photo {
+  position: relative;
+  aspect-ratio: 4 / 4.4;
+  border: 2px solid #9E8350;
+  outline: 1px solid #D8C59E;
+  outline-offset: -4px;
+  background: #EAE3D5;
+  overflow: hidden;
+  margin-bottom: 10px;
+  box-shadow: inset 0 0 10px rgba(44, 42, 36, 0.2);
+}
+
+.photoLink {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.photo img {
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Subtle Heart Button */
+.favBtn {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(251, 248, 241, 0.9);
+  border: 1px solid #C8B182;
+  color: #6E5A34;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+  z-index: 3;
+  transition: transform 0.15s ease, background-color 0.18s ease;
+}
+
+.favBtn:hover {
+  background: #FBF8F1;
+  transform: scale(1.05);
+}
+
+.favBtnActive svg {
+  fill: #9E6240;
+  stroke: #9E6240;
+}
+
+/* Card Body & Bottom Alignment */
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+}
+
+.cardTitle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.cardTitle a {
+  color: #2C2A24;
+  text-decoration: none;
+}
+
+.divider {
+  width: 96px;
+  height: 12px;
+  margin: 2px 0 6px;
+  flex-shrink: 0;
+}
+
+.footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.location {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-size: 12.5px;
+  color: #4A463D;
+}
+
+.price {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1E1D1A;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.soldLabel {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8C7343;
+}

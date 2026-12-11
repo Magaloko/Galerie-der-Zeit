@@ -1,0 +1,11 @@
+{
+  "defaultFollowsTelegram": true,
+  "manualOverridesTelegram": true,
+  "reloadPersistence": true,
+  "secondTabSynchronization": true,
+  "automaticThemeUpdates": true,
+  "blockedStorageSessionFallback": true,
+  "keyboardActivation": true,
+  "minTouchTarget44px": true,
+  "pageErrors": []
+}

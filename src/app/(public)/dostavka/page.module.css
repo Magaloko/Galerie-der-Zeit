@@ -1,0 +1,252 @@
+.page {
+  --paper: #f7f1e8;
+  --card: #fffaf3;
+  --ink: #302221;
+  --muted: #57463f;
+  --accent: #783c31;
+  --stroke: #d7c6b6;
+  --wine: #3c2326;
+  --cream: #fff4e2;
+  --gold: #efc693;
+
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.page :is(h1, h2, h3) {
+  color: inherit;
+  font-weight: 600;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.page a {
+  text-underline-offset: .23em;
+}
+
+.page :focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.hero {
+  background: var(--wine);
+  color: var(--cream);
+}
+
+.heroInner,
+.content {
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 5vw, 4rem);
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3.5rem);
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.hero :focus-visible {
+  outline-color: var(--gold);
+}
+
+.eyebrow {
+  margin-bottom: 1rem;
+  color: var(--gold);
+  font-size: .8125rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(2.625rem, 6.7vw, 5.5rem);
+  line-height: 1;
+}
+
+.intro {
+  max-width: 37ch;
+  margin-top: 1.5rem;
+  color: #f1dfd2;
+  font-size: clamp(1rem, 1.65vw, 1.125rem);
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.primary,
+.heroLink,
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  max-width: 100%;
+  font-weight: 700;
+}
+
+.page a svg {
+  flex-shrink: 0;
+}
+
+.primary {
+  padding: .65rem 1rem;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  background: var(--gold);
+  color: var(--wine);
+}
+
+.primary:hover {
+  background: var(--cream);
+}
+
+.heroLink {
+  color: var(--cream);
+  text-decoration: underline;
+}
+
+.heroLink:hover {
+  color: var(--gold);
+}
+
+.illustration {
+  display: block;
+  width: 100%;
+  max-width: 31rem;
+  justify-self: center;
+  color: var(--gold);
+}
+
+.content {
+  display: grid;
+  gap: clamp(1.25rem, 3vw, 2rem);
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.order h2 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  scroll-margin-top: 7rem;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.steps li {
+  border-top: 1px solid var(--stroke);
+  padding-top: 1rem;
+}
+
+.stepNumber {
+  display: block;
+  margin-bottom: .6rem;
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+.steps h3 {
+  margin-bottom: .5rem;
+  font-size: 1.45rem;
+}
+
+.content p {
+  color: var(--muted);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+  margin-top: .75rem;
+}
+
+.card,
+.sourcing {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--stroke);
+  border-radius: .35rem;
+  background: var(--card);
+}
+
+.sourcing {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #f1e3d3;
+}
+
+.card .icon {
+  margin-bottom: .75rem;
+}
+
+.icon {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.card h2,
+.sourcing h2 {
+  margin-bottom: .6rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.content p + p {
+  margin-top: .6rem;
+}
+
+.content a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.content a:hover {
+  color: var(--ink);
+}
+
+.textLink {
+  margin-top: .5rem;
+}
+
+@media (max-width: 46rem) {
+  .heroInner,
+  .steps,
+  .details {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .heroInner {
+    gap: 1.25rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .illustration {
+    max-width: 24rem;
+  }
+
+  .sourcing {
+    flex-direction: column;
+    gap: .75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.page) {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,668 @@
+[
+  {
+    "width": 320,
+    "theme": "dark",
+    "overflow": false,
+    "titles": [
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      }
+    ],
+    "prices": [
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 12,
+        "weight": "400",
+        "original": true,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "theme": "light",
+    "overflow": false,
+    "titles": [
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      }
+    ],
+    "prices": [
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 12,
+        "weight": "400",
+        "original": true,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "titles": [
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      }
+    ],
+    "prices": [
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 12,
+        "weight": "400",
+        "original": true,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "titles": [
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      }
+    ],
+    "prices": [
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 12,
+        "weight": "400",
+        "original": true,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "width": 590,
+    "theme": "dark",
+    "overflow": false,
+    "titles": [
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      }
+    ],
+    "prices": [
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 12,
+        "weight": "400",
+        "original": true,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "width": 590,
+    "theme": "light",
+    "overflow": false,
+    "titles": [
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      },
+      {
+        "font": "Arial, sans-serif",
+        "size": 15,
+        "weight": "600",
+        "overflow": false
+      }
+    ],
+    "prices": [
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      },
+      {
+        "size": 12,
+        "weight": "400",
+        "original": true,
+        "overflow": false
+      },
+      {
+        "size": 16,
+        "weight": "700",
+        "original": false,
+        "overflow": false
+      }
+    ]
+  }
+]

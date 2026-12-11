@@ -1,0 +1,111 @@
+.page { --cookie-banner-bottom: 0px; }
+.home { background: var(--color-bone); color: var(--color-ink); font-family: var(--font-sans); min-height: 100svh; display: flex; flex-direction: column; }
+.home * { box-sizing: border-box; }
+.header { position: relative; z-index: 40; background: #FFFFFF; border-bottom: 1px solid #ECE6DA; }
+.headerInner, .main, .footer { width: min(100%, 1200px); margin-inline: auto; padding-inline: 22px; }
+.headerInner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 21px 17px; }
+.brand { min-width: 0; color: var(--color-ink); font: 400 25px/1.15 var(--font-serif); letter-spacing: -.6px; text-decoration: none; }
+.brand small { display: block; margin-top: 6px; font: 400 10px/1.5 var(--font-sans); letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-ink-soft); }
+.menu { position: relative; flex: 0 0 auto; }
+.menuToggle { width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 0; padding: 6px; color: #1E1D1A; cursor: pointer; }
+.iconClose { display: none; }
+.menuToggle[aria-expanded="true"] .iconBurger { display: none; }
+.menuToggle[aria-expanded="true"] .iconClose { display: block; }
+.vintageDropdown { position: absolute; inset-inline-end: 0; top: calc(100% + 12px); width: min(272px, calc(100vw - 24px)); background: #FBF8F1; border: 1px solid #C8B182; border-radius: 4px; padding: 5px; box-shadow: 0 14px 36px rgba(24, 22, 18, 0.24); opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(-6px); transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s; z-index: 60; }
+.vintageDropdownOpen { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
+.menuInner { position: relative; border: 1px solid #B69B66; padding: 20px 18px 22px; }
+.menuCorner { position: absolute; width: 24px; height: 24px; pointer-events: none; }
+.menuCornerTopLeft { top: 2px; left: 2px; }
+.menuCornerTopRight { top: 2px; right: 2px; transform: scaleX(-1); }
+.menuCornerBottomLeft { bottom: 2px; left: 2px; transform: scaleY(-1); }
+.menuCornerBottomRight { bottom: 2px; right: 2px; transform: scale(-1, -1); }
+.menuList { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: center; }
+.menuList li { width: 100%; text-align: center; }
+.menuList a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 42px; padding: 8px; font: 500 20px/1.2 var(--font-serif), Georgia, serif; color: #2C2A24; text-decoration: none; transition: color 0.2s ease; }
+.menuList a:hover { color: #8C7343; }
+.diamondDivider { display: flex; align-items: center; justify-content: center; height: 8px; }
+.diamondDivider::before, .diamondDivider::after { content: ""; flex: 1; max-width: 56px; height: 1px; background: linear-gradient(90deg, transparent, #D4C29E); }
+.diamondDivider::after { background: linear-gradient(90deg, #D4C29E, transparent); }
+.diamondDivider span { width: 4px; height: 4px; background: #B69B66; transform: rotate(45deg); margin: 0 6px; }
+.ornateDivider { display: flex; justify-content: center; margin: 8px 0 6px; }
+.ornateDivider svg { width: 164px; height: 14px; }
+.content { flex: 1; min-width: 0; }
+.vintageSection { background-color: #F7F3EB; color: #2C2A24; }
+.main { padding-block: 28px 44px; }
+.intro { margin-bottom: 18px; max-width: 600px; }
+.eyebrowRow { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+.eyebrow { margin: 0; color: #6E685B; font-size: 11px; line-height: 1.5; letter-spacing: 0.12em; text-transform: uppercase; }
+.flourishInline { width: 48px; height: 12px; flex-shrink: 0; }
+.intro h1 { margin: 0; font: 500 clamp(34px, 5vw, 48px)/1.1 var(--font-serif), Georgia, serif; letter-spacing: -0.01em; color: #5C533D; }
+.introCopy { margin: 10px 0 0; color: #2C2A24; font: 400 14px/1.5 var(--font-sans); }
+.selectionTitle { margin: 0 0 12px; color: #2C2A24; font: 600 22px/1.2 var(--font-serif), Georgia, serif; }
+.filters { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; margin: 0 -22px 16px; padding: 2px 22px 4px; }
+.filters::-webkit-scrollbar { display: none; }
+.filterTab { flex: 0 0 auto; min-height: 34px; padding: 6px 13px; border: 1px solid #C8B182; border-radius: 999px; background: #FBF8F1; color: #5C533D; font: 500 12px/1.2 var(--font-sans); white-space: nowrap; cursor: pointer; transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease; }
+.filterTab:hover { border-color: #8C7343; color: #2C2A24; }
+.filterTabActive { background: #5C533D; color: #FCF9F2; border-color: #5C533D; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 14px 12px; list-style: none; padding: 0; margin: 0; }
+.grid li { min-width: 0; display: flex; }
+
+/* Vintage Ornate Picture Frame Card */
+.vintageCard { position: relative; width: 100%; background: #FBF8F1; border: 1px solid #C8B182; border-radius: 6px; padding: 5px; display: flex; flex-direction: column; color: #2C2A24; text-decoration: none; box-shadow: 0 4px 14px rgba(62, 52, 34, 0.06); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.vintageCard:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(62, 52, 34, 0.11); }
+.cornerOrnament { position: absolute; width: 26px; height: 26px; pointer-events: none; z-index: 3; }
+.cornerTopLeft { top: 2px; left: 2px; }
+.cornerTopRight { top: 2px; right: 2px; transform: scaleX(-1); }
+.cornerBottomLeft { bottom: 2px; left: 2px; transform: scaleY(-1); }
+.cornerBottomRight { bottom: 2px; right: 2px; transform: scale(-1, -1); }
+.vintageCardInner { position: relative; border: 1px solid #B69B66; border-radius: 4px; padding: 14px 8px 12px; display: flex; flex-direction: column; flex: 1; }
+.vintageBadge { position: absolute; top: -8px; left: 50%; transform: translateX(-50%); background: #FBF8F1; border: 1px solid #C8B182; border-radius: 999px; padding: 2px 6px; font: 600 7px/1.25 var(--font-sans); letter-spacing: 0.03em; text-transform: uppercase; color: #5C533D; white-space: nowrap; max-width: 92%; overflow: hidden; text-overflow: ellipsis; z-index: 4; }
+.vintagePhotoFrame { position: relative; display: block; width: 100%; aspect-ratio: 4 / 4.4; border: 2px solid #9E8350; outline: 1px solid #D8C59E; outline-offset: -4px; background: #EAE3D5; overflow: hidden; margin-bottom: 10px; box-shadow: inset 0 0 10px rgba(44, 42, 36, 0.2); flex-shrink: 0; }
+.vintagePhotoFrame img { object-fit: cover; object-position: center; }
+.vintageCardBody { display: flex; flex-direction: column; align-items: center; text-align: center; flex: 1; }
+.vintageProductTitle { margin: 0 0 6px; font: 600 16px/1.2 var(--font-serif), Georgia, serif; color: #2C2A24; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.vintageDivider { width: 96px; height: 12px; margin: 2px 0 6px; flex-shrink: 0; }
+.vintageCardFooter { margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.vintageLocation { display: inline-flex; align-items: center; gap: 4px; font: italic 400 12.5px/1.25 var(--font-serif), Georgia, serif; color: #4A463D; }
+.vintagePrice { margin: 0; font: 600 15px/1.3 var(--font-sans); color: #1E1D1A; letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
+.actions { margin-top: 28px; text-align: center; }
+.catalog { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 14px 18px; background: #5C533D; color: #FCF9F2; border: 1px solid #8C7343; border-radius: 4px; font: 600 14px/1.4 var(--font-sans); letter-spacing: 0.03em; text-decoration: none; transition: opacity 0.2s ease; }
+.catalog:hover { opacity: 0.92; }
+.catalog span { flex-shrink: 0; }
+.reassurance { max-width: 310px; margin: 19px auto 4px; color: var(--color-ink-soft); font: 400 13px/1.65 var(--font-sans); }
+.contact { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; color: var(--color-ink); font: 400 14px/1.5 var(--font-sans); text-decoration: underline; text-underline-offset: 4px; }
+.notice { margin: 0; max-width: 600px; color: var(--color-ink-soft); font: 400 16px/1.7 var(--font-sans); }
+.footer { padding-block: 0 20px; }
+.footerTop { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; border-top: 1px solid var(--color-line); padding-top: 12px; font: 400 12px/1.5 var(--font-sans); color: var(--color-ink-soft); }
+.footer a { color: var(--color-ink); text-underline-offset: 4px; }
+.footerTop a { display: inline-flex; align-items: center; min-height: 44px; }
+.legal { display: flex; flex-wrap: wrap; column-gap: 18px; margin-top: 3px; }
+.legal a, .legal button { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; padding: 6px 0; color: var(--color-ink-soft); font: 400 12px/1.5 var(--font-sans); background: none; border: 0; text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.legal button { cursor: pointer; }
+.home a:focus-visible, .home summary:focus-visible, .home button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 4px; }
+.visuallyHidden, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.skip:focus { position: absolute; inset: 8px auto auto 8px; padding: 12px; z-index: 30; background: var(--color-bone); color: var(--color-ink); }
+@media (min-width: 640px) {
+  .headerInner, .main, .footer { padding-inline: 40px; }
+  .headerInner { padding-block: 25px; }
+  .main { padding-block: 42px 40px; }
+  .intro { margin-bottom: 24px; }
+  .introCopy { font-size: 16px; }
+  .filters { margin-inline: 0; padding-inline: 0; margin-bottom: 24px; }
+  .grid { gap: 30px 24px; }
+  .name { font-size: 16px; min-height: 44px; }
+  .price { font-size: 18px; }
+  .actions { max-width: 390px; margin-inline: auto; margin-top: 36px; }
+}
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .vintageProductTitle { font-size: 18px; }
+  .vintagePrice { font-size: 16px; }
+}
+@media (min-width: 1024px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 359px) {
+  .headerInner, .main, .footer { padding-inline: 17px; }
+  .filters { margin-inline: -17px; padding-inline: 17px; }
+  .brand { font-size: 22px; }
+  .brand small { font-size: 9px; letter-spacing: 1px; }
+  .intro h1 { font-size: 29px; }
+  .grid { column-gap: 12px; }
+  .price { font-size: 15px; }
+}

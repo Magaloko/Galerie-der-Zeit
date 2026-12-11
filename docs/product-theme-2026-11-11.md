@@ -1,0 +1,9 @@
+# Produktseiten übernehmen die Katalog-Themenwahl
+
+Die gespeicherte Auto/Hell/Dunkel-Auswahl galt bisher nur für den Katalog. ProductTheme umschließt nun Produktdetails und nutzt denselben useCatalogTheme-Store mit unverändertem Storagekey. Die Server-Komponente lädt Produktdaten weiterhin auf dem Server; nur die Themenhülle ist neu im Client. Katalog-/Produktflächen teilen dieselbe Palette und Vorrangregel für explizite Modi gegenüber Telegrams Theme.
+
+Produktlokale Branding-Variablen versorgen Storytexte, Standard-/Warm-/Bone-Flächen und den weißen Storyblock. story-bg.ts verwendet dafür var(--story-bg-white,#ffffff): außerhalb der Produkt-Themenhülle bleibt der bisherige weiße Website-Hintergrund erhalten. Verfügbarkeits- und Reservierungsfarben passen sich an. Keine Änderungen an Datenzugriff, Auth, Preisen, Warenkorb oder Telegram-MainButton.
+
+TypeScript, Bereichslint und Diffprüfung erfolgreich. Tatsächliches Katalog-/Produktseiten-TSX mit generiertem Projekt-CSS im lokalen Browser; DB/Locale/Featureflags/Auth/Wishlist/Cart/Nextgrenzen gemockt, Produkt- und Story-/Variantenmarkup real. Sechs Fälle320/390/590px hell/dunkel mit jeweils entgegengesetztem Telegramtheme: Katalogauswahl → Produktnavigation → Reload → Zurück erhält Auswahl, Storytext/weiße Storyfläche mit korrekten Farbwerten, keine Seitenfehler oder Seitenüberläufe. Auto reagiert auf bestehendes Telegram-Themeattribut. Nachweise docs/verification/product-theme-20261111, Bilder in der Vorschau Platzhalter. Noch nicht veröffentlicht; Main/Coolify erfordern Nutzer-Go.
+
+Reviewkorrektur: Buttons behalten bisherigen --color-coral-deep-Hintergrundtoken; Themeakzent direkt nur an Reservierungsbadge/-link. Browsergegenprobe erhält diesen Token in beiden Themes. Unabhängiges Delta-Review danach ohne wichtige Befunde.

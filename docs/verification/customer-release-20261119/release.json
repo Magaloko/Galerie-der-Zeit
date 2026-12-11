@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-19",
+  "pullRequest": "https://github.com/Magaloko/GalerieDuTemps/pull/50",
+  "applicationCommit": "09b5347f2f2dde03ba90ffef93b81a9212027022",
+  "previousApplicationCommit": "c22eeda928b8bdf5ed5ca5ebc9bd55020911c655",
+  "coolify": {"deploymentId":4215,"finishedAt":"2026-11-19T17:07:41Z","container":"2fcbe0962cdd","healthy":true},
+  "migration": {"filename":"130_customer_pending_email.sql","sha256":"6ce5ea83f4dca7fe596b06b70f2ff211f356b379d204e119e0171a8a5f35a1da","applied":true,"historicalLedgerUnchanged":true},
+  "backup": {"privateServerDirectory":"/root/backups/galeriedutemps/customer-security-release-20261119","restorePassed":true,"products":108,"customers":3,"orders":4,"rollbackImage":"rollback/galeriedutemps:before-customer-security-20261119"},
+  "liveReadback": {"productBusinessDigestsUnchanged":true,"customerDigestsUnchanged":true,"leadMessageOrderIdsUnchanged":true,"criticalEnvironmentUnchanged":true,"persistentMountsUnchanged":true},
+  "pullRequestCI": {"buildRun":44570449932,"testRun":44570449781,"passed":true,"testFiles":216,"tests":1494,"coverageTests":1494,"freshMigrationCheckPassed":true},
+  "mainCI": {"buildRun":44572799429,"buildPassed":true,"testRun":44572799469,"firstAttemptSetupHookTimeout":"db-telegram-checkout-session.test.ts:129 beforeAll setupTestSchema exceeded 10000ms; 26 skipped, 1468 passed","firstAttemptCoveragePassed":1494,"rerunAttempt":2,"rerunStatus":"passed","tests":1494,"coverageTests":1494,"files":216,"skipped":0,"migrationCheckPassed":true},
+  "liveHTTPChecks":11,
+  "telegramReadiness": {"getMe":true,"username":"galeriediutemps_bot","menuUrl":"https://galerie.apps.dadakaev.tech/tg","webhookConfigured":true,"pendingUpdates":0,"lastError":false},
+  "realMailSent":false,
+  "realTelegramMessagesSent":false,
+  "paymentsCreated":false,
+  "manualAcceptancePending":["native Telegram customer flow","actual confirmation email receipt"]
+}

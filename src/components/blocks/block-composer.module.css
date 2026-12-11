@@ -1,0 +1,12 @@
+.container { container-type: inline-size; min-width: 0; }
+.composer { display: grid; grid-template-columns: minmax(0, 1fr); }
+.inlineMode { display: none; }
+
+@container (min-width: 850px) {
+  .composer { grid-template-columns: 180px minmax(300px, 1fr) 300px; min-height: 480px; overflow: hidden; }
+  .palette { border-bottom: 0; border-right: 1px solid var(--color-line); overflow-y: auto; }
+  .paletteItems { flex-direction: column; }
+  .preview, .properties { overflow-y: auto; }
+  .properties { display: block; border-top: 0; border-left: 1px solid var(--color-line); }
+  .inlineProperties { display: none; }
+}

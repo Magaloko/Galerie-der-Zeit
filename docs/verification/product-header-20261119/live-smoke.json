@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-19T20:07:37.542Z",
+  "checks": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/api/health/infra",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/katalog",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/tg/produkt/chernovik-16-noyab-1913",
+      "status": 200,
+      "passed": true
+    }
+  ]
+}

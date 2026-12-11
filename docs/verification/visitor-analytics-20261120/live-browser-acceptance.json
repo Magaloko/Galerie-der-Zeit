@@ -1,0 +1,75 @@
+{
+  "stages": [
+    {
+      "stage": "before_consent",
+      "googleRequests": 0,
+      "url": "https://galerie.apps.dadakaev.tech/katalog"
+    },
+    {
+      "stage": "after_decline",
+      "googleRequests": 0,
+      "url": "https://galerie.apps.dadakaev.tech/katalog"
+    },
+    {
+      "stage": "after_accept",
+      "googleRequests": 2,
+      "url": "https://galerie.apps.dadakaev.tech/katalog"
+    },
+    {
+      "stage": "public_navigation",
+      "googleRequests": 3,
+      "url": "https://galerie.apps.dadakaev.tech/about"
+    },
+    {
+      "stage": "private_navigation",
+      "googleRequests": 3,
+      "url": "https://galerie.apps.dadakaev.tech/kunde/anmelden"
+    },
+    {
+      "stage": "return_public",
+      "googleRequests": 4,
+      "url": "https://galerie.apps.dadakaev.tech/katalog"
+    },
+    {
+      "stage": "after_withdrawal",
+      "googleRequests": 4,
+      "url": "https://galerie.apps.dadakaev.tech/about"
+    }
+  ],
+  "events": [
+    {
+      "endpoint": "region1.google-analytics.com/g/collect",
+      "event": "page_view",
+      "location": "https://galerie.apps.dadakaev.tech/katalog",
+      "referrer": "https://galerie.apps.dadakaev.tech"
+    },
+    {
+      "endpoint": "region1.google-analytics.com/g/collect",
+      "event": "page_view",
+      "location": "https://galerie.apps.dadakaev.tech/about",
+      "referrer": "https://galerie.apps.dadakaev.tech/katalog"
+    },
+    {
+      "endpoint": "region1.google-analytics.com/g/collect",
+      "event": "page_view",
+      "location": "https://galerie.apps.dadakaev.tech/katalog",
+      "referrer": "https://galerie.apps.dadakaev.tech"
+    }
+  ],
+  "pageViews": [
+    "https://galerie.apps.dadakaev.tech/katalog",
+    "https://galerie.apps.dadakaev.tech/about",
+    "https://galerie.apps.dadakaev.tech/katalog"
+  ],
+  "errors": [],
+  "firstPartyWritesBlocked": [
+    "/api/privacy/consent",
+    "/api/privacy/consent",
+    "/api/visits",
+    "/api/visits",
+    "/api/visits",
+    "/api/privacy/consent"
+  ],
+  "privateUrl": false,
+  "pass": true
+}

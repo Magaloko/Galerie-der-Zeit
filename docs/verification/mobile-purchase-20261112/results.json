@@ -1,0 +1,115 @@
+[
+  {
+    "width": 320,
+    "web": false,
+    "theme": "light",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "web": false,
+    "theme": "dark",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "web": true,
+    "theme": "light",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "web": false,
+    "theme": "light",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "web": false,
+    "theme": "dark",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "web": true,
+    "theme": "light",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "web": false,
+    "theme": "light",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "web": false,
+    "theme": "dark",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "web": true,
+    "theme": "light",
+    "galleryPhotos": 8,
+    "thirdAndLastPhoto": true,
+    "lightboxNextAndEscape": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "mode": "reserved",
+    "purchasePrevented": true
+  },
+  {
+    "mode": "sold",
+    "purchasePrevented": true
+  },
+  {
+    "mode": "empty",
+    "purchasePrevented": true
+  },
+  {
+    "mode": "teaser",
+    "purchasePrevented": true
+  },
+  {
+    "mode": "showcase",
+    "purchasePrevented": true
+  },
+  {
+    "webTwoPhotoClampedScroll": true
+  }
+]

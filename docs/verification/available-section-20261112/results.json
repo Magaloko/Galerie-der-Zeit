@@ -1,0 +1,164 @@
+[
+  {
+    "web": true,
+    "width": 320,
+    "theme": "light",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": true,
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": true,
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": false,
+    "width": 320,
+    "theme": "light",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": false,
+    "width": 320,
+    "theme": "dark",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": false,
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": false,
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": false,
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "web": false,
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "tabs": [
+      {
+        "text": "Все предметы",
+        "height": 44,
+        "visible": true
+      },
+      {
+        "text": "Доступные",
+        "height": 44,
+        "visible": true
+      }
+    ]
+  }
+]

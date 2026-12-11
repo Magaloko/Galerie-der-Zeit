@@ -1,0 +1,37 @@
+{
+  "at": "2026-11-20T00:09:18.334Z",
+  "results": [
+    {
+      "name": "/api/health",
+      "status": 200
+    },
+    {
+      "name": "/api/health/infra",
+      "status": 200
+    },
+    {
+      "name": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "name": "/katalog",
+      "status": 200
+    },
+    {
+      "name": "mobile-browser",
+      "status": 200,
+      "serverRenderedLinks": true,
+      "metadata": true
+    },
+    {
+      "name": "share-preview",
+      "status": 200,
+      "serverRenderedLinks": true,
+      "metadata": true
+    },
+    {
+      "name": "share-image",
+      "status": 200
+    }
+  ]
+}

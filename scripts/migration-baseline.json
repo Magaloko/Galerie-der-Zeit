@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "environment": "production",
+  "createdAt": "2026-07-13T08:00:00Z",
+  "sourceCommit": "2fed7248dbe3ca5d40e6fbb51d1be5bc67c38e28",
+  "policy": "Only exact filename plus DB and repository hash matches are accepted. Every new or changed deviation remains a health-check failure.",
+  "knownTrackingOrphans": [
+    {
+      "filename": "071_loyalty_system.sql",
+      "dbSha256": "99b972acdc81f339c9badf5291ab4d8c9813784379e152895a65de829d5c4977",
+      "replacement": "072_loyalty_system.sql",
+      "sourceCommit": "1a164763",
+      "reason": "Migration was applied before the loyalty files were renumbered by commit a30563c3. The current replacement was applied separately and is tracked."
+    },
+    {
+      "filename": "072_loyalty_pending.sql",
+      "dbSha256": "b7042dabb2dd4dd28a5118340a7e59c3bebfa097b7f861d367d8d542caccd6a3",
+      "replacement": "073_loyalty_pending.sql",
+      "sourceCommit": "1a164763",
+      "reason": "Migration was applied before the loyalty files were renumbered by commit a30563c3. The current replacement was applied separately and is tracked."
+    },
+    {
+      "filename": "073_loyalty_settings_extra.sql",
+      "dbSha256": "b57e0cf0fc2251cc23a40407bc18bea22673aba991d90ee53b3b05f594960669",
+      "replacement": "074_loyalty_settings_extra.sql",
+      "sourceCommit": "1a164763",
+      "reason": "Migration was applied before the loyalty files were renumbered by commit a30563c3. The current replacement was applied separately and is tracked."
+    }
+  ],
+  "knownShaDrifts": [
+    {
+      "filename": "008_crm.sql",
+      "dbSha256": "f40744d0ae1d53aa4ce3873d80b585540f4ede6888b5b9c3d516ce82be6508b7",
+      "repoSha256": "8f47e27bb336cdf0d3f2420dc72ca2c42d22de996bded131639f7f5397b19cee",
+      "historicalMatchCommit": "9cf8c1240e19",
+      "reason": "Production was applied from an earlier repository version; the exact DB hash is preserved in Git history."
+    },
+    {
+      "filename": "009_newsletter_journal.sql",
+      "dbSha256": "0825222f023de3100901239875de75013e07b76267fe98433ea6607689f162d0",
+      "repoSha256": "dd7a8d84f04011d3821bfdc790a6ff68eb70148b15fd2b44b9d2975b2655d040",
+      "historicalMatchCommit": "9cf8c1240e19",
+      "reason": "Production was applied from an earlier repository version; the exact DB hash is preserved in Git history."
+    },
+    {
+      "filename": "025_marketing_strings.sql",
+      "dbSha256": "9dbf56cf574570ff76a8b5b953e1e6d8bfe84b39272ea00d661c509e2ccf62e0",
+      "repoSha256": "0085fb5d3b9e300e4dc9898a1be0453ff66021266b735863c5775e005ac6ea93",
+      "reason": "Legacy pre-baseline application observed in production; current schema and data checks pass."
+    },
+    {
+      "filename": "026_customer_telegram.sql",
+      "dbSha256": "882e0408076b2c310e8d131e3bb14f67644664a22f8e00fe22de6f752ca1b33e",
+      "repoSha256": "780833880a309e8c88622ed8cadf3fafa493f08fdff772b54f62b96364628666",
+      "reason": "Legacy pre-baseline application observed in production; current schema and data checks pass."
+    },
+    {
+      "filename": "027_payment_methods.sql",
+      "dbSha256": "7ad73ad0f9ab7247cca2cab6c1af6508c0aa76ee2aa9998417fffe1442123dfe",
+      "repoSha256": "23fbac70ec50d7073574deb6ade40746d4471271ff8a19d73676253b5b8b41ce",
+      "reason": "Legacy pre-baseline application observed in production; current schema and data checks pass."
+    },
+    {
+      "filename": "028_theme_settings.sql",
+      "dbSha256": "05c9e68e8e489f8f97da5df29ea7f04762d9c0919e075dc1c09b7b0ce15386c9",
+      "repoSha256": "e9a0b1b88bd5298677edc5a8dcbd75212705530ef38612a6a864c604d05aac37",
+      "reason": "Legacy pre-baseline application observed in production; current schema and data checks pass."
+    },
+    {
+      "filename": "036_telegram_claim.sql",
+      "dbSha256": "manual",
+      "repoSha256": "84b0fb7d27eefeab990275bbef806afb2c399d32dae65d34578f61a42e35fb7b",
+      "reason": "Migration was historically recorded as manually applied."
+    },
+    {
+      "filename": "037_admin_telegram.sql",
+      "dbSha256": "manual",
+      "repoSha256": "3fa931e407532f9dc408ab069a6e7dff118d4859b81b15b5093af7636bd8dfd9",
+      "reason": "Migration was historically recorded as manually applied."
+    },
+    {
+      "filename": "039_webhook_events_status.sql",
+      "dbSha256": "manual-applied",
+      "repoSha256": "23a9baf5e79de44806ee424d2ffabb7b801224e2ed1da613a9cc3a344e14a452",
+      "reason": "Migration was historically recorded as manually applied."
+    },
+    {
+      "filename": "065_heros.sql",
+      "dbSha256": "f79e815d7108d51ff0ea04a6ced5ab3efa42717c4dabf426f836b3c508a956bc",
+      "repoSha256": "0132bb13d5c16c32578b85f7ceebced8e0027713f3afd69c11012dcb87a87fb2",
+      "historicalMatchCommit": "381e81d88150",
+      "reason": "Production was applied from an earlier repository version; the exact DB hash is preserved in Git history."
+    },
+    {
+      "filename": "069_kategorie_attribute_rls.sql",
+      "dbSha256": "ecd02ab3e0613d57a28dd38e307cfad11640893a22e5638e35c5a35900ef2c7e",
+      "repoSha256": "71af14eb4d2dbd5c47801d44ea92238f763286b9b6c7b48b666c5d7b67a04670",
+      "historicalMatchCommit": "51e44ca99217",
+      "reason": "Production was applied from an earlier repository version; the exact DB hash is preserved in Git history."
+    },
+    {
+      "filename": "070_kz_privacy_consents.sql",
+      "dbSha256": "fdc10f19456ba6e25c8f3ce4f1ccc3acae66c1d3efc9dfbff0437d72e7fe21c8",
+      "repoSha256": "cd9a505d97a128c7ace0493477477a8cb36b3c853c1a322a7504e5e125648c90",
+      "historicalMatchCommit": "626e33dd20df",
+      "reason": "Production was applied from an earlier repository version; the exact DB hash is preserved in Git history."
+    },
+    {
+      "filename": "071_sourcing_candidates.sql",
+      "dbSha256": "94b0b9599df1ce98dbc3757e7e00234399c32b133cb2df8f33f21f2616e14ef6",
+      "repoSha256": "399e1bf14e2fcb065cfba2d486c7f7bac1fa3f7a9048fd39c5a2fd1bf36694fd",
+      "reason": "Production was applied from a pre-baseline file revision; the current schema and source migration are retained without destructive re-application."
+    }
+  ]
+}

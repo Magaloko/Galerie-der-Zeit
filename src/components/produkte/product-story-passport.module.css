@@ -1,0 +1,248 @@
+.section {
+  background-color: #F7F3EB;
+  padding: 10px 14px 14px;
+  color: #2C2A24;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 24px 24px 20px;
+  }
+}
+
+.frame {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #FBF8F1;
+  border: 1.5px solid #B69B66;
+  border-radius: 6px;
+  padding: 5px;
+  box-shadow: 0 6px 22px rgba(56, 46, 28, 0.07);
+}
+
+.inner {
+  position: relative;
+  border: 1px solid #C8B182;
+  border-radius: 4px;
+  padding: 26px 18px 22px;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding: 34px 36px 30px;
+  }
+}
+
+/* Corner Ornaments */
+.corner {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+}
+
+.cornerTopLeft { top: 3px; left: 3px; }
+.cornerTopRight { top: 3px; right: 3px; transform: scaleX(-1); }
+.cornerBottomLeft { bottom: 3px; left: 3px; transform: scaleY(-1); }
+.cornerBottomRight { bottom: 3px; right: 3px; transform: scale(-1, -1); }
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9E6240;
+  margin-bottom: 10px;
+}
+
+.eyebrowLine {
+  width: 18px;
+  height: 1px;
+  background: #C8B182;
+}
+
+.eyebrowDiamond {
+  width: 4px;
+  height: 4px;
+  background: #B69B66;
+  transform: rotate(45deg);
+}
+
+.title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(26px, 6.5vw, 32px);
+  font-weight: 600;
+  line-height: 1.15;
+  color: #2C2A24;
+  margin: 0 auto 12px;
+  max-width: 420px;
+}
+
+.flourish {
+  width: 180px;
+  height: 16px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Readable Description Body */
+.body {
+  margin-bottom: 18px;
+}
+
+.descriptionHeading {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  font-style: normal;
+  color: #2C2A24;
+  margin: 0 0 10px;
+}
+
+.prose {
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14.5px;
+  font-style: normal;
+  line-height: 1.58;
+  color: #2C2A24;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  font-style: normal;
+  color: #2C2A24;
+  margin: 18px 0 10px;
+  line-height: 1.25;
+}
+
+.prose h1:first-child,
+.prose h2:first-child,
+.prose h3:first-child,
+.prose h4:first-child {
+  margin-top: 0;
+}
+
+.prose p {
+  font-size: 14.5px;
+  font-style: normal;
+  line-height: 1.58;
+  color: #2C2A24;
+  margin: 0 0 12px;
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.prose ul,
+.prose ol {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  color: #2C2A24;
+}
+
+.prose li {
+  margin-bottom: 6px;
+}
+
+/* Divider */
+.specsDivider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+.specsDivider::before,
+.specsDivider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #DFD1B5;
+}
+
+.specsDivider span {
+  width: 5px;
+  height: 5px;
+  border: 1px solid #B69B66;
+  transform: rotate(45deg);
+  margin: 0 10px;
+}
+
+/* 2x2 Specification Grid */
+.specsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 18px;
+}
+
+.specBox {
+  background: #F6F1E6;
+  border: 1px solid #D8C7A6;
+  border-radius: 6px;
+  padding: 9px 11px;
+}
+
+.specBox dt {
+  font-size: 11px;
+  color: #7A7263;
+  margin-bottom: 2px;
+}
+
+.specBox dd {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #23211C;
+  overflow-wrap: anywhere;
+}
+
+/* Reserve CTA Button */
+.reserveBtn {
+  display: block;
+  width: 100%;
+  background: #2B261D;
+  border: 1px solid #B69B66;
+  border-radius: 6px;
+  padding: 3px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.reserveBtnInner {
+  display: block;
+  border: 1px solid rgba(198, 173, 120, 0.45);
+  border-radius: 4px;
+  padding: 11px 16px;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #DFC896;
+  text-align: center;
+}
+
+.reserveBtn:hover {
+  background: #1F1B14;
+}
+
+.reserveBtn:active {
+  transform: scale(0.99);
+}

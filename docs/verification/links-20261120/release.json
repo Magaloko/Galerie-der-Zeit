@@ -1,0 +1,18 @@
+{
+  "publishedUrl":"https://galerie.apps.dadakaev.tech/links",
+  "userAuthorization":"Опубликовать",
+  "pullRequest":"https://github.com/Magaloko/GalerieDuTemps/pull/52",
+  "applicationCommit":"2e674355a24c778a26c3bd3be0bb4070bfa35d44",
+  "reviewedCommit":"b28f1385034b150cf7f005cda77c61a20b1e237d",
+  "applicationTreeMatchesReviewed":true,
+  "coolify":{"deployment":4223,"finishedAt":"2026-11-20T00:08:21Z","container":"e366c6d47a42","healthy":true,"appStatus":"running:healthy"},
+  "pullRequestCI":{"build":44640602702,"tests":44640602738,"passed":true,"testCount":1502,"coverageTestCount":1502,"files":218,"skipped":0},
+  "mainCI":{"build":44642452396,"tests":44642452405,"status":"passed","testCount":1502,"coverageTestCount":1502,"files":218,"skipped":0,"failed":0,"coverageCompletedAt":"2026-11-20T00:13:30Z"},
+  "database":{"pendingMigrations":0,"migrationsApplied":false,"businessDataUnchanged":true,"migrationLedgerUnchanged":true,"products":108,"customers":3,"orders":4},
+  "criticalEnvironmentUnchanged":true,
+  "persistentMountsUnchanged":true,
+  "privateBaselineDirectory":"/root/backups/galeriedutemps/links-release-20261120",
+  "rollbackImage":"rollback/galeriedutemps:before-links-20261120",
+  "liveChecks":{"http":7,"browserWidths":[390,320],"linkCount":6,"horizontalOverflow":false,"minimumTapHeightPx":78,"browserConsoleErrors":0,"whatsappAustria":"https://wa.me/436781228875","whatsappAlmaty":"https://wa.me/77051785535","shareImage":200,"canonicalAndOpenGraphUrl":"https://galerie.apps.dadakaev.tech/links","actualInstagramPhoneTested":false},
+  "realMessagesOrEmailsSent":false
+}

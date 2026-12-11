@@ -1,0 +1,1538 @@
+[
+  {
+    "width": 320,
+    "web": false,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 320,
+    "web": false,
+    "theme": "dark",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 473,
+          "width": 138,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 420,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 320,
+    "web": true,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 513.75,
+          "width": 137,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 457.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 513.75,
+          "width": 137,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 457.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 513.75,
+          "width": 137,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 457.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 513.75,
+          "width": 137,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 457.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 513.75,
+          "width": 137,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 457.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 513.75,
+          "width": 137,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 457.75,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "web": false,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "web": false,
+    "theme": "dark",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 458.25,
+          "width": 173,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 405.25,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "web": true,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 530,
+          "width": 172,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 474,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 530,
+          "width": 172,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 474,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 530,
+          "width": 172,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 474,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 530,
+          "width": 172,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 474,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 530,
+          "width": 172,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 474,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 530,
+          "width": 172,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 474,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 590,
+    "web": false,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 590,
+    "web": false,
+    "theme": "dark",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 545.75,
+          "width": 273,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 492.75,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 590,
+    "web": true,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 594.5,
+          "width": 272,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 538.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 594.5,
+          "width": 272,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 538.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 594.5,
+          "width": 272,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 538.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 594.5,
+          "width": 272,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 538.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 594.5,
+          "width": 272,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 538.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 594.5,
+          "width": 272,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 538.5,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 1440,
+    "web": false,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 1440,
+    "web": false,
+    "theme": "dark",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 415,
+          "width": 156,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 350,
+          "imageRatio": 1.25
+        }
+      ],
+      [
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 1018.5,
+          "width": 698,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 965.5,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "width": 1440,
+    "web": true,
+    "theme": "light",
+    "overflow": false,
+    "groups": [
+      [
+        {
+          "height": 653.5,
+          "width": 328,
+          "name": "Подвеска",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 597.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 653.5,
+          "width": 328,
+          "name": "Золотые серьги из бирюзы",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 597.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 653.5,
+          "width": 328,
+          "name": "Cartier Vendôme — винтажные часы с оригинальным кожаным ремешком",
+          "nameClipped": false,
+          "category": "Часы",
+          "categoryClipped": false,
+          "priceOffset": 597.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 653.5,
+          "width": 328,
+          "name": "Жемчуг Акойя класса AAA",
+          "nameClipped": false,
+          "category": "Ювелирные изделия",
+          "categoryClipped": false,
+          "priceOffset": 597.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 653.5,
+          "width": 328,
+          "name": "КоллекционныйФарфоровыйПодсвечникСтариннойЕвропейскойМануфактуры",
+          "nameClipped": false,
+          "category": "Коллекционные предметы искусства и интерьерный винтаж",
+          "categoryClipped": false,
+          "priceOffset": 597.5,
+          "imageRatio": 1.25
+        },
+        {
+          "height": 653.5,
+          "width": 328,
+          "name": "Винтажная брошь с жемчугом и декоративной застёжкой",
+          "nameClipped": false,
+          "categoryClipped": false,
+          "priceOffset": 597.5,
+          "imageRatio": 1.25
+        }
+      ]
+    ]
+  },
+  {
+    "home": true,
+    "width": 320,
+    "overflow": false,
+    "cards": [
+      {
+        "height": 378.140625,
+        "width": 137,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 346.390625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 378.140625,
+        "width": 137,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 346.390625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 378.140625,
+        "width": 137,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 346.390625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 378.140625,
+        "width": 137,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 346.390625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 378.140625,
+        "width": 137,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 346.390625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 378.140625,
+        "width": 137,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 346.390625,
+        "imageRatio": 1.25
+      }
+    ]
+  },
+  {
+    "home": true,
+    "width": 390,
+    "overflow": false,
+    "cards": [
+      {
+        "height": 394.078125,
+        "width": 166,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 360.890625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 394.078125,
+        "width": 166,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 360.890625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 394.078125,
+        "width": 166,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 360.890625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 394.078125,
+        "width": 166,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 360.890625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 394.078125,
+        "width": 166,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 360.890625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 394.078125,
+        "width": 166,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 360.890625,
+        "imageRatio": 1.25
+      }
+    ]
+  },
+  {
+    "home": true,
+    "width": 590,
+    "overflow": false,
+    "cards": [
+      {
+        "height": 480.53125,
+        "width": 266,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 447.34375,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 480.53125,
+        "width": 266,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 447.34375,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 480.53125,
+        "width": 266,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 447.34375,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 480.53125,
+        "width": 266,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 447.34375,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 480.53125,
+        "width": 266,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 447.34375,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 480.53125,
+        "width": 266,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 447.34375,
+        "imageRatio": 1.25
+      }
+    ]
+  },
+  {
+    "home": true,
+    "width": 1440,
+    "overflow": false,
+    "cards": [
+      {
+        "height": 482.75,
+        "width": 262,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 446.65625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 482.75,
+        "width": 262,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 446.65625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 482.75,
+        "width": 262,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 446.65625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 482.75,
+        "width": 262,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 446.65625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 482.75,
+        "width": 262,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 446.65625,
+        "imageRatio": 1.25
+      },
+      {
+        "height": 482.75,
+        "width": 262,
+        "nameClipped": false,
+        "categoryClipped": false,
+        "priceOffset": 446.65625,
+        "imageRatio": 1.25
+      }
+    ]
+  }
+]

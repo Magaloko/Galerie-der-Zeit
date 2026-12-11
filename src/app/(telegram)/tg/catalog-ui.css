@@ -1,0 +1,562 @@
+:is(.tg-catalog, .tg-product) {
+  --tg-theme-bg-color: #F7F3EB;
+  --tg-theme-section-bg-color: #FBF8F1;
+  --tg-theme-text-color: #23211C;
+  --tg-theme-hint-color: #6E685B;
+  --tg-theme-link-color: #9E6240;
+  --color-line: #C8B182;
+  --tg-product-available: #52663f;
+  --color-paper-warm: #EAE3D5;
+  --color-bone: #F5EFE2;
+
+  --gdt-gold: #B69B66;
+  --gdt-gold-soft: #C8B182;
+  --gdt-gold-dark: #9E8350;
+  --gdt-divider: #D8C7A6;
+  --gdt-bronze-bg: #2B261D;
+  --gdt-bronze-text: #DFC896;
+  --gdt-card-shadow: 0 4px 14px rgba(62, 52, 34, 0.06);
+
+  min-height: calc(100dvh - var(--tg-tabbar-h, 80px));
+  background: var(--tg-theme-bg-color);
+  color: var(--tg-theme-text-color);
+}
+
+[data-tg-theme="dark"] :is(.tg-catalog, .tg-product):not([data-catalog-theme="light"]),
+:is(.tg-catalog, .tg-product)[data-catalog-theme="dark"] {
+  --tg-theme-bg-color: #141A3B;
+  --tg-theme-section-bg-color: #1C234D;
+  --tg-theme-text-color: #FBF8F1;
+  --tg-theme-hint-color: #C4B9A2;
+  --tg-theme-link-color: #DFC28D;
+  --color-line: rgba(182, 155, 102, 0.45);
+  --tg-product-available: #aec49f;
+  --color-paper-warm: #242D5E;
+  --color-bone: rgba(251, 248, 241, 0.07);
+
+  --gdt-gold: #B69B66;
+  --gdt-gold-soft: rgba(200, 177, 130, 0.52);
+  --gdt-gold-dark: #DFC28D;
+  --gdt-divider: rgba(200, 177, 130, 0.32);
+  --gdt-bronze-bg: #D5A86A;
+  --gdt-bronze-text: #1A160F;
+  --gdt-card-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* ─── Compact Vintage Theme Switcher ─────────────────────────── */
+.tg-catalog-theme {
+  display: inline-flex;
+  flex-shrink: 0;
+  padding: 2px;
+  border: 1px solid var(--gdt-gold-soft);
+  border-radius: 8px;
+  background: var(--tg-theme-section-bg-color);
+}
+
+.tg-catalog-theme button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 28px;
+  padding: 0 7px;
+  border-radius: 6px;
+  font: 500 11px var(--font-sans);
+  color: var(--tg-theme-hint-color);
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.tg-catalog-theme button[aria-pressed="true"] {
+  background: var(--gdt-bronze-bg);
+  color: var(--gdt-bronze-text);
+}
+
+.tg-catalog-theme button:focus-visible {
+  outline: 2px solid var(--gdt-gold);
+  outline-offset: -2px;
+}
+
+/* ─── Scrollbar Suppression (No Blue Scrollbar) ──────────────── */
+.tg-hide-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tg-hide-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─── Vintage Catalog Layout Helpers ─────────────────────────── */
+.tg-v-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.tg-v-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  line-height: 1.05;
+}
+
+.tg-v-wordmark {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  color: var(--tg-theme-text-color);
+}
+
+.tg-v-wordmark-sub {
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--tg-theme-link-color);
+}
+
+.tg-v-nav-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.tg-v-segmented {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--tg-theme-section-bg-color);
+  border: 1px solid var(--gdt-gold);
+  border-radius: 8px;
+  padding: 2.5px;
+}
+
+.tg-v-seg-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--tg-theme-hint-color);
+  text-decoration: none;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.tg-v-seg-item.is-active {
+  background: var(--gdt-bronze-bg);
+  color: var(--gdt-bronze-text);
+  box-shadow: 0 2px 6px rgba(32, 27, 19, 0.14);
+}
+
+.tg-v-journal-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 11px;
+  background: var(--tg-theme-section-bg-color);
+  border: 1px solid var(--gdt-gold-soft);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--tg-theme-text-color);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.tg-v-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--tg-theme-section-bg-color);
+  border: 1px solid var(--gdt-gold-soft);
+  border-radius: 8px;
+  margin-bottom: 9px;
+}
+
+.tg-v-search input {
+  flex: 1;
+  height: 38px;
+  background: transparent;
+  padding: 0 8px;
+  font-size: 13.5px;
+  color: var(--tg-theme-text-color);
+  outline: none;
+}
+
+.tg-v-search input::placeholder {
+  color: var(--tg-theme-hint-color);
+  opacity: 0.85;
+}
+
+.tg-v-controls-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.tg-v-control-box {
+  width: 100%;
+  height: 36px;
+  background: var(--tg-theme-section-bg-color);
+  border: 1px solid var(--gdt-gold-soft);
+  border-radius: 8px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--tg-theme-text-color);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.tg-v-sort-wrap {
+  position: relative;
+}
+
+.tg-v-sort-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 26px;
+  text-align: center;
+  text-align-last: center;
+}
+
+.tg-v-sort-chevron {
+  position: absolute;
+  right: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--gdt-gold-dark);
+}
+
+.tg-v-chip {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  background: var(--tg-theme-section-bg-color);
+  color: var(--tg-theme-text-color);
+  border: 1px solid var(--gdt-gold-soft);
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.tg-v-chip.is-active {
+  background: var(--gdt-bronze-bg);
+  color: var(--gdt-bronze-text);
+  border-color: var(--gdt-bronze-bg);
+}
+
+/* ─── Section Eyebrow ────────────────────────────────────────── */
+.tg-v-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.tg-v-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--tg-theme-link-color);
+}
+
+.tg-v-diamond {
+  width: 4px;
+  height: 4px;
+  background: var(--gdt-gold);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.tg-v-count {
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--tg-theme-hint-color);
+}
+
+/* ─── Vintage Framed Product Card (Matches Web Storefront) ───── */
+.tg-v-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  background: var(--tg-theme-section-bg-color);
+  border: 1.5px solid var(--gdt-gold);
+  border-radius: 6px;
+  padding: 4px;
+  box-shadow: var(--gdt-card-shadow);
+  text-decoration: none;
+  color: inherit;
+  touch-action: manipulation;
+}
+
+.tg-v-card-corner {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tg-v-card-corner.tl { top: 2px; left: 2px; }
+.tg-v-card-corner.tr { top: 2px; right: 2px; transform: scaleX(-1); }
+.tg-v-card-corner.bl { bottom: 2px; left: 2px; transform: scaleY(-1); }
+.tg-v-card-corner.br { bottom: 2px; right: 2px; transform: scale(-1, -1); }
+
+.tg-v-card-inner {
+  position: relative;
+  border: 1px solid var(--gdt-gold-soft);
+  border-radius: 4px;
+  padding: 12px 7px 10px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tg-v-card-ribbon {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--tg-theme-section-bg-color);
+  border: 1px solid var(--gdt-gold-soft);
+  border-radius: 999px;
+  padding: 1.5px 7px;
+  font-size: 7.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--tg-theme-hint-color);
+  white-space: nowrap;
+  max-width: 88%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 4;
+}
+
+.tg-v-card-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.5;
+  border: 1.5px solid var(--gdt-gold-dark);
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--color-paper-warm);
+  margin-bottom: 8px;
+}
+
+.tg-v-card-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 12px rgba(44, 42, 36, 0.16);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.tg-v-card-status {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 4;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: rgba(27, 32, 62, 0.85);
+  color: #DFC896;
+  backdrop-filter: blur(4px);
+}
+
+.tg-v-card-title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--tg-theme-text-color);
+  text-align: center;
+  margin: 0 0 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tg-v-card-scroll {
+  width: 72px;
+  height: 10px;
+  display: block;
+  margin: 0 auto 6px;
+}
+
+.tg-v-card-footer {
+  margin-top: auto;
+  text-align: center;
+}
+
+.tg-v-card-loc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  font-size: 10.5px;
+  color: var(--tg-theme-hint-color);
+  margin: 0 0 4px;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tg-v-card-price {
+  font-family: var(--font-sans), sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--tg-theme-text-color);
+  margin: 0;
+}
+
+.tg-v-card-oldprice {
+  font-size: 11px;
+  text-decoration: line-through;
+  color: var(--tg-theme-hint-color);
+  margin: 1px 0 0;
+}
+
+.tg-v-card-sold {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tg-theme-hint-color);
+  margin: 0;
+}
+
+/* Slim Sourcing Banner */
+.tg-v-sourcing-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  margin: 4px 0 14px;
+  background: var(--tg-theme-section-bg-color);
+  border: 1px solid var(--gdt-gold-soft);
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--tg-theme-text-color);
+  font-size: 12.5px;
+}
+
+/* ─── Product Page Styles (Preserved for /tg/produkt/[slug]) ─── */
+.tg-catalog-card {
+  padding: 8px;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: var(--tg-theme-section-bg-color);
+}
+.tg-catalog-card > a:first-of-type,
+.tg-catalog-card > div:first-child {
+  border-radius: 7px;
+}
+
+.tg-product {
+  --color-ink: var(--tg-theme-text-color);
+  --color-ink-soft: var(--tg-theme-text-color);
+  --color-ink-mute: var(--tg-theme-hint-color);
+  --color-paper: var(--tg-theme-bg-color);
+  --story-bg-white: var(--tg-theme-section-bg-color);
+}
+
+.tg-product-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  padding: 12px 16px 14px;
+  margin-bottom: 12px;
+  background: var(--tg-theme-bg-color);
+  border-bottom: 1px solid var(--color-line);
+  box-shadow: 0 5px 16px rgb(0 0 0 / 7%);
+}
+.tg-product-header-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 10px;
+  color: var(--tg-theme-text-color);
+  font: 600 12px var(--font-sans);
+  letter-spacing: .06em;
+}
+.tg-product-header-brand span {
+  color: var(--tg-theme-hint-color);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.tg-product-navigation { display: flex; gap: 8px; }
+.tg-product-navigation a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  font: 600 13px/1.25 var(--font-sans);
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.tg-product-navigation svg { flex-shrink: 0; }
+.tg-product-nav-back {
+  flex: 1;
+  color: var(--tg-theme-text-color);
+  background: var(--tg-theme-section-bg-color);
+}
+.tg-product-navigation .tg-product-nav-next {
+  flex: 1.35;
+  border-color: var(--tg-theme-text-color);
+  color: var(--tg-theme-bg-color);
+  background: var(--tg-theme-text-color);
+  box-shadow: 0 3px 8px rgb(0 0 0 / 12%);
+}
+.tg-product-nav-next span { text-align: center; }
+.tg-product-navigation a:active { transform: scale(.97); }
+.tg-product-navigation a:focus-visible {
+  outline: 3px solid var(--tg-theme-link-color);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tg-product-navigation a { transition: none; }
+  .tg-product-navigation a:active { transform: none; }
+}

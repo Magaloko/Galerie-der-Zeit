@@ -1,0 +1,164 @@
+[
+  {
+    "kind": "cards",
+    "width": 320,
+    "web": false,
+    "theme": "light",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 320,
+    "web": false,
+    "theme": "dark",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 320,
+    "web": true,
+    "theme": "light",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 390,
+    "web": false,
+    "theme": "light",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 390,
+    "web": false,
+    "theme": "dark",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 390,
+    "web": true,
+    "theme": "light",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 1440,
+    "web": false,
+    "theme": "light",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 1440,
+    "web": false,
+    "theme": "dark",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "cards",
+    "width": 1440,
+    "web": true,
+    "theme": "light",
+    "equalHeights": true,
+    "availabilityLabels": true
+  },
+  {
+    "kind": "detail",
+    "loc": "almaty",
+    "web": false,
+    "theme": "light"
+  },
+  {
+    "kind": "detail",
+    "loc": "almaty",
+    "web": false,
+    "theme": "dark"
+  },
+  {
+    "kind": "detail",
+    "loc": "almaty",
+    "web": true,
+    "theme": "light"
+  },
+  {
+    "kind": "detail",
+    "loc": "austria",
+    "web": false,
+    "theme": "light"
+  },
+  {
+    "kind": "detail",
+    "loc": "austria",
+    "web": false,
+    "theme": "dark"
+  },
+  {
+    "kind": "detail",
+    "loc": "austria",
+    "web": true,
+    "theme": "light"
+  },
+  {
+    "kind": "detail",
+    "loc": "unknown",
+    "web": false,
+    "theme": "light"
+  },
+  {
+    "kind": "detail",
+    "loc": "unknown",
+    "web": false,
+    "theme": "dark"
+  },
+  {
+    "kind": "detail",
+    "loc": "unknown",
+    "web": true,
+    "theme": "light"
+  },
+  {
+    "kind": "sourcing",
+    "width": 320,
+    "web": false,
+    "templateGuard": true
+  },
+  {
+    "kind": "sourcing",
+    "width": 320,
+    "web": true,
+    "templateGuard": true
+  },
+  {
+    "kind": "sourcing",
+    "width": 390,
+    "web": false,
+    "templateGuard": true
+  },
+  {
+    "kind": "sourcing",
+    "width": 390,
+    "web": true,
+    "templateGuard": true
+  },
+  {
+    "kind": "editor",
+    "theme": "light",
+    "locationSaved": true,
+    "originStockPreserved": true
+  },
+  {
+    "kind": "editor",
+    "theme": "dark",
+    "locationSaved": true,
+    "originStockPreserved": true
+  }
+]

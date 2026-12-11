@@ -1,0 +1,7 @@
+# Telegram-Katalog: Lesbarkeit und Themeauswahl
+
+Nutzer meldete schlecht lesbare Produktnamen/Preise, bat anschließend um Hintergrundanpassung und Hell-/Dunkelumschalter. PR34 verwendet Namen15px Sans/600, Preise16px Sans/700, im Raster unter dem Namen. Kataloglokale warme Creme-/Dunkelgraugrün-Paletten mit abgesetzten Karten.
+
+Oben Auto/Sonne/Mond: standardmäßig Telegram-Theme, manuell hell oder dunkel. Auswahl wird auf diesem Browser/Gerät gespeichert und zwischen Tabs synchronisiert. Bei blockiertem Speicher bleibt sie für die Sitzung verfügbar; dauerhafte Speicherung ist dann nicht garantiert. Andere Mini-App-Ansichten und Telegrams eigene Oberfläche werden nicht umgefärbt. Deterministischer SSR-Snapshot Auto; lokale Auswahl wird beim Clientstart eingelesen.
+
+TypeScript und Bereichslint ohne Fehler (drei unveränderte Effect-Warnungen im bestehenden Katalog). Unabhängige Delta-Reviews ohne wichtige Befunde. Tatsächliches TSX mit generiertem Projekt-CSS, Next-/Wishlistgrenzen gemockt: sechs Layouts320/390/590px hell/dunkel ohne Seitenüberlauf, Namens-/Preisschriftwerte und Hintergrundfarben geprüft. Auswahl, Reloadpersistenz, zweiter Tab, Auto-Themewechsel, gesperrte Speicherwrites, Tastatur und44px-Tasten bestanden. Keine neuen spiegelnden Unit-Tests für reversible UI; funktionale Browsernachweise in docs/verification/catalog-readability-20261111/switcher-results.json. Bilder sind in dieser isolierten Vorschau Platzhalter, keine produktiven Datenwrites. Noch nicht live; vollständige CI im PR, Main/Coolify nach Nutzer-Go.

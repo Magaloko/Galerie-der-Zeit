@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-22T10:03:20.511768+00:00",
+  "checks": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "bytes": 137,
+      "health": "ok"
+    },
+    {
+      "path": "/tg/admin/produkte?page=4",
+      "status": 200,
+      "bytes": 79115
+    },
+    {
+      "path": "/tg/admin/produkte?status=archiv",
+      "status": 200,
+      "bytes": 78928
+    },
+    {
+      "path": "/tg/admin/orders?order=00000000-0000-4000-8000-000000000000",
+      "status": 200,
+      "bytes": 79260,
+      "adminGuardPresent": true
+    },
+    {
+      "path": "/_next/static/chunks/42s2bz9aw9kwd.js",
+      "status": 200,
+      "bytes": 18567
+    }
+  ],
+  "assets": {
+    "clientAssets": [
+      {
+        "path": "/_next/static/chunks/42s2bz9aw9kwd.js",
+        "archive": true,
+        "recovery": true
+      }
+    ],
+    "serverNavigation": true,
+    "serverArchive": true
+  },
+  "pass": true
+}

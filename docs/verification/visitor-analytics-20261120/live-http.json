@@ -1,0 +1,116 @@
+{
+  "at": "2026-11-20T13:05:19.098Z",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "location": null,
+      "googleEnabled": true,
+      "visitorReportExposed": false
+    },
+    {
+      "path": "/katalog",
+      "status": 200,
+      "location": null,
+      "googleEnabled": true,
+      "visitorReportExposed": false
+    },
+    {
+      "path": "/links",
+      "status": 200,
+      "location": null,
+      "googleEnabled": true,
+      "visitorReportExposed": false
+    },
+    {
+      "path": "/tg",
+      "status": 200,
+      "location": null,
+      "googleEnabled": true,
+      "visitorReportExposed": false
+    },
+    {
+      "path": "/login",
+      "status": 200,
+      "location": null,
+      "googleEnabled": true,
+      "visitorReportExposed": false
+    },
+    {
+      "path": "/kunde/anmelden",
+      "status": 200,
+      "location": null,
+      "googleEnabled": true,
+      "visitorReportExposed": false
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "location": null,
+      "googleEnabled": false,
+      "visitorReportExposed": false,
+      "health": {
+        "status": "ok",
+        "timestamp": "2026-11-20T13:05:18.612Z",
+        "version": "unknown",
+        "uptime": 201,
+        "services": {
+          "database": {
+            "ok": true,
+            "latencyMs": 84
+          }
+        }
+      }
+    },
+    {
+      "path": "/admin/statistiken",
+      "status": 307,
+      "location": "https://galerie.apps.dadakaev.tech/login?callbackUrl=%2Fadmin%2Fstatistiken",
+      "googleEnabled": false,
+      "visitorReportExposed": false
+    },
+    {
+      "path": "/tg/admin/statistik",
+      "status": 200,
+      "location": null,
+      "googleEnabled": true,
+      "visitorReportExposed": false
+    }
+  ],
+  "probes": [
+    {
+      "path": "/api/visits",
+      "status": 200,
+      "expected": 200,
+      "body": {
+        "tracked": false
+      }
+    },
+    {
+      "path": "/api/visits",
+      "status": 403,
+      "expected": 403,
+      "body": {
+        "error": "forbidden"
+      }
+    },
+    {
+      "path": "/api/visits",
+      "status": 400,
+      "expected": 400,
+      "body": {
+        "error": "invalid_visit"
+      }
+    },
+    {
+      "path": "/api/product-views",
+      "status": 200,
+      "expected": 200,
+      "body": {
+        "ok": true,
+        "logged": false
+      }
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,444 @@
+.page {
+  min-height: 100dvh;
+  background-color: #F7F3EB;
+  color: #2C2A24;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.article {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 12px 10px 36px;
+}
+
+@media (min-width: 768px) {
+  .article {
+    padding: 24px 24px 56px;
+  }
+}
+
+/* Top Utility Bar */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #6E685B;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.back:hover {
+  color: #23211C;
+}
+
+.share {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #FBF8F1;
+  border: 1px solid #D8C7A6;
+  color: #6E5A34;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.share:hover {
+  background: #F2EBDD;
+  border-color: #B69B66;
+}
+
+/* Editorial Header */
+.header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9E6240;
+  margin-bottom: 8px;
+}
+
+.diamond {
+  width: 4px;
+  height: 4px;
+  background: #B69B66;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.16;
+  color: #23211C;
+  max-width: 360px;
+  margin: 0 auto 10px;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 38px;
+    max-width: 620px;
+  }
+}
+
+.flourish {
+  width: 170px;
+  height: 14px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.deck {
+  font-style: normal;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #3D3930;
+  max-width: 350px;
+  margin: 0 auto 12px;
+}
+
+@media (min-width: 768px) {
+  .deck {
+    font-size: 15px;
+    max-width: 560px;
+  }
+}
+
+/* Single-Line Metadata */
+.meta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+  color: #6E685B;
+}
+
+.metaDot {
+  color: #B69B66;
+}
+
+/* Vintage Framed Cover Image */
+.cover {
+  margin: 0 0 28px;
+}
+
+.coverFrame {
+  position: relative;
+  background: #FBF8F1;
+  border: 1.5px solid #B69B66;
+  border-radius: 6px;
+  padding: 5px;
+  box-shadow: 0 6px 20px rgba(48, 39, 24, 0.08);
+}
+
+.corner {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.cornerTopLeft {
+  top: 2px;
+  left: 2px;
+}
+
+.cornerTopRight {
+  top: 2px;
+  right: 2px;
+  transform: scaleX(-1);
+}
+
+.cornerBottomLeft {
+  bottom: 2px;
+  left: 2px;
+  transform: scaleY(-1);
+}
+
+.cornerBottomRight {
+  bottom: 2px;
+  right: 2px;
+  transform: scale(-1, -1);
+}
+
+.coverViewport {
+  border: 1px solid #C8B182;
+  border-radius: 4px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #EAE3D5;
+}
+
+.coverViewport img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ─── Full-Width Vintage Article Body ─────────────────────────── */
+.articleBody {
+  width: 100%;
+}
+
+/* HTML-Blöcke aus dem Journal-Builder im einheitlichen Vintage-Galerie-Rahmen */
+.articleBody :global(.landing-html-block) > section {
+  background: #FBF8F1 !important;
+  color: #2C2A24 !important;
+  border: 1.5px solid #B69B66 !important;
+  outline: 1px solid #C8B182;
+  outline-offset: -5px;
+  border-radius: 6px !important;
+  padding: 22px 15px !important;
+  margin: 0 0 16px !important;
+  box-shadow: 0 4px 16px rgba(56, 46, 28, 0.06);
+}
+
+@media (min-width: 768px) {
+  .articleBody :global(.landing-html-block) > section {
+    padding: 30px 28px !important;
+    margin: 0 0 22px !important;
+  }
+}
+
+/* Eyebrow im Abschnitt */
+.articleBody :global(.landing-html-block) > section > p:first-child {
+  font-size: 10px !important;
+  letter-spacing: 0.16em !important;
+  color: #9E6240 !important;
+  font-weight: 500 !important;
+  margin: 0 0 8px !important;
+}
+
+/* Abschnitt-Überschriften */
+.articleBody :global(.landing-html-block) > section h2 {
+  font-family: var(--font-serif), Georgia, serif !important;
+  font-size: 25px !important;
+  font-weight: 600 !important;
+  line-height: 1.18 !important;
+  color: #23211C !important;
+  margin: 0 0 14px !important;
+}
+
+@media (min-width: 768px) {
+  .articleBody :global(.landing-html-block) > section h2 {
+    font-size: 30px !important;
+  }
+}
+
+.articleBody :global(.landing-html-block) > section h3 {
+  font-family: var(--font-serif), Georgia, serif !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  line-height: 1.22 !important;
+  color: #23211C !important;
+  margin: 0 0 8px !important;
+}
+
+/* Fließtext & Listen auf hellem Pergament */
+.articleBody :global(.landing-html-block) > section > div {
+  font-size: 15px !important;
+  line-height: 1.65 !important;
+  color: #2C2A24 !important;
+}
+
+.articleBody :global(.landing-html-block) > section ul > li {
+  padding: 11px 0 !important;
+  border-bottom: 1px dotted #D8C7A6 !important;
+}
+
+.articleBody :global(.landing-html-block) > section ul > li:last-child {
+  border-bottom: none !important;
+}
+
+.articleBody :global(.landing-html-block) > section strong {
+  color: #23211C !important;
+}
+
+/* Innere Vergleichs-/Checklisten-Karten (ehem. weiße runde Boxen) */
+.articleBody :global(.landing-html-block) div[style*="background:#FFFFFF"],
+.articleBody :global(.landing-html-block) div[style*="background: #FFFFFF"],
+.articleBody :global(.landing-html-block) div[style*="background:#fff"] {
+  background: #F5EFE2 !important;
+  border: 1px solid #D8C7A6 !important;
+  border-radius: 4px !important;
+  padding: 14px 14px !important;
+  color: #2C2A24 !important;
+}
+
+.articleBody :global(.landing-html-block) figure {
+  background: #F5EFE2 !important;
+  border: 1px solid #C8B182 !important;
+  border-radius: 4px !important;
+  overflow: hidden;
+}
+
+.articleBody :global(.landing-html-block) figure figcaption {
+  background: #F5EFE2 !important;
+  color: #3D3930 !important;
+  padding: 10px 12px !important;
+  border-top: 1px solid #DFD1B5;
+}
+
+/* Inline-Bilder im Artikel */
+.articleBody :global(.landing-html-block) > section > div > img {
+  border: 1.5px solid #B69B66 !important;
+  border-radius: 4px !important;
+  margin: 0 0 16px !important;
+}
+
+/* Dunkle Akzent-Sektionen (Mitternachtsblau + Antik-Gold) */
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] {
+  background: linear-gradient(160deg, #1A2454 0%, #12193C 100%) !important;
+  color: #FBF8F1 !important;
+  border: 1.5px solid #B69B66 !important;
+  outline: 1px solid rgba(200, 177, 130, 0.45);
+  outline-offset: -5px;
+}
+
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] > p:first-child {
+  color: #DFC28D !important;
+}
+
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] h2,
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] h3 {
+  color: #FBF8F1 !important;
+}
+
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] > div {
+  color: rgba(251, 248, 241, 0.9) !important;
+}
+
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] strong {
+  color: #FBF8F1 !important;
+}
+
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] div[style*="rgba(246,241,231"] {
+  border-radius: 4px !important;
+  border: 1px solid rgba(200, 177, 130, 0.4) !important;
+  padding: 12px 13px !important;
+}
+
+.articleBody :global(.landing-html-block) > section[style*="linear-gradient"] figure figcaption strong {
+  color: #23211C !important;
+}
+
+/* Markdown-Fallback im gleichen Vintage-Rahmen */
+.proseFrame {
+  background: #FBF8F1;
+  border: 1.5px solid #B69B66;
+  outline: 1px solid #C8B182;
+  outline-offset: -5px;
+  border-radius: 6px;
+  padding: 22px 16px;
+  box-shadow: 0 4px 16px rgba(56, 46, 28, 0.06);
+}
+
+@media (min-width: 768px) {
+  .proseFrame {
+    padding: 32px 30px;
+  }
+}
+
+/* ─── Vintage Share Strip ─────────────────────────────────────── */
+.shareStrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 14px 16px;
+  background: #FBF8F1;
+  border: 1px solid #C8B182;
+  border-radius: 6px;
+}
+
+.shareLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6E685B;
+  margin: 0;
+}
+
+.shareButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sharePill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #2C2A24;
+  background: #F5EFE2;
+  border: 1px solid #B69B66;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.sharePill:hover {
+  background: #EDE3CF;
+  border-color: #8C7343;
+}
+
+/* ─── Related Section ─────────────────────────────────────────── */
+.relatedSection {
+  border-top: 1px solid #D8C7A6;
+  background: #F4EFE4;
+  margin-top: 12px;
+}
+
+.relatedInner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 14px 48px;
+}
+
+.relatedEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9E6240;
+  margin: 0 0 18px;
+}

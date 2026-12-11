@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "width": 320,
+      "mode": "light",
+      "theme": "light",
+      "bg": "rgb(245, 241, 233)",
+      "title": "rgb(36, 33, 30)",
+      "storyBg": "rgb(255, 253, 248)",
+      "storyText": "rgb(36, 33, 30)",
+      "overflow": false,
+      "reloadAndBackPreserved": true,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "mode": "dark",
+      "theme": "dark",
+      "bg": "rgb(25, 29, 27)",
+      "title": "rgb(246, 243, 237)",
+      "storyBg": "rgb(37, 43, 39)",
+      "storyText": "rgb(246, 243, 237)",
+      "overflow": false,
+      "reloadAndBackPreserved": true,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "mode": "light",
+      "theme": "light",
+      "bg": "rgb(245, 241, 233)",
+      "title": "rgb(36, 33, 30)",
+      "storyBg": "rgb(255, 253, 248)",
+      "storyText": "rgb(36, 33, 30)",
+      "overflow": false,
+      "reloadAndBackPreserved": true,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "theme": "dark",
+      "bg": "rgb(25, 29, 27)",
+      "title": "rgb(246, 243, 237)",
+      "storyBg": "rgb(37, 43, 39)",
+      "storyText": "rgb(246, 243, 237)",
+      "overflow": false,
+      "reloadAndBackPreserved": true,
+      "pageErrors": []
+    },
+    {
+      "width": 590,
+      "mode": "light",
+      "theme": "light",
+      "bg": "rgb(245, 241, 233)",
+      "title": "rgb(36, 33, 30)",
+      "storyBg": "rgb(255, 253, 248)",
+      "storyText": "rgb(36, 33, 30)",
+      "overflow": false,
+      "reloadAndBackPreserved": true,
+      "pageErrors": []
+    },
+    {
+      "width": 590,
+      "mode": "dark",
+      "theme": "dark",
+      "bg": "rgb(25, 29, 27)",
+      "title": "rgb(246, 243, 237)",
+      "storyBg": "rgb(37, 43, 39)",
+      "storyText": "rgb(246, 243, 237)",
+      "overflow": false,
+      "reloadAndBackPreserved": true,
+      "pageErrors": []
+    }
+  ],
+  "autoFollowsTelegram": true
+}

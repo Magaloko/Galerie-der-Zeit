@@ -1,0 +1,18 @@
+{
+  "targetedDistinctTests": 61,
+  "targetedTestFiles": 10,
+  "postgresFixtures": true,
+  "migration127Scenarios": 7,
+  "browserCases": 18,
+  "viewportWidths": [
+    320,
+    390,
+    1440
+  ],
+  "typescript": "passed",
+  "scopedLintErrors": 0,
+  "independentReview": "no important open findings",
+  "productionDataChanged": false,
+  "deployed": false,
+  "categoryDecision": "owner-approved five jewellery to edelschmuck; Cartier to uhren; guarded migration prepared"
+}

@@ -1,0 +1,24 @@
+{
+  "applied": false,
+  "requiresOwnerDecision": false,
+  "currentInactiveCategory": {
+    "id": 6,
+    "slug": "schmuck",
+    "name": "Украшения"
+  },
+  "suggestedMapping": [
+    {
+      "product": "Пять украшений и жемчужных изделий",
+      "targetCategoryId": 10,
+      "targetCategory": "Ювелирные изделия"
+    },
+    {
+      "product": "Cartier Vendome",
+      "targetCategoryId": 11,
+      "targetCategory": "Часы"
+    }
+  ],
+  "note": "Owner-approved mapping, prepared for guarded application at a separately approved release. Not applied to production.",
+  "ownerDecision": "Пять украшений → Ювелирные изделия, Cartier → Часы",
+  "migration": "sql/127_seo_product_category_assignments.sql"
+}

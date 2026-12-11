@@ -1,0 +1,13 @@
+{
+  "productId": "a8cfba29-7965-4f6d-b611-ed1bb353c0aa",
+  "photos": 8,
+  "allSelectedFilesOver1MiB": true,
+  "telegramInitial": 5,
+  "telegramLater": 1,
+  "webLater": 2,
+  "reload": true,
+  "serviceWorkerActive": true,
+  "noAutomaticReloadDuringUpload": true,
+  "miniappAllImagesDecoded": true,
+  "pageErrors": []
+}

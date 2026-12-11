@@ -1,0 +1,239 @@
+.section {
+  background-color: #F7F3EB;
+  padding: 6px 14px 18px;
+  color: #2C2A24;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding: 0 0 48px;
+  }
+}
+
+.frame {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #FBF8F1;
+  border: 1.5px solid #B69B66;
+  border-radius: 6px;
+  padding: 5px;
+  box-shadow: 0 6px 22px rgba(56, 46, 28, 0.07);
+}
+
+@media (min-width: 1024px) {
+  .frame {
+    max-width: 100%;
+  }
+}
+
+.inner {
+  position: relative;
+  border: 1px solid #C8B182;
+  border-radius: 4px;
+  padding: 26px 18px 22px;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding: 32px 32px 28px;
+  }
+}
+
+/* Corner Ornaments */
+.corner {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+}
+
+.cornerTopLeft { top: 3px; left: 3px; }
+.cornerTopRight { top: 3px; right: 3px; transform: scaleX(-1); }
+.cornerBottomLeft { bottom: 3px; left: 3px; transform: scaleY(-1); }
+.cornerBottomRight { bottom: 3px; right: 3px; transform: scale(-1, -1); }
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9E6240;
+  margin-bottom: 8px;
+}
+
+.eyebrowLine {
+  width: 18px;
+  height: 1px;
+  background: #C8B182;
+}
+
+.eyebrowDiamond {
+  width: 4px;
+  height: 4px;
+  background: #B69B66;
+  transform: rotate(45deg);
+}
+
+.title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #2C2A24;
+  margin: 0 auto 10px;
+}
+
+.flourish {
+  width: 180px;
+  height: 16px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Dotted Specification Rows */
+.specList {
+  margin: 0 0 18px;
+}
+
+.specRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dotted #D8C7A6;
+}
+
+.specRow:last-child {
+  border-bottom: none;
+}
+
+.specRow dt {
+  font-size: 13.5px;
+  color: #6E685B;
+}
+
+.specRow dd {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #23211C;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.sku {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+}
+
+/* Diamond Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 14px 0 16px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #DFD1B5;
+}
+
+.divider span {
+  width: 5px;
+  height: 5px;
+  border: 1px solid #B69B66;
+  transform: rotate(45deg);
+  margin: 0 10px;
+}
+
+/* Subheadings */
+.subheading {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  color: #2C2A24;
+  margin: 0 0 10px;
+}
+
+/* Condition Section */
+.conditionStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #9E6240;
+  margin-bottom: 10px;
+}
+
+.diamondScale {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 2px;
+  margin-bottom: 8px;
+}
+
+.scaleDiamond {
+  width: 9px;
+  height: 9px;
+  border: 1.2px solid #B69B66;
+  background: transparent;
+  transform: rotate(45deg);
+  display: inline-block;
+}
+
+.scaleDiamondFilled {
+  background: #B69B66;
+}
+
+.conditionNote {
+  font-size: 12.5px;
+  color: #6E685B;
+  margin: 0;
+}
+
+.thinRule {
+  border: none;
+  border-top: 1px solid #E5D9C3;
+  margin: 16px 0;
+}
+
+/* Vintage Tag Pills */
+.tagPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tagPill {
+  display: inline-block;
+  padding: 5px 12px;
+  background: #F6F1E6;
+  border: 1px solid #C8B182;
+  border-radius: 999px;
+  font-size: 12.5px;
+  color: #3D3930;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.tagPill:hover {
+  background: #EFE7D6;
+  border-color: #9E8350;
+}

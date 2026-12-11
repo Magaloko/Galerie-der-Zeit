@@ -1,0 +1,186 @@
+[
+  {
+    "path": "sql/130_customer_pending_email.sql",
+    "sha256": "6ce5ea83f4dca7fe596b06b70f2ff211f356b379d204e119e0171a8a5f35a1da"
+  },
+  {
+    "path": "src/lib/__tests__/cart-surface.test.ts",
+    "sha256": "5766a08321897378fab28fed866dba2a7ce76b5b2dd0cbdcd3ff5c1f6d97e674"
+  },
+  {
+    "path": "src/lib/__tests__/db-customer-launch-audit.test.ts",
+    "sha256": "f12e9bdd760f92bf8eccd539bd31197a727dc2cff39eb990997acd217b9822bf"
+  },
+  {
+    "path": "src/lib/__tests__/request-origin.test.ts",
+    "sha256": "edd1cc1c5a3433ccbe87b6405e7ea6fbd75a1c6182a458c66e7eadc92a62642f"
+  },
+  {
+    "path": "src/lib/__tests__/telegram-auth-request.test.ts",
+    "sha256": "0e479cf0356c867129a87ce458547bb3eec4a365ffc3f8c8e3ee7499eaf5e027"
+  },
+  {
+    "path": "src/lib/__tests__/telegram-claim-delivery.test.ts",
+    "sha256": "89aaa9b0b3d4f19043ac1a357bba4e72e8951c82cbeef6e974bb8ff7ff712680"
+  },
+  {
+    "path": "src/lib/__tests__/telegram-init-data-boundary.test.ts",
+    "sha256": "65e48810f8f514a4f4cc70878a294b38466860c83144b4dc2d4ba7de1db2cfb7"
+  },
+  {
+    "path": "src/lib/__tests__/telegram-session-revocation.test.ts",
+    "sha256": "2bea741761e75dd0261744935c66f073e8d1a09d2d968092bb9bd1f590706da7"
+  },
+  {
+    "path": "src/lib/__tests__/wishlist-client-errors.test.tsx",
+    "sha256": "52fcc233ef431d11c7b42642029cbf7b332fd35c9464abbcbf88f0e757bb1b12"
+  },
+  {
+    "path": "src/lib/__tests__/wishlist-identity.test.ts",
+    "sha256": "ee6102a6482cd98dcef553a071791120e2def0d0542f693d7c609f8ab4588310"
+  },
+  {
+    "path": "src/lib/cart-surface.ts",
+    "sha256": "f9bb606c5c9eead64f9e569cd23a5985aad79a40f8632425cd9181e53a89959c"
+  },
+  {
+    "path": "src/lib/customer-session.ts",
+    "sha256": "dfe22aa58c89815651e5b4f29b57648ca924ac83f1a9cd52f957249fb2647a71"
+  },
+  {
+    "path": "src/lib/security/request-origin.ts",
+    "sha256": "cf0408a9a0e05844ec2362c95434e6928e580787b6046c63f50fcefdb9ad0f15"
+  },
+  {
+    "path": "src/lib/wishlist-identity.ts",
+    "sha256": "34592676027911dcd2bf00876f4b0884721e436ce39d9fd635bb9bf4cf2cee5d"
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "bfd19bd9584467e945d629d2fe45659ac9f4eda65a664cff0649e55ce0c507a2"
+  },
+  {
+    "path": "package.json",
+    "sha256": "7ced360927b3ea0b7218b5e81e500b3a299c77140a95250aa19bd6776b8c825c"
+  },
+  {
+    "path": "src/__tests__/proxy.test.ts",
+    "sha256": "c3def34b2392db249b0f057efdc57c4d306191964e3df9ac39df852b2d272f73"
+  },
+  {
+    "path": "src/app/(public)/wunschliste/wunschliste-client.tsx",
+    "sha256": "d087b64a07b0871a06a0fe605f3b5a0072cf6625c9436d446c8d30a24491dcde"
+  },
+  {
+    "path": "src/app/(telegram)/tg/auth-gate.tsx",
+    "sha256": "a3135a6e7eb5af54072d15ea0b92ed309f3f63b6e25d87e2628bd31d8ae984da"
+  },
+  {
+    "path": "src/app/(telegram)/tg/discovery-deck.tsx",
+    "sha256": "a1344ea04a022c69cde2a293b2f223663eec0733653f7aea2723e523d2cb45b8"
+  },
+  {
+    "path": "src/app/(telegram)/tg/heart-toggle.tsx",
+    "sha256": "6ede4fa32be743ab847edfb83ddbe50944ae421cd2e690fe6365fc6c4e01b299"
+  },
+  {
+    "path": "src/app/(telegram)/tg/profil/claim-init-form.tsx",
+    "sha256": "ff0ce8d0f0a51b6dbc99e28644041b76d5f5b0bf12b630e8666e1d7cdcefa1a2"
+  },
+  {
+    "path": "src/app/(telegram)/tg/profil/email-add-form.tsx",
+    "sha256": "f3cdac5fc3d84022082407bd9927e8712af7cbf9c2b4d65b99e7fe89b3e490e8"
+  },
+  {
+    "path": "src/app/(telegram)/tg/wunschliste/page.tsx",
+    "sha256": "070daa202d902ecdffde2154ba7637b30b7f23edab537db0ccf66aeac9b11022"
+  },
+  {
+    "path": "src/app/(telegram)/tg/wunschliste/wunschliste-client.tsx",
+    "sha256": "c0c468251c11a12bd105454f368eabce431aeaf2e4f182366318872ebc50cd6e"
+  },
+  {
+    "path": "src/app/api/cart/route.ts",
+    "sha256": "75c12a8645610cd91281575dd4e27eff900bf84dea58eaeaa5fd0a0e47a693bc"
+  },
+  {
+    "path": "src/app/api/telegram/auth/route.ts",
+    "sha256": "2c75cc74a9141c86a13af4e8ad5cc1afa334852dda19d36586b1a563608a8f29"
+  },
+  {
+    "path": "src/app/api/telegram/checkout/route.ts",
+    "sha256": "6560af95e3ff28f005bf7bdca2130ed3752888c3b888dae03da1f2948b140aff"
+  },
+  {
+    "path": "src/app/api/telegram/claim-init/route.ts",
+    "sha256": "161bb1219497bde4d48a2c1ae18b31ecca6b0f7ddf4fda214b6b9bf667344dbb"
+  },
+  {
+    "path": "src/app/api/telegram/email-add/route.ts",
+    "sha256": "60de419872d02d74eb0c4be2b209269bfd99faff7d0b63048bbf885540bbed99"
+  },
+  {
+    "path": "src/app/api/wunschliste/route.ts",
+    "sha256": "2560e2c26a3ccbc389d2d40ac1a9706cd28b369b9d06a8ceedc48c0d358dbbc6"
+  },
+  {
+    "path": "src/app/kunde/bestaetigt/page.tsx",
+    "sha256": "f45b9c93fd998a75adb77f0a9d0582a0df3fb7ed940719e94cad24524140affe"
+  },
+  {
+    "path": "src/app/kunde/telegram-claim/actions.ts",
+    "sha256": "6534638e904af79aa961caa5fd8019de1dd2212a4ec4fe4038018d8deffda90c"
+  },
+  {
+    "path": "src/hooks/use-cart-sync.ts",
+    "sha256": "c7b6cfddf0b6a3961445f78567db0c95935f40503e148a70ecfd71a941e93a64"
+  },
+  {
+    "path": "src/lib/__tests__/admin-auth-boundaries.test.ts",
+    "sha256": "a9689633e87b1a48459af2782756c096deeccf2de0351c0335949033b82e11cc"
+  },
+  {
+    "path": "src/lib/__tests__/db-customer-telegram.test.ts",
+    "sha256": "635a4dbe277f27e27738d38ade4ce2a85c11feb529ce3e77b8bfa7345e49b0be"
+  },
+  {
+    "path": "src/lib/__tests__/wishlist-receipt.test.ts",
+    "sha256": "be0306f93aad2ff2136ef606be1734e80f7d56ddaf2389a27a10cb5f2d476eb0"
+  },
+  {
+    "path": "src/lib/auth/config.ts",
+    "sha256": "c18944c29ce715ad403489aa61880a34e317855df2d9400b0c8515b75ead66cc"
+  },
+  {
+    "path": "src/lib/db/customer-auth.ts",
+    "sha256": "7a3172b4781a7f51f004ff8a626aaf7bc392726f0c9b34ae6c04b31bfadc2caf"
+  },
+  {
+    "path": "src/lib/db/customer-telegram-claim.ts",
+    "sha256": "3f780938a253b57941fe6e732e943fc0d0acd4cab44728cb07467c348868cb14"
+  },
+  {
+    "path": "src/lib/db/customer-telegram.ts",
+    "sha256": "b6782e81f34050a3d0fabeefb08d11e9cbc28c69481f42c265f445dfa6548415"
+  },
+  {
+    "path": "src/lib/db/wunschliste.ts",
+    "sha256": "ab0bca95ac145622224a9d16056b906a9623c3e4e2a158839006cd3927e17e43"
+  },
+  {
+    "path": "src/lib/storage/upload.ts",
+    "sha256": "5504e764f5e42c52d50d39d83eb10df9f661626bcdb2e07775fe45e49f5a3e42"
+  },
+  {
+    "path": "src/lib/telegram/webapp-auth.ts",
+    "sha256": "3559698618975c00f4a0e307bad5711d157c9544b7469bb4c897bbd07533ea2f"
+  },
+  {
+    "path": "src/lib/telegram/webapp-session.ts",
+    "sha256": "fb6469c94dbfa116cddd987e877475ffac6721d5061a252d4da9ba2e23466f8b"
+  },
+  {
+    "path": "src/proxy.ts",
+    "sha256": "cfd1af82e93fb12c320f24b3be4ca5a2e480d132d5037a45bcfcf8676e034fa8"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "publicItems": 5,
+  "galleryPhotos": 1,
+  "dtoWhitelist": true,
+  "validation": true,
+  "cases": [
+    {
+      "width": 320,
+      "theme": "light",
+      "livePublicApi": true,
+      "authSdkFixture": true,
+      "photoSkipUndoDialogGrid": true,
+      "loopBoundary": true,
+      "startAppProductAndInquiry": true,
+      "blockedMutations": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "livePublicApi": true,
+      "authSdkFixture": true,
+      "photoSkipUndoDialogGrid": true,
+      "loopBoundary": true,
+      "startAppProductAndInquiry": true,
+      "blockedMutations": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "livePublicApi": true,
+      "authSdkFixture": true,
+      "photoSkipUndoDialogGrid": true,
+      "loopBoundary": true,
+      "startAppProductAndInquiry": true,
+      "blockedMutations": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "livePublicApi": true,
+      "authSdkFixture": true,
+      "photoSkipUndoDialogGrid": true,
+      "loopBoundary": true,
+      "startAppProductAndInquiry": true,
+      "blockedMutations": 0,
+      "pageErrors": []
+    }
+  ]
+}

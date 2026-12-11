@@ -1,0 +1,18 @@
+{
+  "date":"2026-11-19",
+  "userAuthorization":"Опубликовать",
+  "pullRequest":"https://github.com/Magaloko/GalerieDuTemps/pull/51",
+  "applicationCommit":"c5be35ffdd241944591d901f308fb29161f45023",
+  "reviewedCommit":"383f515f95294416f63ec7432f951e931c25cc5b",
+  "applicationTreeMatchesReviewed":true,
+  "coolify":{"deployment":4222,"finishedAt":"2026-11-19T20:06:33Z","container":"b92bf6364d8f","healthy":true},
+  "readOnlyDatabaseDryRun":{"pendingMigrations":[],"migrationsApplied":false},
+  "rollbackImage":"rollback/galeriedutemps:before-product-header-20261119",
+  "privateBaselineDirectory":"/root/backups/galeriedutemps/product-header-release-20261119",
+  "liveVerification":{"businessDataUnchanged":true,"migrationLedgerUnchanged":true,"criticalEnvironmentUnchanged":true,"persistentMountsUnchanged":true,"products":108,"customers":3,"orders":4,"httpChecksPassed":5,"browserWidths":[390,320],"themes":["light","dark"],"nextProductPassed":true,"catalogueReturnPassed":true,"overflow":false,"sdkAuthFixtureLocalOnly":true,"productionRequestsReadOnly":true},
+  "pullRequestCI":{"build":44602534638,"test":44602534625,"passed":true,"tests":1498,"coverageTests":1498,"testFiles":216,"skipped":0},
+  "mainCI":{"build":44604468152,"test":44604467943,"buildPassed":true,"testStatus":"passed","tests":1498,"coverageTests":1498,"skipped":0,"failed":0,"coverageFinishedAt":"2026-11-19T20:13:35Z"},
+  "realAccountOrOrderCreated":false,
+  "realMessageOrEmailSent":false,
+  "temporaryPreviewStopped":true
+}

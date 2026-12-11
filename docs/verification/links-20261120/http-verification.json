@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-19T23:34:30.792Z",
+  "results": [
+    {
+      "name": "mobile-browser",
+      "status": 200,
+      "serverRenderedLinks": true,
+      "metadata": true
+    },
+    {
+      "name": "share-preview",
+      "status": 200,
+      "serverRenderedLinks": true,
+      "metadata": true
+    },
+    {
+      "name": "share-image",
+      "status": 200
+    }
+  ]
+}

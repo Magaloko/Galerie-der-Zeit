@@ -1,0 +1,61 @@
+{
+  "at": "2026-11-19T17:09:19.183Z",
+  "base": "https://galerie.apps.dadakaev.tech",
+  "results": [
+    {
+      "name": "database health",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "catalog",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "customer profile",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "logged-out linking page",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "guest identity",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "malformed auth rejected",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "name": "forged auth rejected",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "name": "forged registration rejected",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "name": "forged email linking rejected",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "name": "cross-site wishlist mutation denied",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "name": "private photo denied",
+      "status": 404,
+      "passed": true
+    }
+  ]
+}

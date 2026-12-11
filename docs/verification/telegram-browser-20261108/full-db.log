@@ -1,0 +1,10 @@
+
+> galeriedutemps@0.1.0 test:db
+> bash scripts/test-with-postgres.sh --hookTimeout=120000 --testTimeout=30000 --reporter=json --outputFile=/root/.hermes/cache/scratch/gdt-handoff/full-db.json
+
+Test-DB bereit: PostgreSQL 16 auf localhost:32836 (Container wird automatisch entfernt)
+
+> galeriedutemps@0.1.0 test
+> vitest run --hookTimeout=120000 --testTimeout=30000 --reporter=json --outputFile=/root/.hermes/cache/scratch/gdt-handoff/full-db.json
+
+JSON report written to /root/.hermes/cache/scratch/gdt-handoff/full-db.json

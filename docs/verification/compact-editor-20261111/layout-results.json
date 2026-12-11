@@ -1,0 +1,98 @@
+[
+  {
+    "width": 320,
+    "readinessHeight": 78,
+    "dockHeight": 147,
+    "rowY": [
+      109.5,
+      109.5,
+      109.5,
+      109.5
+    ],
+    "labels": [
+      {
+        "text": "Фото",
+        "clipped": false
+      },
+      {
+        "text": "Цена",
+        "clipped": false
+      },
+      {
+        "text": "Категория",
+        "clipped": false
+      },
+      {
+        "text": "Название",
+        "clipped": false
+      }
+    ],
+    "overflow": false,
+    "buttonHeight": 44,
+    "buttonFont": "14px"
+  },
+  {
+    "width": 390,
+    "readinessHeight": 78,
+    "dockHeight": 147,
+    "rowY": [
+      109.5,
+      109.5,
+      109.5,
+      109.5
+    ],
+    "labels": [
+      {
+        "text": "Фото",
+        "clipped": false
+      },
+      {
+        "text": "Цена",
+        "clipped": false
+      },
+      {
+        "text": "Категория",
+        "clipped": false
+      },
+      {
+        "text": "Название",
+        "clipped": false
+      }
+    ],
+    "overflow": false,
+    "buttonHeight": 44,
+    "buttonFont": "14px"
+  },
+  {
+    "width": 590,
+    "readinessHeight": 78,
+    "dockHeight": 147,
+    "rowY": [
+      109.5,
+      109.5,
+      109.5,
+      109.5
+    ],
+    "labels": [
+      {
+        "text": "Фото",
+        "clipped": false
+      },
+      {
+        "text": "Цена",
+        "clipped": false
+      },
+      {
+        "text": "Категория",
+        "clipped": false
+      },
+      {
+        "text": "Название",
+        "clipped": false
+      }
+    ],
+    "overflow": false,
+    "buttonHeight": 44,
+    "buttonFont": "14px"
+  }
+]

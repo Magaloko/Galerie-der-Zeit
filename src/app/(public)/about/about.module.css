@@ -1,0 +1,485 @@
+.page {
+  background-color: #F7F3EB;
+  color: #2C2A24;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 20px 14px 48px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 40px 32px 72px;
+  }
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Shared Ornate Frame */
+.frame {
+  background: #FBF8F1;
+  border: 1.5px solid #B69B66;
+  border-radius: 6px;
+  padding: 5px;
+  box-shadow: 0 6px 22px rgba(56, 46, 28, 0.07);
+}
+
+.inner {
+  position: relative;
+  border: 1px solid #C8B182;
+  border-radius: 4px;
+  padding: 26px 18px 24px;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding: 38px 42px 34px;
+  }
+}
+
+.corner {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+}
+
+.cornerTopLeft { top: 3px; left: 3px; }
+.cornerTopRight { top: 3px; right: 3px; transform: scaleX(-1); }
+.cornerBottomLeft { bottom: 3px; left: 3px; transform: scaleY(-1); }
+.cornerBottomRight { bottom: 3px; right: 3px; transform: scale(-1, -1); }
+
+/* Eyebrow & Flourish */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9E6240;
+  margin-bottom: 10px;
+}
+
+.eyebrowLine {
+  width: 20px;
+  height: 1px;
+  background: #C8B182;
+}
+
+.eyebrowDiamond {
+  width: 4px;
+  height: 4px;
+  background: #B69B66;
+  transform: rotate(45deg);
+}
+
+.flourish {
+  width: 180px;
+  height: 16px;
+  display: block;
+  margin: 12px auto 0;
+}
+
+/* 1. Hero Cover */
+.heroHeader {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.heroTitle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(32px, 7.5vw, 48px);
+  font-weight: 600;
+  line-height: 1.08;
+  color: #162C46;
+  margin: 0 0 8px;
+}
+
+.heroSub {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(17px, 4.2vw, 22px);
+  font-weight: 600;
+  color: #B45A2B;
+  margin: 0 0 6px;
+}
+
+.heroMeta {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5C574C;
+  margin: 0;
+}
+
+.heroImageFrame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border: 2px solid #9E8350;
+  outline: 1px solid #D8C59E;
+  outline-offset: -4px;
+  background: #EAE3D5;
+  overflow: hidden;
+  border-radius: 3px;
+  box-shadow: inset 0 0 14px rgba(22, 44, 70, 0.16);
+}
+
+.heroImageFrame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 2. Who We Are */
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(28px, 6.5vw, 38px);
+  font-weight: 600;
+  line-height: 1.12;
+  color: #162C46;
+  margin: 0;
+}
+
+.proseCenter {
+  max-width: 640px;
+  margin: 0 auto 18px;
+  text-align: center;
+}
+
+.proseCenter p {
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: #2C2A24;
+  margin: 0 0 12px;
+}
+
+.proseCenter p:last-child {
+  margin-bottom: 0;
+}
+
+.accentName {
+  color: #B45A2B;
+  font-weight: 600;
+}
+
+.valuesRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.valuePill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(194, 103, 53, 0.5);
+  background: #FFFDF9;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #B45A2B;
+}
+
+.miniFounders {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px 28px;
+  margin-bottom: 18px;
+}
+
+.miniFounder {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.miniAvatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #C99A49;
+  box-shadow: 0 4px 12px rgba(22, 44, 70, 0.14);
+}
+
+.miniName {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #162C46;
+  line-height: 1.1;
+}
+
+.miniCity {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #B45A2B;
+  margin-top: 2px;
+}
+
+.quoteBanner {
+  border-radius: 14px;
+  padding: 18px 20px;
+  border: 1px solid rgba(226, 190, 120, 0.6);
+  text-align: center;
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-size: clamp(16px, 4vw, 19px);
+  line-height: 1.42;
+  color: #FFF9EF;
+}
+
+.quoteTerra {
+  background: linear-gradient(135deg, #C46836 0%, #B25728 100%);
+}
+
+.quoteNavy {
+  background: linear-gradient(135deg, #162C46 0%, #1F3958 100%);
+}
+
+/* 3. Founder Split Cards (Yana & Kamilla) */
+.founderLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (min-width: 768px) {
+  .founderLayout {
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    align-items: center;
+    gap: 28px;
+  }
+}
+
+.founderPortraitWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portraitRing {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #E2BE78 0%, #C99A49 52%, #C26735 100%);
+  box-shadow: 0 10px 24px rgba(22, 44, 70, 0.16);
+}
+
+@media (min-width: 768px) {
+  .portraitRing {
+    width: 196px;
+    height: 196px;
+  }
+}
+
+.portraitRing img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid #FBF8F1;
+}
+
+.portraitCaption {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.pcName {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #162C46;
+}
+
+.pcDot {
+  color: #C99A49;
+  font-size: 12px;
+}
+
+.pcCity {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #B45A2B;
+}
+
+.founderText p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #2C2A24;
+  margin: 0 0 12px;
+}
+
+.founderText p:last-child {
+  margin-bottom: 0;
+}
+
+/* Custom Sourcing Checklist */
+.orderCard {
+  background: #F6F1E6;
+  border: 1px solid #D8C7A6;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 14px 0 16px;
+}
+
+.orderTitle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: #B45A2B;
+  margin: 0 0 10px;
+}
+
+.orderGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 7px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 520px) {
+  .orderGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.orderGrid li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13.5px;
+  color: #162C46;
+  font-weight: 500;
+}
+
+.orderGrid li::before {
+  content: "✦";
+  color: #B45A2B;
+  font-size: 10px;
+  flex-shrink: 0;
+}
+
+.trustCard {
+  background: #F6F1E6;
+  border: 1px solid #D8C7A6;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 14px 0 16px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #162C46;
+}
+
+/* Buttons & CTA */
+.ctaBox {
+  text-align: center;
+}
+
+.ctaTitle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(24px, 5.5vw, 32px);
+  font-weight: 600;
+  color: #162C46;
+  margin: 0 0 8px;
+}
+
+.ctaSub {
+  font-size: 14px;
+  color: #5C574C;
+  max-width: 480px;
+  margin: 0 auto 20px;
+  line-height: 1.5;
+}
+
+.ctaButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .ctaButtons {
+    flex-direction: row;
+    justify-content: center;
+    max-width: none;
+  }
+}
+
+.btnPrimary {
+  display: inline-block;
+  background: #2B261D;
+  border: 1px solid #B69B66;
+  border-radius: 6px;
+  padding: 3px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btnPrimaryInner {
+  display: block;
+  border: 1px solid rgba(198, 173, 120, 0.45);
+  border-radius: 4px;
+  padding: 10px 24px;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #DFC896;
+  text-align: center;
+}
+
+.btnPrimary:hover {
+  background: #1F1B14;
+}
+
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px 22px;
+  background: #FBF8F1;
+  border: 1px solid #B69B66;
+  border-radius: 6px;
+  color: #2C2A24;
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.btnSecondary:hover {
+  background: #F0E8D6;
+  border-color: #8C7343;
+}

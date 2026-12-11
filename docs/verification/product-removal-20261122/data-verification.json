@@ -1,0 +1,26 @@
+{
+  "changedTables": [],
+  "checkedTables": 18,
+  "criticalEnvironmentUnchanged": true,
+  "mountsUnchanged": true,
+  "counts": {
+    "produkte": 97,
+    "produktbilder": 75,
+    "customers": 3,
+    "orders": 4,
+    "order_items": 5,
+    "leads": 6,
+    "lead_messages": 5,
+    "benutzer": 5,
+    "kanal_konten": 2,
+    "telegram_product_posts": 15,
+    "schema_migrations": 134,
+    "payment_provider_records": 0,
+    "inventory_reservations": 0,
+    "stock_movements": 7,
+    "draft_orders": 0,
+    "draft_order_items": 0,
+    "vip_previews": 1,
+    "telegram_channel_drafts": 0
+  }
+}
