@@ -24,7 +24,7 @@ export function CopyButton({ text, label }: { text: string; label: string }) {
       }}
     >
       {done ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-      {done ? "Скопировано" : label}
+      {done ? "Copied" : label}
     </button>
   );
 }

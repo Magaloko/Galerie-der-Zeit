@@ -7,7 +7,7 @@ import { ArrowRight } from "lucide-react";
 import { getDictionary } from "@/i18n";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "Моя коллекция" };
+export const metadata: Metadata = { title: "My Collection" };
 export const dynamic = "force-dynamic";
 
 export default async function MeineSammlungPage() {
@@ -18,7 +18,7 @@ export default async function MeineSammlungPage() {
     ownedItemsFuerCustomer(session.user.id).catch(() => []),
     getDictionary(),
   ]);
-  const bcp47 = locale === "en" ? "en-US" : "ru-RU";
+  const bcp47 = "en-US";
   const fmtDatum = (iso: string) =>
     new Date(iso).toLocaleDateString(bcp47, { year: "numeric", month: "long", day: "numeric" });
 

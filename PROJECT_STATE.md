@@ -1,5 +1,12 @@
 ﻿# PROJECT_STATE — Galerie der Zeit
 
+## Brand Logos, PWA Icons, Secondary Pages & Coolify Guide — 12 December 2026
+
+2026-12-12 02:04 UTC · (this commit) · Final launch polish for **Galerie der Zeit**:
+- **Brand Emblem & PWA Icons:** Replaced `"du Temps"` with `"der Zeit"` in `public/images/galerie-logo.png`, `galerie-logo-red.png`, `galerie-logo-extended.png`, and `galerie-logo-red-extended.png` (preserving exact spotlight geometry, watermark removed), regenerated all PWA/Apple icons via `npm run gen:icons`, and localized `src/app/opengraph-image.tsx`.
+- **Remaining Customer Flows:** Localized `/checkout/*`, `TrustStrip`, `/datenschutz`, `/impressum`, `/widerruf`, `/instagram`, and `/kunde/*` (profile, orders, collection, password reset, B2B, Telegram claim) to English & USD.
+- **Deployment Guide:** Added `COOLIFY_SETUP.md` with required/optional ENV variables and the 3-step launch checklist.
+
 ## Initial Fork & English / USD Localization — 11 December 2026
 
 2026-12-12 01:55 UTC · `31b772f` · Initial push to `https://github.com/Magaloko/Galerie-der-Zeit` — independent English-language clone **Galerie der Zeit** (`galerie-der-zeit`) created from the verified Galerie du Temps baseline:

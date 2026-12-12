@@ -4,8 +4,8 @@ import { systemEinstellungenLaden } from "@/lib/db/system-einstellungen";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:       "Реквизиты",
-  description: "Сведения и контакты онлайн-магазина Galerie der Zeit.",
+  title:       "Legal Notice",
+  description: "Company details and contact information for Galerie der Zeit, Vienna.",
   alternates:  { canonical: "/impressum" },
 };
 export const revalidate = 3600;
@@ -25,7 +25,7 @@ export default async function ImpressumPage() {
 
         <header className="pb-6" style={{ borderBottom: "1px solid var(--color-line)" }}>
           <p className="text-[11px] uppercase font-medium mb-2" style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}>
-            Реквизиты
+            Legal Notice
           </p>
           <h1
             style={{
@@ -35,7 +35,7 @@ export default async function ImpressumPage() {
               lineHeight: 1,
             }}
           >
-            Реквизиты компании
+            Imprint &amp; Gallery Details
           </h1>
           <p
             className="mt-3 text-sm"
@@ -45,7 +45,7 @@ export default async function ImpressumPage() {
               color:      "var(--color-ink-soft)",
             }}
           >
-            Контактные данные онлайн-магазина.
+            Official seller and contact information for Galerie der Zeit · Vienna, Austria.
           </p>
         </header>
 
@@ -60,24 +60,30 @@ export default async function ImpressumPage() {
               fontSize:   13,
             }}
           >
-            Полные сведения о продавце уточняются. Перед оплатой вы можете запросить их по указанным ниже контактам.
+            Full corporate registration details are currently being finalized. You may request complete seller documentation at any time prior to purchase using the contact details below.
           </div>
         )}
 
         <article className="space-y-7 text-sm leading-relaxed">
 
-          <Section title="Сведения о продавце">
+          <Section title="Gallery &amp; Seller">
             <p style={{ color: "var(--color-ink)" }}>
               {sys.firma_name || "Galerie der Zeit"}<br/>
-              {hasMinimalData && <>{sys.firma_strasse}<br/></>}
-              {hasMinimalData && <>{[sys.firma_plz, sys.firma_ort].filter(Boolean).join(" ")}<br/></>}
-              {hasMinimalData && sys.firma_land}
+              {hasMinimalData ? (
+                <>
+                  {sys.firma_strasse}<br/>
+                  {[sys.firma_plz, sys.firma_ort].filter(Boolean).join(" ")}<br/>
+                  {sys.firma_land}
+                </>
+              ) : (
+                <>Vienna, Austria</>
+              )}
             </p>
           </Section>
 
-          <Section title="Контактные данные">
+          <Section title="Contact Information">
             <p>
-              E-mail:{" "}
+              Email:{" "}
               <a
                 href={`mailto:${email}`}
                 style={{ color: "var(--color-coral)", textDecoration: "underline", textUnderlineOffset: 2 }}
@@ -86,7 +92,7 @@ export default async function ImpressumPage() {
               </a>
               <br/>
               {sys.firma_telefon && (
-                <>Телефон:{" "}
+                <>Phone:{" "}
                   <a
                     href={`tel:+${sys.firma_telefon.replace(/\D/g, "")}`}
                     style={{ color: "var(--color-coral)" }}
@@ -99,43 +105,44 @@ export default async function ImpressumPage() {
           </Section>
 
           {(sys.firma_steuer_id || sys.firma_ust_id || sys.firma_handelsregister) && (
-            <Section title="Регистрационные данные">
-              {sys.firma_handelsregister && <p>БИН / Регистрационный номер: <b style={{ color: "var(--color-ink)" }}>{sys.firma_handelsregister}</b></p>}
-              {sys.firma_steuer_id       && <p>ИИН / Налоговый номер: <b style={{ color: "var(--color-ink)" }}>{sys.firma_steuer_id}</b></p>}
-              {sys.firma_ust_id          && <p>НДС-номер: <b style={{ color: "var(--color-ink)" }}>{sys.firma_ust_id}</b></p>}
+            <Section title="Registration &amp; Tax Details">
+              {sys.firma_handelsregister && <p>Commercial Register / Registration No.: <b style={{ color: "var(--color-ink)" }}>{sys.firma_handelsregister}</b></p>}
+              {sys.firma_steuer_id       && <p>Tax Identification No.: <b style={{ color: "var(--color-ink)" }}>{sys.firma_steuer_id}</b></p>}
+              {sys.firma_ust_id          && <p>VAT ID (UID): <b style={{ color: "var(--color-ink)" }}>{sys.firma_ust_id}</b></p>}
             </Section>
           )}
 
-          <Section title="Ответственность за содержание">
+          <Section title="Editorial Responsibility">
             <p>
-              За содержание данного сайта отвечает {sys.firma_name || "Galerie der Zeit"}.
-              Доступные сведения о каждом предмете размещаются в его карточке.
-              Дополнительные фотографии и пояснения можно запросить перед заказом.
+              {sys.firma_name || "Galerie der Zeit"} is responsible for all editorial content published on this website.
+              All known provenance, condition notes, and measurements are disclosed on each object&apos;s catalog page.
+              Additional high-resolution photographs and condition reports are available upon request before ordering.
             </p>
           </Section>
 
-          <Section title="Авторские права">
+          <Section title="Copyright">
             <p>
-              Все тексты, фотографии и графические материалы на этом сайте защищены
-              авторским правом. Использование возможно только с письменного разрешения
-              правообладателя. © {new Date().getFullYear()} {sys.firma_name || "Galerie der Zeit"}.
+              All texts, photographs, and visual materials on this website are protected by copyright.
+              Any reproduction or commercial use requires prior written permission from the rights holder.
+              © {new Date().getFullYear()} {sys.firma_name || "Galerie der Zeit"}.
             </p>
           </Section>
 
-          <Section title="Возврат и обмен">
+          <Section title="Returns &amp; Exchanges">
             <p>
-              Информация о возврате и обращениях по заказу — на странице <a href="/widerruf" style={{ color: "var(--color-coral)", textDecoration: "underline", textUnderlineOffset: 2 }}>условий возврата</a>. Если нужна дополнительная информация, свяжитесь с нами до оплаты.
+              For full details on returns, cancellations, and worldwide shipping claims, please consult our{" "}
+              <a href="/widerruf" style={{ color: "var(--color-coral)", textDecoration: "underline", textUnderlineOffset: 2 }}>
+                Returns &amp; Cancellation Policy
+              </a>. If you have any questions prior to purchase, our concierge team is glad to assist.
             </p>
           </Section>
-
-
 
         </article>
 
         <div className="mt-10 flex flex-wrap gap-4 text-sm" style={{ color: "var(--color-coral-deep)" }}>
-          <a href="/agb" className="underline">Публичная оферта (AGB)</a>
-          <a href="/widerruf" className="underline">Возврат и обмен</a>
-          <a href="/datenschutz" className="underline">Политика конфиденциальности</a>
+          <a href="/agb" className="underline">Terms &amp; Conditions</a>
+          <a href="/widerruf" className="underline">Returns &amp; Cancellation</a>
+          <a href="/datenschutz" className="underline">Privacy Policy</a>
         </div>
       </main>
       <SiteFooter />

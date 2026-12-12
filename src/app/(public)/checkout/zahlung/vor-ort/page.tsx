@@ -9,7 +9,7 @@ import { MapPin, Clock, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Самовывоз",
+  title: "Gallery Pickup",
   robots: { index: false, follow: false },
 };
 export const dynamic = "force-dynamic";
@@ -52,7 +52,7 @@ export default async function VorOrtZahlungPage({
   const reference = order.payment_reference ?? `GDT-${String(order.order_number).padStart(4, "0")}`;
   const meta      = (order.payment_meta ?? {}) as { reserve_bis?: string };
   const reserveBis = meta.reserve_bis
-    ? new Date(meta.reserve_bis).toLocaleString("ru-RU", {
+    ? new Date(meta.reserve_bis).toLocaleString("en-US", {
         day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit",
       })
     : null;
@@ -66,7 +66,7 @@ export default async function VorOrtZahlungPage({
             className="text-[11px] uppercase font-medium mb-3"
             style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
           >
-            🏛 Самовывоз
+            🏛 Gallery Pickup
           </p>
           <h1
             style={{
@@ -76,7 +76,7 @@ export default async function VorOrtZahlungPage({
               lineHeight: 1.05,
             }}
           >
-            Заказ забронирован — <em className="font-italic" style={{ color: "var(--color-coral)", fontStyle: "italic" }}>{reference}</em>
+            Order Reserved — <em className="font-italic" style={{ color: "var(--color-coral)", fontStyle: "italic" }}>{reference}</em>
           </h1>
           <p
             className="mt-4 text-sm leading-relaxed"
@@ -86,8 +86,7 @@ export default async function VorOrtZahlungPage({
               color:      "var(--color-ink-soft)",
             }}
           >
-            Мы держим товар для тебя до момента самовывоза. Оплата на месте —
-            картой или наличными в галерее.
+            We are holding your piece for collection. Payment is due on site by card or cash at the gallery.
           </p>
         </header>
 
@@ -97,26 +96,26 @@ export default async function VorOrtZahlungPage({
         >
           <Row
             icon={<MapPin className="w-4 h-4" />}
-            label="Адрес"
-            value={ms["payment.vor_ort.adresse"] || "Алматы"}
+            label="Address"
+            value={ms["payment.vor_ort.adresse"] || "Vienna, Austria"}
           />
           <Row
             icon={<Clock className="w-4 h-4" />}
-            label="Часы работы"
-            value={ms["payment.vor_ort.oeffnungszeiten"] || "Mo–Fr 10:00–18:00"}
+            label="Opening Hours"
+            value={ms["payment.vor_ort.oeffnungszeiten"] || "Mon–Fri 10:00–18:00"}
           />
           {reserveBis && (
             <Row
               icon={<span aria-hidden>⏳</span>}
-              label="Резерв до"
+              label="Reserved Until"
               value={reserveBis}
               highlight
             />
           )}
           <Row
             icon={<span aria-hidden>💰</span>}
-            label="К оплате на месте"
-            value={formatPreis(order.total_cents / 100, (order.waehrung as "KZT"|"EUR"|"USD"|"RUB") ?? "KZT")}
+            label="Due on Collection"
+            value={formatPreis(order.total_cents / 100, (order.waehrung as "KZT"|"EUR"|"USD"|"RUB") ?? "USD")}
             highlight
           />
         </section>
@@ -129,11 +128,11 @@ export default async function VorOrtZahlungPage({
             color:      "var(--color-ink-soft)",
           }}
         >
-          Назови в галерее свой номер <code style={{
+          Please present your reference number <code style={{
             background: "#fff", padding: "1px 6px",
             border: "1px solid var(--color-line)",
             fontFamily: "var(--font-mono)", fontSize: 12,
-          }}>{reference}</code> — сотрудник найдёт твой заказ.
+          }}>{reference}</code> at the gallery — our team will have your order ready.
         </div>
 
         <Link
@@ -141,7 +140,7 @@ export default async function VorOrtZahlungPage({
           className="btn-coral btn-coral-lg w-full"
           style={{ minHeight: 48, touchAction: "manipulation" }}
         >
-          К заказу <ArrowRight className="w-4 h-4" />
+          View Order <ArrowRight className="w-4 h-4" />
         </Link>
       </div>
     </div>

@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 import type { OrderStatus } from "@/types/commerce";
 import { getDictionary } from "@/i18n";
 
-export const metadata: Metadata = { title: "Мои заказы" };
+export const metadata: Metadata = { title: "My Orders" };
 export const dynamic = "force-dynamic";
 
 const STATUS_COLOR: Record<OrderStatus, string> = {
@@ -28,7 +28,7 @@ export default async function MeineBestellungenPage() {
     ordersFuerCustomer(session.user.id),
     getDictionary(),
   ]);
-  const bcp47 = locale === "kz" ? "ru-RU" : locale === "en" ? "en-US" : "ru-RU";
+  const bcp47 = "en-US";
 
   const STATUS_LABEL: Record<OrderStatus, string> = {
     pending:   t.kunde.status_pending,
@@ -149,7 +149,7 @@ export default async function MeineBestellungenPage() {
 }
 
 function orderCurrency(value: string | null | undefined): Currency {
-  return value === "EUR" || value === "USD" || value === "RUB" || value === "KZT" ? value : "KZT";
+  return value === "EUR" || value === "USD" || value === "RUB" || value === "KZT" ? value : "USD";
 }
 
 function EmptyOrders({ t }: { t: Awaited<ReturnType<typeof getDictionary>>["t"] }) {
@@ -190,7 +190,7 @@ function EmptyOrders({ t }: { t: Awaited<ReturnType<typeof getDictionary>>["t"] 
           color:      "var(--color-ink-soft)",
         }}
       >
-        Самое время выбрать что-то особенное.
+        The perfect moment to discover something extraordinary.
       </p>
       <Link
         href="/katalog"

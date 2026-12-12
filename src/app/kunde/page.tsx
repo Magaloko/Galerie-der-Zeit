@@ -13,7 +13,7 @@ import type { Metadata } from "next";
 import { getDictionary } from "@/i18n";
 import { orderStatusMeta } from "@/lib/utils/order-status";
 
-export const metadata: Metadata = { title: "Обзор" };
+export const metadata: Metadata = { title: "Overview" };
 export const dynamic = "force-dynamic";
 
 export default async function KundeDashboard() {
@@ -28,19 +28,19 @@ export default async function KundeDashboard() {
   ]);
   if (!customer) redirect("/kunde/anmelden");
 
-  const bcp47 = locale === "kz" ? "ru-RU" : locale === "en" ? "en-US" : "ru-RU";
+  const bcp47 = "en-US";
   const aktiveOrders   = orders.filter(o => ["pending", "paid", "fulfilled"].includes(o.status));
   const bezahlteOrders = orders.filter(o => o.status !== "cancelled");
   const gesamtAusgaben = bezahlteOrders.reduce((a, o) => a + o.total_cents, 0);
   const ausgabenWaehrung = singleCurrency(bezahlteOrders);
 
-  // Greeting nach Tageszeit (Almaty +6h von UTC) — gibt persönlicheres Gefühl
-  const hr = new Date().toLocaleString("ru-RU", { timeZone: "Asia/Almaty", hour: "2-digit", hour12: false });
+  // Greeting by time of day (Vienna)
+  const hr = new Date().toLocaleString("en-US", { timeZone: "Europe/Vienna", hour: "2-digit", hour12: false });
   const stunde = parseInt(hr, 10);
-  const gruss = stunde < 5 ? "Доброй ночи"
-             : stunde < 12 ? "Доброе утро"
-             : stunde < 18 ? "Добрый день"
-             :               "Добрый вечер";
+  const gruss = stunde < 5 ? "Good evening"
+             : stunde < 12 ? "Good morning"
+             : stunde < 18 ? "Good afternoon"
+             :               "Good evening";
 
   return (
     <div className="space-y-10 max-w-5xl">
@@ -61,7 +61,7 @@ export default async function KundeDashboard() {
             lineHeight: 1.05,
           }}
         >
-          {customer.vorname || "Клиент"}
+          {customer.vorname || "Collector"}
           {customer.vorname && (
             <em
               style={{
@@ -143,7 +143,7 @@ export default async function KundeDashboard() {
         />
         <StatCard
           label={t.kunde.stat_gesamtsumme}
-          wert={ausgabenWaehrung ? formatPreis(gesamtAusgaben / 100, ausgabenWaehrung) : "несколько валют"}
+          wert={ausgabenWaehrung ? formatPreis(gesamtAusgaben / 100, ausgabenWaehrung) : "Multiple currencies"}
           icon={UserCircle}
         />
         <StatCard
@@ -275,7 +275,7 @@ export default async function KundeDashboard() {
 }
 
 function orderCurrency(value: string | null | undefined): Currency {
-  return value === "EUR" || value === "USD" || value === "RUB" || value === "KZT" ? value : "KZT";
+  return value === "EUR" || value === "USD" || value === "RUB" || value === "KZT" ? value : "USD";
 }
 
 function singleCurrency(orders: Array<{ waehrung?: string | null }>): Currency | null {

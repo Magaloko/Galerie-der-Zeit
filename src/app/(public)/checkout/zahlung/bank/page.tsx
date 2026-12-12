@@ -10,7 +10,7 @@ import { CopyButton } from "./copy-button";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Банковский перевод",
+  title: "Bank Transfer",
   robots: { index: false, follow: false },
 };
 export const dynamic = "force-dynamic";
@@ -57,7 +57,7 @@ export default async function BankZahlungPage({
   ], locale).catch(() => ({} as Record<string, string>));
 
   const reference = order.payment_reference ?? `GDT-${String(order.order_number).padStart(4, "0")}`;
-  const zusatz   = (ms["payment.bank.zusatz"] || "Verwendungszweck: {ref}").replace("{ref}", reference);
+  const zusatz   = (ms["payment.bank.zusatz"] || "Reference: {ref}").replace("{ref}", reference);
 
   return (
     <div style={{ background: "var(--color-paper)", color: "var(--color-ink)" }} className="min-h-[100dvh]">
@@ -68,7 +68,7 @@ export default async function BankZahlungPage({
             className="text-[11px] uppercase font-medium mb-3"
             style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
           >
-            <Building2 className="inline w-3 h-3 mr-1" /> Банковский перевод
+            <Building2 className="inline w-3 h-3 mr-1" /> Bank Transfer
           </p>
           <h1
             style={{
@@ -78,7 +78,7 @@ export default async function BankZahlungPage({
               lineHeight: 1.05,
             }}
           >
-            Заказ <em className="font-italic" style={{ color: "var(--color-coral)", fontStyle: "italic" }}>{reference}</em>
+            Order <em className="font-italic" style={{ color: "var(--color-coral)", fontStyle: "italic" }}>{reference}</em>
           </h1>
           <p
             className="mt-4 text-sm leading-relaxed"
@@ -88,8 +88,8 @@ export default async function BankZahlungPage({
               color:      "var(--color-ink-soft)",
             }}
           >
-            Переведи сумму на наш счёт. Обработка занимает 1–3 банковских дня.
-            После поступления мы упакуем и отправим заказ.
+            Please transfer the total amount to our account below. Processing takes 1–3 business days.
+            Once received, we will carefully pack and dispatch your piece.
           </p>
         </header>
 
@@ -98,14 +98,14 @@ export default async function BankZahlungPage({
           className="p-5 mb-6"
           style={{ background: "#fff", border: "1px solid var(--color-line)" }}
         >
-          <BankRow label="Получатель" value={ms["payment.bank.kontoinhaber"] || "Galerie der Zeit KZ"} />
-          <BankRow label="Банк"       value={ms["payment.bank.bank_name"]    || "Halyk Bank"} />
-          <BankRow label="IBAN / Счёт" value={ms["payment.bank.iban"]        || "—"} mono />
-          <BankRow label="BIC / SWIFT" value={ms["payment.bank.bic"]         || "—"} mono />
-          <BankRow label="Сумма"
-                   value={formatPreis(order.total_cents / 100, (order.waehrung as "KZT"|"EUR"|"USD"|"RUB") ?? "KZT")}
+          <BankRow label="Recipient"      value={ms["payment.bank.kontoinhaber"] || "Galerie der Zeit"} />
+          <BankRow label="Bank"           value={ms["payment.bank.bank_name"]    || "Erste Bank Austria"} />
+          <BankRow label="IBAN / Account" value={ms["payment.bank.iban"]         || "—"} mono />
+          <BankRow label="BIC / SWIFT"    value={ms["payment.bank.bic"]          || "—"} mono />
+          <BankRow label="Amount"
+                   value={formatPreis(order.total_cents / 100, (order.waehrung as "KZT"|"EUR"|"USD"|"RUB") ?? "USD")}
                    highlight />
-          <BankRow label="Назначение"
+          <BankRow label="Reference"
                    value={zusatz}
                    mono highlight />
         </section>
@@ -123,13 +123,13 @@ export default async function BankZahlungPage({
         >
           <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "var(--color-coral)" }} />
           <div>
-            <b style={{ color: "var(--color-ink)" }}>Важно:</b>{" "}
-            Укажи реф-номер <code style={{
+            <b style={{ color: "var(--color-ink)" }}>Important:</b>{" "}
+            Please include reference number <code style={{
               background: "#fff", padding: "1px 6px",
               border: "1px solid var(--color-line)",
               fontFamily: "var(--font-mono)", fontSize: 12,
-            }}>{reference}</code> в назначении платежа.
-            Без этого мы не сможем сопоставить твою оплату с заказом.
+            }}>{reference}</code> in your transfer memo.
+            Without it, we may not be able to match your payment to your order.
           </div>
         </div>
 
@@ -138,10 +138,10 @@ export default async function BankZahlungPage({
           className="btn-coral btn-coral-lg w-full"
           style={{ minHeight: 48, touchAction: "manipulation" }}
         >
-          К заказу <ArrowRight className="w-4 h-4" />
+          View Order <ArrowRight className="w-4 h-4" />
         </Link>
 
-        <CopyButton text={zusatz} label="Скопировать назначение платежа" />
+        <CopyButton text={zusatz} label="Copy Payment Reference" />
       </div>
     </div>
   );

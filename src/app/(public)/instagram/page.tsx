@@ -4,8 +4,8 @@ import { InstagramWebClient } from "./instagram-web-client";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:       "Instagram",
-  description: "Кураторский архив постов Galerie der Zeit из Instagram — по категориям.",
+  title:       "Instagram Archive",
+  description: "Curated archive of Galerie der Zeit Instagram posts — browsable by category.",
   alternates:  { canonical: "/instagram" },
 };
 export const dynamic = "force-dynamic";
@@ -33,15 +33,15 @@ export default async function InstagramArchivePage({
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
       <div className="text-center">
-        <p className="eyebrow mb-3">✦ Из Instagram</p>
-        <h1 className="font-serif text-4xl text-vintage-cream">Архив</h1>
-        <Link href="/dostupnye" className="mt-5 inline-flex min-h-11 items-center border px-5 text-sm">Доступные предметы →</Link>
+        <p className="eyebrow mb-3">✦ From Instagram</p>
+        <h1 className="font-serif text-4xl text-vintage-cream">Archive</h1>
+        <Link href="/dostupnye" className="mt-5 inline-flex min-h-11 items-center border px-5 text-sm">Available Pieces →</Link>
       </div>
 
       {/* Kategorie-Chips (server-rendered Links) */}
       {kategorien.length > 0 && (
         <div className="flex flex-wrap gap-2 justify-center">
-          <Chip href={chipHref("")} label="Все" aktiv={!kat} />
+          <Chip href={chipHref("")} label="All" aktiv={!kat} />
           {kategorien.map(k => (
             <Chip key={k.slug} href={chipHref(k.slug)} label={`${k.name} · ${k.anzahl ?? 0}`} aktiv={kat === k.slug} />
           ))}

@@ -6,7 +6,7 @@ import { getDictionary } from "@/i18n";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: { default: "Мой кабинет", template: "%s | Мой кабинет — Galerie der Zeit" },
+  title: { default: "My Account", template: "%s | My Account — Galerie der Zeit" },
 };
 
 export default async function KundeLayout({ children }: { children: React.ReactNode }) {
@@ -22,7 +22,7 @@ export default async function KundeLayout({ children }: { children: React.ReactN
     getDictionary(),
   ]);
 
-  const bcp47 = locale === "kz" ? "ru-RU" : locale === "en" ? "en-US" : "ru-RU";
+  const bcp47 = "en-US";
 
   return (
     <AuthSessionProvider session={session}>

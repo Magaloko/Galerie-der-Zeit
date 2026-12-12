@@ -51,7 +51,7 @@ export function TelegramSection({
           style={{ letterSpacing: "0.22em", color: "var(--color-ink)" }}
         >
           <Send className="w-3.5 h-3.5" style={{ color: "var(--color-coral)" }} />
-          Telegram-уведомления
+          Telegram Notifications
         </h2>
         {isLinked && (
           <span
@@ -63,7 +63,7 @@ export function TelegramSection({
               border:        "1px solid rgba(127,140,90,0.40)",
             }}
           >
-            <Check className="w-3 h-3" /> Подключено
+            <Check className="w-3 h-3" /> Connected
           </span>
         )}
       </header>
@@ -97,7 +97,7 @@ function BotNichtEingerichtet() {
     >
       <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "var(--color-coral)" }} />
       <p>
-        Telegram-бот пока не настроен. Администратор должен подключить бота в{" "}
+        The Telegram bot is not configured yet. An administrator must connect the bot in{" "}
         <code
           className="px-1.5 py-0.5 mx-0.5"
           style={{
@@ -109,7 +109,7 @@ function BotNichtEingerichtet() {
         >
           /admin/einstellungen/telegram
         </code>{" "}
-        прежде чем вы сможете подключить уведомления.
+        before notifications can be enabled.
       </p>
     </div>
   );
@@ -173,8 +173,8 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
           lineHeight: 1.6,
         }}
       >
-        Получайте подтверждения заказов и статус доставки прямо в Telegram —
-        быстрее чем по e-mail.
+        Receive order confirmations and shipping updates directly in Telegram —
+        faster than email.
       </p>
 
       {!token && (
@@ -186,7 +186,7 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
           style={{ minHeight: 44, touchAction: "manipulation" }}
         >
           {pending && <Loader2 className="w-4 h-4 animate-spin" />}
-          {pending ? "Генерируем…" : "Подключить Telegram"}
+          {pending ? "Generating…" : "Connect Telegram"}
         </button>
       )}
 
@@ -215,7 +215,7 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
           {/* Instruction */}
           <p className="text-sm" style={{ color: "var(--color-ink-soft)", lineHeight: 1.6 }}>
             <strong style={{ color: "var(--color-ink)" }}>1.</strong>{" "}
-            Откройте ссылку → Telegram запустится → нажмите{" "}
+            Open the link → Telegram launches → tap{" "}
             <code
               className="px-1 mx-0.5"
               style={{
@@ -235,7 +235,7 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
             className="btn-coral btn-coral-lg w-full"
             style={{ minHeight: 48, touchAction: "manipulation" }}
           >
-            <Send className="w-4 h-4" /> Открыть @{botUsername}
+            <Send className="w-4 h-4" /> Open @{botUsername}
           </a>
 
           {/* Desktop: QR-Code für Scan vom Phone */}
@@ -248,12 +248,12 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
                 className="flex items-center gap-1.5 text-[10px] uppercase font-medium"
                 style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
               >
-                <QrCode className="w-3 h-3" /> или отсканируйте с телефона
+                <QrCode className="w-3 h-3" /> or scan with your phone
               </p>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={qrSrc}
-                alt="QR-код для подключения Telegram"
+                alt="QR code to connect Telegram"
                 width={140}
                 height={140}
                 style={{
@@ -271,7 +271,7 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
               className="cursor-pointer text-[11px] uppercase font-medium transition-colors hover:text-[var(--color-ink)]"
               style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
             >
-              Скопировать ссылку
+              Copy Link
             </summary>
             <div className="mt-2 flex items-stretch gap-2">
               <input
@@ -298,7 +298,7 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
                   border:        "1px solid transparent",
                   minHeight:     40,
                 }}
-                aria-label="Скопировать ссылку"
+                aria-label="Copy link"
               >
                 {copied ? (
                   <><Check className="w-3.5 h-3.5" /> ✓</>
@@ -317,8 +317,7 @@ function UnlinkedView({ customerId, botUsername }: { customerId: string; botUser
               color:      "var(--color-ink-mute)",
             }}
           >
-            Ссылка действует до первого использования. Обновите страницу, если
-            нужен свежий токен.
+            This link is valid for one use. Refresh the page if you need a new token.
           </p>
         </div>
       )}
@@ -364,7 +363,7 @@ function LinkedView({
   };
 
   const datum = verknuepftAm
-    ? new Date(verknuepftAm).toLocaleDateString("ru-RU", {
+    ? new Date(verknuepftAm).toLocaleDateString("en-US", {
         day: "numeric", month: "long", year: "numeric",
       })
     : "—";
@@ -384,13 +383,13 @@ function LinkedView({
           Telegram
         </dt>
         <dd className="font-mono" style={{ color: "var(--color-ink)" }}>
-          {username ? `@${username}` : <span style={{ color: "var(--color-ink-mute)", fontFamily: "var(--font-italic)", fontStyle: "italic" }}>(без публичного имени)</span>}
+          {username ? `@${username}` : <span style={{ color: "var(--color-ink-mute)", fontFamily: "var(--font-italic)", fontStyle: "italic" }}>(no public username)</span>}
         </dd>
         <dt
           className="text-[10px] uppercase font-medium"
           style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
         >
-          Подключено
+          Connected
         </dt>
         <dd
           style={{
@@ -419,7 +418,7 @@ function LinkedView({
               color:      "var(--color-ink)",
             }}
           >
-            Уведомления включены
+            Notifications Enabled
           </p>
           <p
             className="text-[11px] mt-0.5"
@@ -429,7 +428,7 @@ function LinkedView({
               color:      "var(--color-ink-mute)",
             }}
           >
-            Заказы, оплата, доставка
+            Orders, payments, and shipping updates
           </p>
         </div>
         <Switch checked={aktiv} disabled={pending} onChange={toggle} />
@@ -461,7 +460,7 @@ function LinkedView({
       >
         <ExternalLink className="w-3 h-3 shrink-0 mt-0.5 not-italic" />
         <span>
-          В чате с ботом команда{" "}
+          In the bot chat, the command{" "}
           <code
             className="px-1 mx-0.5 not-italic"
             style={{
@@ -475,7 +474,7 @@ function LinkedView({
           >
             /unlink
           </code>{" "}
-          сделает то же самое — прямо из Telegram.
+          does the same directly from Telegram.
         </span>
       </p>
 
@@ -492,7 +491,7 @@ function LinkedView({
             className="text-sm"
             style={{ color: "var(--color-ink)" }}
           >
-            Точно отвязать? Уведомления перестанут приходить.
+            Disconnect Telegram? You will no longer receive notifications.
           </p>
           <div className="flex gap-2">
             <button
@@ -508,7 +507,7 @@ function LinkedView({
               }}
             >
               {unlinking ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <X className="w-3.5 h-3.5" />}
-              Отвязать
+              Disconnect
             </button>
             <button
               type="button"
@@ -523,7 +522,7 @@ function LinkedView({
                 minHeight:     40,
               }}
             >
-              Оставить
+              Keep Connected
             </button>
           </div>
         </div>
@@ -537,7 +536,7 @@ function LinkedView({
             color:         "var(--color-ink-mute)",
           }}
         >
-          <X className="w-3 h-3" /> Отвязать аккаунт
+          <X className="w-3 h-3" /> Disconnect Account
         </button>
       )}
     </div>

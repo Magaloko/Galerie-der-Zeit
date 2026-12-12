@@ -1,101 +1,114 @@
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "Политика конфиденциальности" };
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description: "Privacy Policy of Galerie der Zeit — how we collect, use, and protect your personal data.",
+};
 
 export default function DatenschutzPage() {
   return (
     <main className="max-w-3xl mx-auto px-6 py-12 text-sm leading-relaxed">
-      <h1 className="font-serif text-3xl mb-6">Политика конфиденциальности</h1>
+      <h1 className="font-serif text-3xl mb-6">Privacy Policy</h1>
       <p className="mb-6 text-vintage-dust">
-        Настоящая Политика конфиденциальности описывает, как интернет-платформа
-        «Galerie der Zeit» собирает, использует, хранит и защищает персональные данные
-        пользователей в соответствии с законодательством Республики Казахстан.
+        This Privacy Policy explains how Galerie der Zeit (Vienna, Austria) collects, uses, stores,
+        and protects personal data in accordance with the European Union General Data Protection
+        Regulation (GDPR) and applicable Austrian data protection law (DSG).
       </p>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">1. Кто обрабатывает данные</h2>
-        <p>Оператором персональных данных является юридическое лицо, указанное в разделе <a href="/impressum" className="underline">Контакты / Реквизиты</a>. Обработка осуществляется на основании договорных отношений, согласия субъекта и требований законодательства РК.</p>
+        <h2 className="font-semibold mb-2">1. Data Controller</h2>
+        <p>
+          The controller responsible for data processing is the legal entity listed on our{" "}
+          <a href="/impressum" className="underline">Legal Notice / Imprint</a> page. We process
+          personal data strictly on the basis of contractual necessity, your explicit consent,
+          legitimate business interests, or legal obligations (Art. 6 GDPR).
+        </p>
       </section>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">2. Какие данные собираются</h2>
+        <h2 className="font-semibold mb-2">2. Data We Collect</h2>
         <ul className="list-disc pl-5 space-y-1">
-          <li>Идентификационные данные: имя, фамилия, e-mail, телефон.</li>
-          <li>Адресные данные: адрес доставки и/или юридический адрес.</li>
-          <li>Платёжные данные: номер ИИН/БИН, способ оплаты (карта, Kaspi Pay, криптовалюта).</li>
-          <li>Технические данные: IP-адрес (хешированный), браузер, cookies, устройство.</li>
-          <li>История заказов, предпочтения и переписка с поддержкой.</li>
+          <li>Contact &amp; identity details: first name, last name, email address, phone number.</li>
+          <li>Address details: international shipping address and/or billing address.</li>
+          <li>Payment &amp; invoicing details: payment method (credit/debit card, PayPal, bank transfer, or cryptocurrency) and tax/VAT ID for business clients.</li>
+          <li>Technical data: hashed IP address, browser type, essential cookies, and device metadata.</li>
+          <li>Order history, collector preferences, and correspondence with our concierge team.</li>
         </ul>
       </section>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">3. Цели обработки данных</h2>
+        <h2 className="font-semibold mb-2">3. Purposes of Processing</h2>
         <ul className="list-disc pl-5 space-y-1">
-          <li>Исполнение договора купли-продажи и доставки товара.</li>
-          <li>Обработка платежей и возвратов.</li>
-          <li>Поддержка пользователей и рассмотрение претензий.</li>
-          <li>Отправка информационных рассылок и уведомлений (только при согласии).</li>
-          <li>Обеспечение безопасности и предотвращение мошенничества.</li>
-          <li>Соблюдение требований законодательства и налогового учёта.</li>
+          <li>Fulfillment of purchase agreements, insured packaging, and worldwide shipping.</li>
+          <li>Processing of payments, deposits, customs documentation, and refunds.</li>
+          <li>Customer support, provenance inquiries, and handling of claims or returns.</li>
+          <li>Sending curated gallery newsletters and arrival alerts (only with your prior consent).</li>
+          <li>Maintaining platform security and preventing fraud.</li>
+          <li>Compliance with statutory retention and accounting obligations under Austrian and EU law.</li>
         </ul>
       </section>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">4. Передача данных третьим лицам</h2>
-        <p>Данные могут передаваться только уполномоченным лицам и организациям, необходимым для исполнения заказа:</p>
+        <h2 className="font-semibold mb-2">4. Sharing Data with Third Parties</h2>
+        <p>We only share personal data with authorized partners required to fulfill your order:</p>
         <ul className="list-disc pl-5 space-y-1">
-          <li>курьерские и логистические службы;</li>
-          <li>платёжные операторы (Kaspi Pay, банки, платёжные агрегаторы, криптовалютные шлюзы);</li>
-          <li>IT-инфраструктура и хостинг-провайдеры;</li>
-          <li>государственные органы в случаях, предусмотренных законом.</li>
+          <li>Insured international courier and customs brokerage services;</li>
+          <li>Payment service providers (Stripe, PayPal, banking institutions, and crypto payment gateways);</li>
+          <li>Secure European IT infrastructure and hosting providers;</li>
+          <li>Public authorities where legally required.</li>
         </ul>
-        <p className="mt-2">Продажа или передача персональных данных в маркетинговых целях третьим лицам без согласия не осуществляется.</p>
+        <p className="mt-2">We never sell or rent your personal data to third parties for marketing purposes.</p>
       </section>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">5. Хранение и защита данных</h2>
-        <p>Мы применяем организационные и технические меры защиты:</p>
+        <h2 className="font-semibold mb-2">5. Data Security &amp; Retention</h2>
+        <p>We apply strict technical and organizational safeguards:</p>
         <ul className="list-disc pl-5 space-y-1">
-          <li>шифрование чувствительных данных (адреса, ИИН/БИН, платёжные метаданные);</li>
-          <li>двухфакторная аутентификация для администраторов;</li>
-          <li>журналирование действий с персональными данными;</li>
-          <li>ограничение доступа к данным по принципу минимальных привилегий;</li>
-          <li>использование защищённых каналов передачи данных (HTTPS/TLS).</li>
+          <li>Encryption of sensitive personal and payment metadata;</li>
+          <li>Two-factor authentication for administrative access;</li>
+          <li>Audit logging of administrative actions involving personal data;</li>
+          <li>Least-privilege access controls across all systems;</li>
+          <li>End-to-end encrypted data transmission (HTTPS/TLS).</li>
         </ul>
       </section>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">6. Cookies и аналитика</h2>
-        <p>Необходимые cookies обеспечивают работу корзины и авторизации. Необязательная аналитика сайта и Telegram Mini App включается после отдельного согласия в баннере. В CRM магазина сохраняются посещённые публичные страницы без параметров и фрагментов URL, источник перехода, время, случайные идентификаторы браузера и сессии. После 30 минут бездействия начинается новая сессия. Для известного клиента действия могут быть связаны с его профилем; в Telegram используются проверенные идентификатор, имя и никнейм. Запуски бота учитываются отдельно. Телефон отображается только если он уже предоставлен клиентом.</p>
-        <p className="mt-2">При подключении Google Analytics 4 через Google Tag Manager статистика публичного сайта передаётся Google после согласия на аналитику. Телефоны, email, Telegram-имена и никнеймы из CRM не передаются в Google. Страницы личного кабинета, управления, оплаты и Telegram Mini App исключены из подключения Google; данные Mini App остаются в CRM. Отказ от аналитики не ограничивает просмотр каталога и покупки. Изменить или отозвать выбор можно через настройки cookies.</p>
+        <h2 className="font-semibold mb-2">6. Cookies &amp; Analytics</h2>
+        <p>
+          Essential cookies are required for shopping bag functionality and account authentication.
+          Optional website analytics are only activated after your explicit consent via our cookie
+          banner. Refusing analytics does not restrict browsing the catalog or placing orders. You
+          may update or withdraw your cookie preferences at any time.
+        </p>
       </section>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">7. Права пользователя</h2>
-        <p>Пользователь вправе:</p>
+        <h2 className="font-semibold mb-2">7. Your Rights Under GDPR</h2>
+        <p>You have the right to:</p>
         <ul className="list-disc pl-5 space-y-1">
-          <li>получить информацию о своих персональных данных и обработке;</li>
-          <li>исправить или удалить персональные данные;</li>
-          <li>отозвать согласие на обработку;</li>
-          <li>обжаловать действия Оператора в уполномоченном органе по защите прав потребителей.</li>
+          <li>Request access to the personal data we hold about you (Art. 15 GDPR);</li>
+          <li>Request rectification or erasure of your personal data (Art. 16 &amp; 17 GDPR);</li>
+          <li>Restrict or object to processing and request data portability (Art. 18, 20 &amp; 21 GDPR);</li>
+          <li>Withdraw previously given consent at any time;</li>
+          <li>Lodge a complaint with the Austrian Data Protection Authority (Datenschutzbehörde) or your local EU supervisory authority.</li>
         </ul>
-        <p className="mt-2">Для реализации прав обратитесь через форму обратной связи или по контактам в разделе «Контакты».</p>
+        <p className="mt-2">
+          To exercise any of these rights, please contact us via our Contact page or the email
+          address listed in our Legal Notice.
+        </p>
       </section>
 
       <section className="mb-6">
-        <h2 className="font-semibold mb-2">8. Хранение данных в Республике Казахстан</h2>
-        <p>В соответствии с требованиями законодательства РК о персональных данных и информации мы стремимся обеспечить локализацию персональных данных граждан Республики Казахстан на территории РК. Информация о фактическом месте размещения серверов доступна по запросу.</p>
-      </section>
-
-      <section className="mb-6">
-        <h2 className="font-semibold mb-2">9. Изменения политики</h2>
-        <p>Оператор вправе изменять настоящую Политику. Актуальная редакция всегда размещена на этой странице. Значительные изменения будут доведены до сведения пользователей дополнительно.</p>
+        <h2 className="font-semibold mb-2">8. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect legal or operational
+          changes. The current version is always published on this page.
+        </p>
       </section>
 
       <div className="mt-8 p-4 border border-vintage-sand/40 text-vintage-dust text-xs">
-        <strong>Юридическая оговорка:</strong> Текст подготовлен на основе Закона РК
-        «О персональных данных и их защите» и смежных норм. Рекомендуется финальная
-        проверка квалифицированным юристом в Республике Казахстан.
+        <strong>Notice:</strong> This Privacy Policy is provided for general compliance with EU GDPR
+        and Austrian data protection standards. Final review by qualified legal counsel is recommended.
       </div>
     </main>
   );

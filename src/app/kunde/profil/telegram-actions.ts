@@ -22,10 +22,10 @@ type SimpleResult = { ok: true } | { ok: false; error: string };
 async function ensureOwn(customerId: string): Promise<{ ok: false; error: string } | null> {
   const session = await auth();
   if (session?.user?.role !== "customer") {
-    return { ok: false, error: "Не авторизовано." };
+    return { ok: false, error: "Not authorized." };
   }
   if (session.user.id !== customerId) {
-    return { ok: false, error: "Неверный аккаунт." };
+    return { ok: false, error: "Account mismatch." };
   }
   return null;
 }
@@ -38,7 +38,7 @@ export async function telegramTokenGenerierenAction(customerId: string): Promise
     return { ok: true, token };
   } catch (err) {
     console.error("[telegramTokenGenerieren]", err);
-    return { ok: false, error: "Не удалось сгенерировать токен." };
+    return { ok: false, error: "Could not generate token." };
   }
 }
 
@@ -51,7 +51,7 @@ export async function telegramEntfernenAction(customerId: string): Promise<Simpl
     return { ok: true };
   } catch (err) {
     console.error("[telegramEntfernen]", err);
-    return { ok: false, error: "Не удалось отвязать." };
+    return { ok: false, error: "Could not disconnect account." };
   }
 }
 
@@ -67,6 +67,6 @@ export async function telegramNotificationsToggleAction(
     return { ok: true };
   } catch (err) {
     console.error("[telegramNotificationsToggle]", err);
-    return { ok: false, error: "Не удалось переключить." };
+    return { ok: false, error: "Could not update notification setting." };
   }
 }

@@ -17,13 +17,13 @@ export default function PasswortVergessenPage() {
       className="text-[11px] uppercase font-medium hover:opacity-80 transition-colors"
       style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
     >
-      ← Ко входу
+      ← Back to Sign In
     </Link>
   );
 
   if (state?.ok) {
     return (
-      <AuthShell eyebrow="Сброс пароля" titel="Письмо отправлено" footer={footerLink}>
+      <AuthShell eyebrow="Password Reset" titel="Email Sent" footer={footerLink}>
         <div className="text-center space-y-4">
           <div
             className="inline-flex items-center justify-center"
@@ -46,8 +46,8 @@ export default function PasswortVergessenPage() {
               lineHeight: 1.6,
             }}
           >
-            Если аккаунт с этим e-mail существует, вы скоро получите ссылку
-            для сброса пароля. Проверьте папку «Спам» если письма нет.
+            If an account with this email exists, you will receive a password reset
+            link shortly. Please check your spam folder if it does not arrive.
           </p>
         </div>
       </AuthShell>
@@ -55,7 +55,7 @@ export default function PasswortVergessenPage() {
   }
 
   return (
-    <AuthShell eyebrow="Сброс пароля" titel="Забыли пароль?" footer={footerLink}>
+    <AuthShell eyebrow="Password Reset" titel="Forgot Password?" footer={footerLink}>
       <form action={formAction} className="space-y-5">
         {state?.fehler && (
           <div
@@ -79,13 +79,13 @@ export default function PasswortVergessenPage() {
             lineHeight: 1.6,
           }}
         >
-          Введите ваш e-mail. Мы отправим ссылку для установки нового пароля.
+          Enter your email address and we will send you a link to set a new password.
         </p>
 
-        <Input label="E-mail" name="email" type="email" required autoFocus />
+        <Input label="Email" name="email" type="email" required autoFocus />
 
         <Button type="submit" loading={isPending} className="w-full justify-center" size="lg">
-          Отправить ссылку
+          Send Reset Link
         </Button>
       </form>
     </AuthShell>

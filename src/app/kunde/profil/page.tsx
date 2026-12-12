@@ -7,7 +7,7 @@ import { TelegramSection } from "./telegram-section";
 import { LoyaltyCard } from "./loyalty-card";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "Профиль" };
+export const metadata: Metadata = { title: "Profile" };
 export const dynamic = "force-dynamic";
 
 export default async function ProfilPage() {
@@ -26,7 +26,7 @@ export default async function ProfilPage() {
           className="text-[11px] uppercase font-medium mb-2"
           style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
         >
-          ✦ Профиль
+          ✦ Profile
         </p>
         <h1
           style={{
@@ -35,7 +35,7 @@ export default async function ProfilPage() {
             color:      "var(--color-ink)",
           }}
         >
-          Мой профиль
+          My Profile
         </h1>
         <p
           className="mt-1 text-sm"
@@ -45,7 +45,7 @@ export default async function ProfilPage() {
             color:      "var(--color-ink-soft)",
           }}
         >
-          Личные данные, адрес, уведомления.
+          Personal details, shipping address, and notifications.
         </p>
       </div>
 

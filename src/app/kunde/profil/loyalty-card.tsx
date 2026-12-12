@@ -100,7 +100,7 @@ export function LoyaltyCard({ customer }: Props) {
 
   const name = `${customer.vorname ?? ""} ${customer.nachname ?? ""}`.trim() || customer.email || "Member";
   const safeName = escapeXml(name);
-  const points = (customer.loyalty_points ?? 0).toLocaleString("ru-RU");
+  const points = (customer.loyalty_points ?? 0).toLocaleString("en-US");
   const memberId = customer.id.toUpperCase();
   const levelLabel = cfg.label.toUpperCase();
 
@@ -138,7 +138,7 @@ export function LoyaltyCard({ customer }: Props) {
           {safeName}
         </text>
         <text x="72" y="300" fill="#F5F1EA" fontFamily="Georgia, serif" fontSize="20" fontWeight="300">
-          Баланс баллов
+          Points Balance
         </text>
         <text x="72" y="370" fill="#C9A84C" fontFamily="Georgia, serif" fontSize="56" fontWeight="700">
           {points}
@@ -161,7 +161,7 @@ export function LoyaltyCard({ customer }: Props) {
               className="text-[11px] uppercase font-medium mb-2"
               style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
             >
-              ✦ Бонусная карта
+              ✦ Collector Membership
             </p>
             <h2
               style={{
@@ -177,8 +177,8 @@ export function LoyaltyCard({ customer }: Props) {
               style={{ fontFamily: "var(--font-italic)", fontStyle: "italic", color: "var(--color-ink-soft)" }}
             >
               {pointsToNext > 0
-                ? `До уровня ${LEVEL_CONFIG[level === "silver" ? "gold" : "platinum"].label} осталось ${pointsToNext} баллов`
-                : "Вы на максимальном уровне"}
+                ? `${pointsToNext} points to reach ${LEVEL_CONFIG[level === "silver" ? "gold" : "platinum"].label} tier`
+                : "You have reached our highest collector tier"}
             </p>
           </div>
           <div
@@ -217,26 +217,26 @@ export function LoyaltyCard({ customer }: Props) {
         <div className="grid grid-cols-2 gap-4 mt-6">
           <div className="p-4" style={{ background: "var(--color-bone)" }}>
             <Wallet className="w-5 h-5 mb-2" style={{ color: "var(--color-coral)" }} />
-            <p className="text-[11px] uppercase font-medium" style={{ letterSpacing: "0.18em", color: "var(--color-ink-mute)" }}>Баланс</p>
+            <p className="text-[11px] uppercase font-medium" style={{ letterSpacing: "0.18em", color: "var(--color-ink-mute)" }}>Balance</p>
             <p
               className="mt-1"
               style={{ fontFamily: "var(--font-display)", fontSize: 24, color: "var(--color-ink)" }}
             >
-              {(customer.loyalty_points ?? 0).toLocaleString("ru-RU")}
+              {(customer.loyalty_points ?? 0).toLocaleString("en-US")}
             </p>
-            <p className="text-xs" style={{ color: "var(--color-ink-soft)" }}>баллов</p>
+            <p className="text-xs" style={{ color: "var(--color-ink-soft)" }}>points</p>
           </div>
 
           <div className="p-4" style={{ background: "var(--color-bone)" }}>
             <Gift className="w-5 h-5 mb-2" style={{ color: "var(--color-coral)" }} />
-            <p className="text-[11px] uppercase font-medium" style={{ letterSpacing: "0.18em", color: "var(--color-ink-mute)" }}>Эквивалент</p>
+            <p className="text-[11px] uppercase font-medium" style={{ letterSpacing: "0.18em", color: "var(--color-ink-mute)" }}>Credit Value</p>
             <p
               className="mt-1"
               style={{ fontFamily: "var(--font-display)", fontSize: 24, color: "var(--color-ink)" }}
             >
-              {formatPreis((customer.loyalty_points ?? 0) / 100, "KZT")}
+              {formatPreis((customer.loyalty_points ?? 0) / 100, "USD")}
             </p>
-            <p className="text-xs" style={{ color: "var(--color-ink-soft)" }}>скидка в следующем заказе</p>
+            <p className="text-xs" style={{ color: "var(--color-ink-soft)" }}>toward your next acquisition</p>
           </div>
         </div>
 
@@ -273,9 +273,9 @@ export function LoyaltyCard({ customer }: Props) {
       </div>
 
       <div className="p-4 text-sm" style={{ background: "var(--color-bone)", color: "var(--color-ink-soft)" }}>
-        <strong>Как работает:</strong> 1 ₸ = 1 балл за каждый оплаченный заказ. Баллы можно
-        потратить при оформлении следующей покупки — максимум 50% от суммы заказа.
-        Баллы начисляются после подтверждения оплаты.
+        <strong>How it works:</strong> Earn loyalty points with every paid order. Points can
+        be redeemed at checkout toward your next acquisition — up to 50% of the order subtotal.
+        Points are credited automatically once payment is confirmed.
       </div>
     </div>
   );

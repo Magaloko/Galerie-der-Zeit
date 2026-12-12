@@ -6,7 +6,7 @@ import { AlertCircle } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:  "Привязка Telegram",
+  title:  "Link Telegram",
   robots: { index: false, follow: false },
 };
 export const dynamic = "force-dynamic";
@@ -31,15 +31,15 @@ export default async function TelegramClaimPage({
   if (!claim) {
     return (
       <AuthShell
-        eyebrow="Привязка Telegram"
-        titel="Ссылка недействительна"
+        eyebrow="Link Telegram"
+        titel="Invalid Link"
         footer={
           <Link
             href="/"
             className="text-[11px] uppercase font-medium hover:opacity-80 transition-opacity"
             style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
           >
-            ← На главную
+            ← Back to Gallery
           </Link>
         }
       >
@@ -65,8 +65,8 @@ export default async function TelegramClaimPage({
               lineHeight: 1.6,
             }}
           >
-            Ссылка недействительна или истекла. Откройте Mini-App ещё раз и
-            запросите новую ссылку — у вас есть 15 минут на подтверждение.
+            This link is invalid or has expired. Please reopen the Mini App and
+            request a fresh link — you have 15 minutes to confirm.
           </p>
         </div>
       </AuthShell>
@@ -74,7 +74,7 @@ export default async function TelegramClaimPage({
   }
 
   return (
-    <AuthShell eyebrow="Привязка Telegram" titel="Подтвердите привязку">
+    <AuthShell eyebrow="Link Telegram" titel="Confirm Connection">
       <ClaimForm
         token={token}
         email={claim.email}

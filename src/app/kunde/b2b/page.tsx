@@ -6,7 +6,7 @@ import { formatPreis } from "@/lib/utils/preis";
 import { Briefcase, CheckCircle2, Clock, XCircle, TrendingUp } from "lucide-react";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "B2B-статус" };
+export const metadata: Metadata = { title: "Trade / B2B Status" };
 export const dynamic = "force-dynamic";
 
 export default async function B2bSeitePage() {
@@ -30,7 +30,7 @@ export default async function B2bSeitePage() {
           className="text-[11px] uppercase font-medium mb-2"
           style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
         >
-          ✦ Бизнес
+          ✦ Trade &amp; B2B
         </p>
         <h1
           className="flex items-center gap-3"
@@ -42,7 +42,7 @@ export default async function B2bSeitePage() {
           }}
         >
           <Briefcase className="w-6 h-6" style={{ color: "var(--color-coral)" }} />
-          B2B-статус
+          Trade Account Status
         </h1>
       </header>
 
@@ -54,12 +54,12 @@ export default async function B2bSeitePage() {
           color="#52663F"
           background="rgba(127,140,90,0.10)"
           border="rgba(127,140,90,0.40)"
-          title="B2B-аккаунт активен"
-          description="Вы видите оптовые цены, скидки по объёму применяются автоматически."
+          title="Trade Account Active"
+          description="You have access to trade pricing, and volume discounts are applied automatically."
         >
           <Meta>
-            <p><strong>Компания:</strong> {customer.company_name}</p>
-            {customer.ust_id && <p><strong>ИИН/БИН:</strong> {customer.ust_id}</p>}
+            <p><strong>Company:</strong> {customer.company_name}</p>
+            {customer.ust_id && <p><strong>VAT / Tax ID:</strong> {customer.ust_id}</p>}
           </Meta>
         </StatusCard>
       )}
@@ -70,12 +70,12 @@ export default async function B2bSeitePage() {
           color="#C9A84C"
           background="rgba(201,168,76,0.10)"
           border="rgba(201,168,76,0.40)"
-          title="Заявка на рассмотрении"
-          description="Проверяем заявку в течение 1-2 рабочих дней. Сообщим на e-mail после активации."
+          title="Application Under Review"
+          description="We review trade applications within 1–2 business days and will notify you by email upon approval."
         >
           <Meta>
-            <p><strong>Компания:</strong> {customer.company_name}</p>
-            {customer.ust_id && <p><strong>ИИН/БИН:</strong> {customer.ust_id}</p>}
+            <p><strong>Company:</strong> {customer.company_name}</p>
+            {customer.ust_id && <p><strong>VAT / Tax ID:</strong> {customer.ust_id}</p>}
           </Meta>
         </StatusCard>
       )}
@@ -86,8 +86,8 @@ export default async function B2bSeitePage() {
           color="var(--color-coral-deep, #A53E26)"
           background="rgba(232,112,58,0.08)"
           border="rgba(232,112,58,0.35)"
-          title="Заявка отклонена"
-          description="Вы можете продолжать покупать как частное лицо. Снизу можно подать новую заявку."
+          title="Application Declined"
+          description="You may continue shopping with your private collector account."
         >
           {customer.company_note && (
             <pre
@@ -116,7 +116,7 @@ export default async function B2bSeitePage() {
             style={{ letterSpacing: "0.22em", color: "var(--color-ink)" }}
           >
             <TrendingUp className="w-3.5 h-3.5" style={{ color: "var(--color-coral)" }} />
-            Скидки за объём
+            Volume Discounts
           </h2>
           <div className="grid sm:grid-cols-3 gap-3">
             {b2bTiers.map(t => (
@@ -146,7 +146,7 @@ export default async function B2bSeitePage() {
                     color:      "var(--color-ink-mute)",
                   }}
                 >
-                  от {formatPreis(t.min_summe_cent / 100)}
+                  from {formatPreis(t.min_summe_cent / 100, "USD")}
                 </p>
               </div>
             ))}
@@ -159,12 +159,12 @@ export default async function B2bSeitePage() {
               color:      "var(--color-ink-mute)",
             }}
           >
-            Применяется к корзине автоматически.
+            Applied automatically at checkout.
           </p>
         </section>
       )}
 
-      {(customer.customer_type === "b2c" || customer.customer_type === "b2b_rejected") && <p>Приём заявок компаний временно закрыт.</p>}
+      {(customer.customer_type === "b2c" || customer.customer_type === "b2b_rejected") && <p>Trade account applications are currently closed.</p>}
     </div>
   );
 }

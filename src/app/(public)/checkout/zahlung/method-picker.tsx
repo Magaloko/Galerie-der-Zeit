@@ -71,7 +71,7 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
         // Provider gibt entweder externe URL (Stripe Hosted, PayPal Approval)
         // ODER internen Pfad (Bank-Details, Vor-Ort-Bestätigung).
         const target = j.checkout_url || j.redirect_to;
-        if (!target) throw new Error("Provider hat keine Redirect-URL zurückgegeben");
+        if (!target) throw new Error("Payment provider did not return a redirect URL");
         if (target.startsWith("http")) {
           window.location.assign(target);
         } else {
@@ -122,7 +122,7 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
           className="text-[11px] uppercase font-medium"
           style={{ letterSpacing: "0.22em", color: "var(--color-ink-soft)" }}
         >
-          К оплате
+          Total Due
         </span>
         <span
           style={{
@@ -147,12 +147,12 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
                 className="text-[11px] uppercase font-medium"
                 style={{ letterSpacing: "0.22em", color: "var(--color-coral)" }}
               >
-                ✦ Бонусные баллы
+                ✦ Loyalty Points
               </p>
               <p className="text-sm mt-1" style={{ color: "var(--color-ink)" }}>
-                У вас <strong>{loyalty.availablePoints}</strong> баллов
+                You have <strong>{loyalty.availablePoints}</strong> points
                 {loyalty.pendingPoints > 0 && (
-                  <span>, используется <strong>{loyalty.pendingPoints}</strong></span>
+                  <span>, <strong>{loyalty.pendingPoints}</strong> applied</span>
                 )}
               </p>
             </div>
@@ -162,14 +162,14 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
               className="text-sm underline"
               style={{ color: "var(--color-coral)" }}
             >
-              {loyaltyOpen ? "Скрыть" : "Использовать"}
+              {loyaltyOpen ? "Hide" : "Redeem"}
             </button>
           </div>
 
           {loyaltyOpen && (
             <div className="space-y-3">
               <label className="block text-sm" style={{ color: "var(--color-ink-soft)" }}>
-                Баллы (мин. {loyalty.minRedeem}, макс. {loyalty.maxPointsByTotal}):
+                Points (min. {loyalty.minRedeem}, max. {loyalty.maxPointsByTotal}):
               </label>
               <input
                 type="number"
@@ -181,7 +181,7 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
                 style={{ borderColor: "var(--color-line)" }}
               />
               <p className="text-xs" style={{ color: "var(--color-ink-soft)" }}>
-                {loyalty.pointValueCents} балла = 1 ₸
+                1 point = {formatPreis(loyalty.pointValueCents / 100, waehrung as "KZT"|"EUR"|"USD"|"RUB")}
               </p>
               {loyaltyError && (
                 <div className="text-sm text-red-600">{loyaltyError}</div>
@@ -192,14 +192,14 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
                 disabled={loyaltyPending || loyaltyPoints < loyalty.minRedeem}
                 className="btn-coral w-full"
               >
-                {loyaltyPending ? "Применение…" : "Применить баллы"}
+                {loyaltyPending ? "Applying…" : "Apply Points"}
               </button>
             </div>
           )}
 
           {loyaltyResult && (
             <div className="mt-2 p-3 text-sm" style={{ background: "rgba(127,140,90,0.10)" }}>
-              Применено <strong>{loyaltyResult.points}</strong> баллов → скидка{" "}
+              Applied <strong>{loyaltyResult.points}</strong> points → discount{" "}
               {formatPreis(loyaltyResult.rabattCents / 100, waehrung as "KZT"|"EUR"|"USD"|"RUB")}
             </div>
           )}
@@ -296,8 +296,7 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
             color:      "var(--color-ink-soft)",
           }}
         >
-          Нет доступных способов оплаты. Проверьте настройки провайдеров в
-          админ-панели.
+          No payment methods are currently available. Please contact the gallery or check payment provider settings.
         </div>
       )}
 
@@ -324,7 +323,7 @@ export function MethodPicker({ orderId, totalCents, waehrung, methods, locale, l
         style={{ minHeight: 52, touchAction: "manipulation" }}
       >
         {pending && <Loader2 className="w-4 h-4 animate-spin" />}
-        {pending ? "Подключение…" : "Продолжить"}
+        {pending ? "Connecting…" : "Continue"}
         {!pending && <ArrowRight className="w-4 h-4" />}
       </button>
     </div>

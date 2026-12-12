@@ -7,10 +7,10 @@ import { customerPasswortAendern, customerPasswortKontoById } from "@/lib/db/cus
 
 const Schema = z.object({
   altes_passwort:    z.string().min(1),
-  neues_passwort:    z.string().min(8, "Минимум 8 символов"),
+  neues_passwort:    z.string().min(8, "At least 8 characters"),
   neues_passwort_wdh:z.string(),
 }).refine(d => d.neues_passwort === d.neues_passwort_wdh, {
-  message: "Пароли не совпадают",
+  message: "Passwords do not match",
   path:    ["neues_passwort_wdh"],
 });
 
@@ -19,7 +19,7 @@ export async function passwortAendernAction(
   formData: FormData
 ): Promise<{ ok?: boolean; fehler?: string }> {
   const session = await auth();
-  if (!session?.user?.id || session.user.role !== "customer") return { fehler: "Вы не авторизованы" };
+  if (!session?.user?.id || session.user.role !== "customer") return { fehler: "You are not signed in" };
 
   const parsed = Schema.safeParse({
     altes_passwort:    formData.get("altes_passwort"),
@@ -27,15 +27,15 @@ export async function passwortAendernAction(
     neues_passwort_wdh:formData.get("neues_passwort_wdh"),
   });
   if (!parsed.success) {
-    return { fehler: parsed.error.issues[0]?.message ?? "Неверный ввод" };
+    return { fehler: parsed.error.issues[0]?.message ?? "Invalid input" };
   }
 
   const customer = await customerPasswortKontoById(session.user.id);
-  if (!customer) return { fehler: "Аккаунт не найден" };
-  if (!customer.passwort_hash) return { fehler: "Для этого аккаунта пароль ещё не задан. Войдите прежним способом через Google или Telegram." };
+  if (!customer) return { fehler: "Account not found" };
+  if (!customer.passwort_hash) return { fehler: "No password is set for this account yet. Please sign in with Google or Telegram." };
 
   const ok = await bcrypt.compare(parsed.data.altes_passwort, customer.passwort_hash);
-  if (!ok) return { fehler: "Текущий пароль неверен" };
+  if (!ok) return { fehler: "Current password is incorrect" };
 
   const neuerHash = await bcrypt.hash(parsed.data.neues_passwort, 12);
   await customerPasswortAendern(session.user.id, neuerHash);

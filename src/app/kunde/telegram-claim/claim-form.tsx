@@ -67,7 +67,7 @@ export function ClaimForm({ token, email, vorname, chatId, username, expiresAt }
             color:      "var(--color-ink)",
           }}
         >
-          Аккаунт привязан
+          Account Connected
         </p>
         <p
           className="text-sm max-w-sm mx-auto"
@@ -78,14 +78,14 @@ export function ClaimForm({ token, email, vorname, chatId, username, expiresAt }
             lineHeight: 1.6,
           }}
         >
-          Откройте Mini-App в Telegram снова — теперь вы увидите свои заказы,
-          избранное и получите уведомления о статусе.
+          Reopen the Mini App in Telegram — you will now see your orders,
+          saved pieces, and receive real-time status notifications.
         </p>
         <Link
           href="/kunde"
           className="btn-coral btn-coral-sm inline-flex items-center gap-2 mt-2"
         >
-          В личный кабинет <ArrowRight className="w-3.5 h-3.5" />
+          Go to Account <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
     );
@@ -101,13 +101,13 @@ export function ClaimForm({ token, email, vorname, chatId, username, expiresAt }
           border:     "1px solid var(--color-line)",
         }}
       >
-        <Row label="Аккаунт" value={vorname || email} />
-        <Row label="E-mail"  value={email} />
+        <Row label="Account" value={vorname || email} />
+        <Row label="Email"   value={email} />
         <Row
           label="Telegram"
           value={username ? `@${username}` : `chat #${chatId}`}
         />
-        <Row label="Действует" value={`ещё ${expiresIn} мин`} />
+        <Row label="Expires" value={`in ${expiresIn} min`} />
       </div>
 
       <p
@@ -119,9 +119,9 @@ export function ClaimForm({ token, email, vorname, chatId, username, expiresAt }
           lineHeight: 1.6,
         }}
       >
-        После подтверждения этот Telegram-аккаунт будет привязан к вашему
-        кабинету. Вы будете получать уведомления о заказах и сможете
-        отслеживать историю прямо в Mini-App.
+        Once confirmed, this Telegram account will be linked to your gallery
+        profile. You will receive order updates and be able to view your history
+        directly in the Mini App.
       </p>
 
       {error && (
@@ -147,9 +147,9 @@ export function ClaimForm({ token, email, vorname, chatId, username, expiresAt }
         style={{ minHeight: 52, touchAction: "manipulation" }}
       >
         {pending ? (
-          <><Loader2 className="w-4 h-4 animate-spin" /> Привязываем…</>
+          <><Loader2 className="w-4 h-4 animate-spin" /> Connecting…</>
         ) : (
-          <><Send className="w-4 h-4" /> Подтвердить привязку</>
+          <><Send className="w-4 h-4" /> Confirm Connection</>
         )}
       </button>
 
@@ -158,7 +158,7 @@ export function ClaimForm({ token, email, vorname, chatId, username, expiresAt }
         className="block text-center text-[11px] uppercase font-medium hover:opacity-80 transition-opacity"
         style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
       >
-        Отмена · вернуться на сайт
+        Cancel · Return to Gallery
       </Link>
     </div>
   );

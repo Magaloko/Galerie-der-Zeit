@@ -25,7 +25,7 @@ export function ProfilFormular({ customer }: { customer: Customer }) {
             color:      "#52663F",
           }}
         >
-          <CheckCircle2 className="w-4 h-4" /> Профиль сохранён.
+          <CheckCircle2 className="w-4 h-4" /> Profile saved.
         </div>
       )}
       {state?.fehler && (
@@ -42,32 +42,32 @@ export function ProfilFormular({ customer }: { customer: Customer }) {
       )}
 
       {/* Personal data */}
-      <Section icon={User} title="Личные данные">
+      <Section icon={User} title="Personal Details">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <Input label="Имя"     name="vorname"  defaultValue={customer.vorname ?? ""}  required error={e("vorname")} />
-          <Input label="Фамилия" name="nachname" defaultValue={customer.nachname ?? ""} required error={e("nachname")} />
+          <Input label="First Name" name="vorname"  defaultValue={customer.vorname ?? ""}  required error={e("vorname")} />
+          <Input label="Last Name"  name="nachname" defaultValue={customer.nachname ?? ""} required error={e("nachname")} />
         </div>
-        <Input label="E-mail" value={customer.email ?? ""} disabled hint="E-mail изменить нельзя" />
+        <Input label="Email" value={customer.email ?? ""} disabled hint="Email address cannot be changed" />
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <Input label="Телефон" name="telefon" defaultValue={customer.telefon ?? ""} placeholder="+7 700 000 00 00" />
-          <Input label="Дата рождения" name="geburtsdatum" type="date" defaultValue={customer.geburtsdatum ?? ""} hint="Для промокода ко дню рождения" />
+          <Input label="Phone" name="telefon" defaultValue={customer.telefon ?? ""} placeholder="+43 1 000 0000" />
+          <Input label="Date of Birth" name="geburtsdatum" type="date" defaultValue={customer.geburtsdatum ?? ""} hint="For your birthday privilege" />
         </div>
       </Section>
 
       {/* Adresse */}
-      <Section icon={MapPin} title="Адрес">
-        <Input label="Улица, дом" name="strasse" defaultValue={billing.strasse ?? ""} />
+      <Section icon={MapPin} title="Address">
+        <Input label="Street &amp; House Number" name="strasse" defaultValue={billing.strasse ?? ""} />
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <Input label="Индекс" name="plz" defaultValue={billing.plz ?? ""} placeholder="050000" maxLength={6} />
+          <Input label="Postal Code" name="plz" defaultValue={billing.plz ?? ""} placeholder="1010" maxLength={10} />
           <div className="sm:col-span-2">
-            <Input label="Город" name="ort" defaultValue={billing.ort ?? ""} placeholder="Алматы" />
+            <Input label="City" name="ort" defaultValue={billing.ort ?? ""} placeholder="Vienna" />
           </div>
         </div>
-        <Input label="Страна (ISO)" name="land" defaultValue={billing.land ?? "KZ"} placeholder="KZ" />
+        <Input label="Country (ISO)" name="land" defaultValue={billing.land ?? "AT"} placeholder="AT" />
       </Section>
 
       {/* Newsletter */}
-      <Section icon={Mail} title="Рассылка">
+      <Section icon={Mail} title="Newsletter">
         <label className="flex items-start gap-3 cursor-pointer group">
           <input
             type="checkbox"
@@ -84,7 +84,7 @@ export function ProfilFormular({ customer }: { customer: Customer }) {
                 color:      "var(--color-ink)",
               }}
             >
-              Подписаться на рассылку
+              Subscribe to the gallery dispatch
             </span>
             <p
               className="text-[11px] mt-0.5"
@@ -94,14 +94,14 @@ export function ProfilFormular({ customer }: { customer: Customer }) {
                 color:      "var(--color-ink-mute)",
               }}
             >
-              Новинки + эксклюзивные промокоды
+              New arrivals &amp; private collector previews
             </p>
           </div>
         </label>
       </Section>
 
       <div className="flex justify-end">
-        <Button type="submit" loading={isPending}>Сохранить профиль</Button>
+        <Button type="submit" loading={isPending}>Save Profile</Button>
       </div>
     </form>
   );

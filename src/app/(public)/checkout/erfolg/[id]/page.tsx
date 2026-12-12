@@ -12,7 +12,7 @@ import type { Metadata } from "next";
 import { getDictionary } from "@/i18n";
 
 export const metadata: Metadata = {
-  title:  "Заказ оформлен",
+  title:  "Order Confirmed",
   robots: { index: false, follow: false },
 };
 export const dynamic = "force-dynamic";
@@ -46,7 +46,7 @@ export default async function ErfolgPage({
   const { darfCheckoutBearbeiten } = await import("@/lib/checkout/access");
   const darf = await darfCheckoutBearbeiten(order, { stripeSessionId: sp.session_id ?? null });
   if (!darf) notFound();
-  const fmt = (v: number) => formatPreisBase(v, (order.waehrung as Currency) ?? "KZT");
+  const fmt = (v: number) => formatPreisBase(v, (order.waehrung as Currency) ?? "USD");
 
   return (
     <div
@@ -78,7 +78,7 @@ export default async function ErfolgPage({
             className="text-[11px] uppercase font-medium mb-3"
             style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
           >
-            ✦ Заказ принят
+            ✦ Order Received
           </p>
           <h1
             className="mb-4"
@@ -144,7 +144,7 @@ export default async function ErfolgPage({
               className="text-[11px] uppercase font-medium"
               style={{ letterSpacing: "0.22em", color: "var(--color-ink)" }}
             >
-              Состав заказа
+              Order Summary
             </h2>
           </div>
 
@@ -245,27 +245,27 @@ export default async function ErfolgPage({
               href={`/kunde/bestellungen/${order.id}`}
               icon={Package}
               title={t.cart.zum_konto}
-              sub="Статус · история · документы"
+              sub="Status · history · documents"
               primary
             />
           )}
           <NextStepCard
             href="/kontakt"
             icon={MessageCircle}
-            title="Связаться с нами"
-            sub="WhatsApp · Telegram · Mail"
+            title="Contact Us"
+            sub="WhatsApp · Telegram · Email"
           />
           <NextStepCard
             href="/katalog"
             icon={ArrowRight}
             title={t.cart.weiter_stoebern}
-            sub="Новые поступления каждую среду"
+            sub="New arrivals curated weekly"
           />
           <NextStepCard
             href={`mailto:${order.customer_email}`}
             icon={Mail}
-            title="Письмо не пришло?"
-            sub="Проверьте «Спам» или напишите нам"
+            title="Didn't receive the email?"
+            sub="Check your spam folder or reach out to us"
             external
           />
         </section>

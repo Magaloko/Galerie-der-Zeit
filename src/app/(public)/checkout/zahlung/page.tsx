@@ -12,7 +12,7 @@ import { systemEinstellungenLaden } from "@/lib/db/system-einstellungen";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Способ оплаты",
+  title: "Payment Method",
   robots: { index: false, follow: false },
 };
 export const dynamic = "force-dynamic";
@@ -109,7 +109,7 @@ export default async function ZahlungsmethodePage({
             className="text-[11px] uppercase font-medium mb-3"
             style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
           >
-            ✦ Шаг 2 · Оплата
+            ✦ Step 2 · Payment
           </p>
           <h1
             style={{
@@ -119,7 +119,7 @@ export default async function ZahlungsmethodePage({
               lineHeight: 1,
             }}
           >
-            Выберите способ <em className="font-italic" style={{ color: "var(--color-coral)", fontStyle: "italic" }}>оплаты</em>.
+            Choose your <em className="font-italic" style={{ color: "var(--color-coral)", fontStyle: "italic" }}>payment method</em>.
           </h1>
           <p
             className="mt-4 text-sm"
@@ -129,20 +129,20 @@ export default async function ZahlungsmethodePage({
               color:      "var(--color-ink-soft)",
             }}
           >
-            {available.length} способ{available.length === 1 ? "" : "ов"} доступн{available.length === 1 ? "" : "о"} для вашей суммы и страны доставки.
+            {available.length} payment {available.length === 1 ? "method" : "methods"} available for your order total and shipping destination.
           </p>
         </header>
 
         <MethodPicker
           orderId={order.id}
           totalCents={order.total_cents}
-          waehrung={order.waehrung ?? "KZT"}
+          waehrung={order.waehrung ?? "USD"}
           methods={available.map(m => ({
             method:   m.method,
             icon:     m.icon,
             endpoint: m.endpoint,
-            title:    m.labels.title[locale]  ?? m.labels.title.ru,
-            sub:      m.labels.sub[locale]    ?? m.labels.sub.ru,
+            title:    m.labels.title[locale]  ?? m.labels.title.en ?? m.labels.title.ru,
+            sub:      m.labels.sub[locale]    ?? m.labels.sub.en ?? m.labels.sub.ru,
           }))}
           locale={locale}
           loyalty={loyalty ? {

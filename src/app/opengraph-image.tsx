@@ -11,7 +11,7 @@ import { ImageResponse } from "next/og";
  * ────────────────────────────────────────────────────────────────────────── */
 
 export const runtime     = "edge";
-export const alt         = "Galerie der Zeit — Винтажные сокровища с историей";
+export const alt         = "Galerie der Zeit — Curated Vintage Finds with History";
 export const size        = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -95,7 +95,7 @@ export default async function OpengraphImage() {
             display:       "flex",
           }}
         >
-          Винтаж с историей. Изящество вне времени.
+          Vintage with history. Timeless elegance.
         </div>
       </div>
     ),

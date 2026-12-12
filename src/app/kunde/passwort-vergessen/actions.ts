@@ -14,7 +14,7 @@ export async function passwortVergessenAction(
 ): Promise<{ ok?: boolean; fehler?: string }> {
   const email = String(formData.get("email") ?? "").trim().toLowerCase();
   if (!z.string().email().safeParse(email).success) {
-    return { fehler: "Некорректный e-mail" };
+    return { fehler: "Invalid email address" };
   }
 
   const customer = await customerByEmail(email);
@@ -25,7 +25,7 @@ export async function passwortVergessenAction(
       const url = siteUrl(`/kunde/passwort-neu?token=${token}`);
       sendEmail({
         to: [{ email, name: customer.vorname ?? email }],
-        subject: "Сброс пароля — Galerie der Zeit",
+        subject: "Password Reset — Galerie der Zeit",
         htmlContent: passwortResetMail(customer.vorname ?? "", url),
         tags: ["password-reset"],
       }).catch(err => console.error("[PW-Reset] Brevo:", err));
@@ -40,7 +40,7 @@ const NeuesPasswortSchema = z.object({
   neues_passwort: z.string().min(8),
   wdh:            z.string(),
 }).refine(d => d.neues_passwort === d.wdh, {
-  message: "Пароли не совпадают",
+  message: "Passwords do not match",
   path:    ["wdh"],
 });
 
@@ -54,12 +54,12 @@ export async function passwortNeuSetzenAction(
     wdh:            formData.get("wdh"),
   });
   if (!parsed.success) {
-    return { fehler: parsed.error.issues[0]?.message ?? "Неверный ввод" };
+    return { fehler: parsed.error.issues[0]?.message ?? "Invalid input" };
   }
 
   const hash = await bcrypt.hash(parsed.data.neues_passwort, 12);
   const ok   = await passwortResetEinloesen(parsed.data.token, hash);
-  if (!ok) return { fehler: "Ссылка недействительна или истекла. Запросите новую." };
+  if (!ok) return { fehler: "This link is invalid or has expired. Please request a new one." };
 
   return { ok: true };
 }

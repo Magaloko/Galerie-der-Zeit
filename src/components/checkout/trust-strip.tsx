@@ -11,10 +11,10 @@ import { ShieldCheck, RotateCcw, Headphones, Truck } from "lucide-react";
  * ────────────────────────────────────────────────────────────────────────── */
 
 const ITEMS = [
-  { icon: ShieldCheck, label: "Безопасная оплата", sub: "SSL · 3D-Secure" },
-  { icon: RotateCcw,   label: "Возврат 14 дней",    sub: "Без вопросов"   },
-  { icon: Truck,       label: "Доставка по СНГ",    sub: "Kazpost · СДЭК"  },
-  { icon: Headphones,  label: "Поддержка",         sub: "WhatsApp · Mail" },
+  { icon: ShieldCheck, label: "Secure Payment",     sub: "SSL · 3D-Secure"      },
+  { icon: RotateCcw,   label: "14-Day Returns",     sub: "Hassle-free"          },
+  { icon: Truck,       label: "Worldwide Shipping", sub: "Insured & tracked"    },
+  { icon: Headphones,  label: "Concierge Support",  sub: "WhatsApp · Email"     },
 ];
 
 export function TrustStrip() {

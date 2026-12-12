@@ -16,7 +16,7 @@ export function B2bAntragsFormular({
     <form action={formAction} className="space-y-4">
       {state?.ok && (
         <div className="flex items-center gap-2 p-3 bg-vintage-sage/10 border border-vintage-sage/30 text-vintage-forest text-sm font-sans" style={{ borderRadius: "var(--radius-vintage)" }}>
-          <CheckCircle2 className="w-4 h-4" /> Заявка отправлена. Мы свяжемся с вами в течение 1–2 рабочих дней.
+          <CheckCircle2 className="w-4 h-4" /> Application submitted. We will get back to you within 1–2 business days.
         </div>
       )}
       {state?.fehler && (
@@ -24,10 +24,10 @@ export function B2bAntragsFormular({
           <AlertCircle className="w-4 h-4" /> {state.fehler}
         </div>
       )}
-      <Input label="Название компании" name="company_name" defaultValue={initial.company_name} required />
-      <Input label="БИН / ИИН" name="ust_id" defaultValue={initial.ust_id} placeholder="123456789012" hint="Если нет БИН — укажите комментарий ниже" />
-      <Textarea label="Комментарий (если нет БИН)" name="company_note" defaultValue={initial.company_note} rows={3} placeholder="например: ИП, спецналоговый режим, № свидетельства ..." />
-      <Button type="submit" loading={isPending}>Отправить заявку</Button>
+      <Input label="Company Name" name="company_name" defaultValue={initial.company_name} required />
+      <Input label="VAT / Tax ID" name="ust_id" defaultValue={initial.ust_id} placeholder="ATU12345678" hint="If you do not have a VAT ID, please add a note below" />
+      <Textarea label="Notes (if no VAT ID)" name="company_note" defaultValue={initial.company_note} rows={3} placeholder="e.g. Interior design studio, sole proprietor, registration number..." />
+      <Button type="submit" loading={isPending}>Submit Application</Button>
     </form>
   );
 }

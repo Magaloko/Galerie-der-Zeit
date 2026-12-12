@@ -16,7 +16,7 @@ export function PasswordForm({ hasPassword }: { hasPassword: boolean }) {
           className="text-[11px] uppercase font-medium mb-2"
           style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
         >
-          ✦ Безопасность
+          ✦ Security
         </p>
         <h1
           className="flex items-center gap-3"
@@ -28,13 +28,13 @@ export function PasswordForm({ hasPassword }: { hasPassword: boolean }) {
           }}
         >
           <Lock className="w-6 h-6" style={{ color: "var(--color-coral)" }} />
-          Сменить пароль
+          Change Password
         </h1>
       </header>
 
       {!hasPassword ? (
         <p className="p-6 text-sm" role="status">
-          Для этого аккаунта пароль ещё не задан. Войдите прежним способом через Google или Telegram.
+          No password has been set for this account yet. Please continue signing in with Google or Telegram.
         </p>
       ) : <form
         action={formAction}
@@ -50,7 +50,7 @@ export function PasswordForm({ hasPassword }: { hasPassword: boolean }) {
               color:      "#52663F",
             }}
           >
-            <CheckCircle2 className="w-4 h-4" /> Пароль успешно изменён.
+            <CheckCircle2 className="w-4 h-4" /> Password updated successfully.
           </div>
         )}
         {state?.fehler && (
@@ -66,12 +66,12 @@ export function PasswordForm({ hasPassword }: { hasPassword: boolean }) {
           </div>
         )}
 
-        <Input label="Текущий пароль"   name="altes_passwort"      type="password" required autoComplete="current-password" />
-        <Input label="Новый пароль"     name="neues_passwort"      type="password" required autoComplete="new-password" hint="Минимум 8 символов" />
-        <Input label="Повторите"         name="neues_passwort_wdh" type="password" required autoComplete="new-password" />
+        <Input label="Current Password" name="altes_passwort"      type="password" required autoComplete="current-password" />
+        <Input label="New Password"     name="neues_passwort"      type="password" required autoComplete="new-password" hint="At least 8 characters" />
+        <Input label="Confirm Password" name="neues_passwort_wdh" type="password" required autoComplete="new-password" />
 
         <Button type="submit" loading={isPending} className="w-full justify-center">
-          Обновить пароль
+          Update Password
         </Button>
       </form>}
     </div>

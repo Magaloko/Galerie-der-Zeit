@@ -34,29 +34,29 @@ export async function loyaltyImCheckoutAnwenden(
     points:   formData.get("points"),
   });
   if (!parsed.success) {
-    return { ok: false, error: "Ungültige Eingabe" };
+    return { ok: false, error: "Invalid input" };
   }
 
   const { order_id, points } = parsed.data;
 
   const order = await orderById(order_id);
   if (!order || order.status !== "pending") {
-    return { ok: false, error: "Bestellung nicht verfügbar" };
+    return { ok: false, error: "Order is not available" };
   }
 
   // IDOR-Schutz
   if (!(await darfCheckoutBearbeiten(order))) {
-    return { ok: false, error: "Zugriff verweigert" };
+    return { ok: false, error: "Access denied" };
   }
 
   if (!order.customer_id) {
-    return { ok: false, error: "Gastbestellungen können keine Punkte einlösen" };
+    return { ok: false, error: "Guest orders cannot redeem loyalty points" };
   }
 
   const settings = await loyaltySettingsLaden();
 
   if (points > 0 && points < settings.min_points_redeem) {
-    return { ok: false, error: `Mindestens ${settings.min_points_redeem} Punkte erforderlich` };
+    return { ok: false, error: `Minimum ${settings.min_points_redeem} points required` };
   }
 
   // Loyalty-Rabatt und Provider-Claim konkurrieren auf derselben Order-Zeile.
@@ -68,21 +68,21 @@ export async function loyaltyImCheckoutAnwenden(
     const customer = (await client.query<{ loyalty_points: number }>(
       `SELECT loyalty_points FROM sebo.customers WHERE id = $1 FOR UPDATE`, [order.customer_id],
     )).rows[0];
-    if (!customer) return { ok: false, error: "Kunde nicht gefunden" } as const;
+    if (!customer) return { ok: false, error: "Customer not found" } as const;
     const current = (await client.query<{ subtotal_cents: number }>(
       `SELECT subtotal_cents FROM sebo.orders WHERE id = $1 AND customer_id = $2
        AND status = 'pending' AND payment_method IS NULL FOR UPDATE`, [order_id, order.customer_id],
     )).rows[0];
-    if (!current) return { ok: false, error: "Zahlungsart wurde bereits gewählt; Rabatt kann nicht mehr geändert werden" } as const;
+    if (!current) return { ok: false, error: "Payment method already selected; discount can no longer be changed" } as const;
     const reserved = (await client.query<{ points: number }>(
       `SELECT COALESCE(SUM(pending_loyalty_points), 0)::integer AS points FROM sebo.orders
        WHERE customer_id = $1 AND id <> $2 AND status NOT IN ('cancelled', 'refunded')
          AND loyalty_points_redeemed = 0`, [order.customer_id, order_id],
     )).rows[0].points;
     const available = Math.max(0, customer.loyalty_points - reserved);
-    if (points > available) return { ok: false, error: "Nicht genügend unreservierte Punkte" } as const;
+    if (points > available) return { ok: false, error: "Insufficient available points" } as const;
     const applyPoints = Math.min(points, loyaltyMaxEinloesbarePunkte(current.subtotal_cents, available, settings));
-    if (applyPoints > 0 && applyPoints < settings.min_points_redeem) return { ok: false, error: "Nicht genügend einlösbare Punkte" } as const;
+    if (applyPoints > 0 && applyPoints < settings.min_points_redeem) return { ok: false, error: "Insufficient redeemable points" } as const;
     const rabattCents = loyaltyRabattCentsFuerPunkte(applyPoints, settings);
     const updated = await client.query<{ total_cents: number }>(
     `UPDATE sebo.orders
@@ -97,7 +97,7 @@ export async function loyaltyImCheckoutAnwenden(
      RETURNING total_cents`,
     [applyPoints, rabattCents, order_id],
     );
-    if (updated.rowCount !== 1) return { ok: false, error: "Bestellung nicht mehr verfügbar" } as const;
+    if (updated.rowCount !== 1) return { ok: false, error: "Order is no longer available" } as const;
     return {
     ok: true,
     rabattCents,
@@ -124,6 +124,6 @@ export async function loyaltyNachBezahlungEinloesen(orderId: string): Promise<vo
     orderId,
     points: order.pending_loyalty_points ?? 0,
     rabattCents: order.loyalty_discount_cents ?? 0,
-    description: `Im Checkout eingelöst für Bestellung ${orderId.slice(0, 8)}`,
+    description: `Redeemed at checkout for order ${orderId.slice(0, 8)}`,
   });
 }

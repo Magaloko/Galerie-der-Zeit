@@ -18,7 +18,7 @@ export default function PasswortNeuPage() {
 
   if (state?.ok) {
     return (
-      <AuthShell eyebrow="Безопасность" titel="Пароль установлен">
+      <AuthShell eyebrow="Security" titel="Password Updated">
         <div className="text-center space-y-4">
           <div
             className="inline-flex items-center justify-center"
@@ -40,13 +40,13 @@ export default function PasswortNeuPage() {
               color:      "var(--color-ink-soft)",
             }}
           >
-            Теперь вы можете войти с новым паролем.
+            You can now sign in with your new password.
           </p>
           <Link
             href="/kunde/anmelden"
             className="btn-coral btn-coral-sm inline-flex items-center gap-2"
           >
-            Войти <ArrowRight className="w-3.5 h-3.5" />
+            Sign In <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
       </AuthShell>
@@ -54,7 +54,7 @@ export default function PasswortNeuPage() {
   }
 
   return (
-    <AuthShell eyebrow="Безопасность" titel="Новый пароль">
+    <AuthShell eyebrow="Security" titel="New Password">
       <form action={formAction} className="space-y-5">
         <input type="hidden" name="token" value={token} />
 
@@ -81,20 +81,20 @@ export default function PasswortNeuPage() {
             }}
           >
             <AlertCircle className="w-4 h-4 shrink-0" />
-            Токен отсутствует в ссылке. Запросите новое письмо для сброса.
+            Reset token is missing from the link. Please request a new password reset email.
           </div>
         )}
 
         <Input
-          label="Новый пароль"
+          label="New Password"
           name="neues_passwort"
           type="password"
           required
           autoComplete="new-password"
-          hint="Минимум 8 символов"
+          hint="At least 8 characters"
         />
         <Input
-          label="Повторите"
+          label="Confirm Password"
           name="wdh"
           type="password"
           required
@@ -108,7 +108,7 @@ export default function PasswortNeuPage() {
           className="w-full justify-center"
           size="lg"
         >
-          Установить пароль
+          Set Password
         </Button>
       </form>
     </AuthShell>

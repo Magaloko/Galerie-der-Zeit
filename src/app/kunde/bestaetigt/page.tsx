@@ -4,7 +4,7 @@ import { emailConfirmationEinloesen, customerPasswortKontoById } from "@/lib/db/
 import { AuthShell } from "@/components/auth/auth-shell";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "E-mail подтверждён" };
+export const metadata: Metadata = { title: "Email Verified" };
 export const dynamic = "force-dynamic";
 
 export default async function BestaetigtPage({
@@ -18,15 +18,15 @@ export default async function BestaetigtPage({
 
   return (
     <AuthShell
-      eyebrow={ok ? "Подтверждение" : "Ошибка"}
-      titel={ok ? "E-mail подтверждён!" : "Ссылка недействительна"}
+      eyebrow={ok ? "Confirmation" : "Error"}
+      titel={ok ? "Email Verified!" : "Invalid Link"}
       footer={
         <Link
           href="/"
           className="text-[11px] uppercase font-medium hover:opacity-80 transition-opacity"
           style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
         >
-          ← На главную
+          ← Back to Gallery
         </Link>
       }
     >
@@ -59,9 +59,9 @@ export default async function BestaetigtPage({
         >
           {ok
             ? passwordless
-              ? "E-mail привязан к вашему профилю в Telegram. Для входа на сайте задайте пароль по ссылке ниже."
-              : "Ваш аккаунт активирован. Теперь вы можете войти."
-            : "Ссылка подтверждения недействительна или истекла. Пожалуйста, зарегистрируйтесь снова или запросите новое письмо."
+              ? "Your email has been linked to your Telegram profile. To sign in on the website, set a password using the link below."
+              : "Your account is now active. You may sign in below."
+            : "This verification link is invalid or has expired. Please register again or request a new confirmation email."
           }
         </p>
 
@@ -69,7 +69,7 @@ export default async function BestaetigtPage({
           href={ok ? passwordless ? "/kunde/passwort-vergessen" : "/kunde/anmelden" : "/kunde/registrieren"}
           className="btn-coral btn-coral-sm inline-flex items-center gap-2 mt-2"
         >
-          {ok ? passwordless ? "Задать пароль для сайта" : "Войти" : "Зарегистрироваться"} <ArrowRight className="w-3.5 h-3.5" />
+          {ok ? passwordless ? "Set Website Password" : "Sign In" : "Create Account"} <ArrowRight className="w-3.5 h-3.5" />
         </Link>
       </div>
     </AuthShell>

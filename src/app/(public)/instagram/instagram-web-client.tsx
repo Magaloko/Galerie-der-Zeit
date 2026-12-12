@@ -29,7 +29,7 @@ const TYP_LABEL: Record<WebPost["typ"], string> = {
   p:     "Post",
   reel:  "Reel",
   tv:    "IGTV",
-  story: "Сторис",
+  story: "Story",
 };
 
 function typIcon(typ: WebPost["typ"]) {
@@ -63,7 +63,7 @@ export function InstagramWebClient({ posts }: { posts: WebPost[] }) {
   if (posts.length === 0) {
     return (
       <p className="text-center text-vintage-dust font-sans py-16">
-        В этой категории пока нет постов.
+        No posts in this category yet.
       </p>
     );
   }
@@ -94,7 +94,7 @@ export function InstagramWebClient({ posts }: { posts: WebPost[] }) {
 
 function productLinkLabel(post: WebPost): string {
   const name = post.produkt_name?.trim() || post.titel?.trim();
-  return name ? `К товару: ${name}` : "Посмотреть товар";
+  return name ? `View piece: ${name}` : "View piece";
 }
 
 function GridTile({ post, onOpen }: { post: WebPost; onOpen: () => void }) {
@@ -106,7 +106,7 @@ function GridTile({ post, onOpen }: { post: WebPost; onOpen: () => void }) {
       onClick={onOpen}
       className="group relative block w-full overflow-hidden border border-vintage-sand/25 bg-vintage-brown text-left"
       style={{ aspectRatio: "1/1", borderRadius: "var(--radius-card)" }}
-      aria-label={post.titel ? `Открыть ${post.titel}` : `Открыть Instagram ${post.shortcode}`}
+      aria-label={post.titel ? `Open ${post.titel}` : `Open Instagram ${post.shortcode}`}
     >
       {post.bild_url ? (
         <>
@@ -189,7 +189,7 @@ function DetailDialog({ post, onClose }: { post: WebPost; onClose: () => void })
             type="button"
             onClick={onClose}
             className="flex h-9 w-9 items-center justify-center text-vintage-cream/70 transition-colors hover:text-white"
-            aria-label="Закрыть"
+            aria-label="Close"
           >
             <X className="h-5 w-5" />
           </button>
@@ -237,7 +237,7 @@ function DetailDialog({ post, onClose }: { post: WebPost; onClose: () => void })
                 className="btn-coral btn-coral-sm w-full"
               >
                 <ExternalLink className="h-4 w-4" />
-                Открыть в Instagram
+                Open on Instagram
               </a>
 
               {post.produkt_slug && (

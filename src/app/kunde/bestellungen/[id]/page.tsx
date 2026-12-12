@@ -10,16 +10,16 @@ import {
 import type { Metadata } from "next";
 import type { OrderStatus } from "@/types/commerce";
 
-export const metadata: Metadata = { title: "Детали заказа" };
+export const metadata: Metadata = { title: "Order Details" };
 export const dynamic = "force-dynamic";
 
 const STATUS_META: Record<OrderStatus, { label: string; color: string }> = {
-  pending:   { label: "Ожидает оплаты", color: "#C9A84C" },
-  paid:      { label: "Оплачен",         color: "#7A8B6F" },
-  fulfilled: { label: "Отправлен",       color: "#52663F" },
-  completed: { label: "Завершён",        color: "#52663F" },
-  cancelled: { label: "Отменён",         color: "var(--color-ink-mute)" },
-  refunded:  { label: "Возврат",         color: "var(--color-coral-deep, #A53E26)" },
+  pending:   { label: "Awaiting Payment", color: "#C9A84C" },
+  paid:      { label: "Paid",             color: "#7A8B6F" },
+  fulfilled: { label: "Shipped",          color: "#52663F" },
+  completed: { label: "Completed",        color: "#52663F" },
+  cancelled: { label: "Cancelled",        color: "var(--color-ink-mute)" },
+  refunded:  { label: "Refunded",         color: "var(--color-coral-deep, #A53E26)" },
 };
 
 export default async function BestelldetailPage({
@@ -34,7 +34,7 @@ export default async function BestelldetailPage({
   if (order.customer_id !== session.user.id) notFound();  // Ownership-Check
 
   const meta = STATUS_META[order.status] ?? { label: order.status, color: "var(--color-ink-mute)" };
-  const fmt = (v: number) => formatPreisBase(v, (order.waehrung as Currency) ?? "KZT");
+  const fmt = (v: number) => formatPreisBase(v, (order.waehrung as Currency) ?? "USD");
 
   return (
     <div className="max-w-5xl space-y-6">
@@ -47,7 +47,7 @@ export default async function BestelldetailPage({
           href="/kunde/bestellungen"
           className="flex items-center gap-1 transition-colors hover:text-[var(--color-coral)]"
         >
-          <ChevronLeft className="w-3 h-3" /> Мои заказы
+          <ChevronLeft className="w-3 h-3" /> My Orders
         </Link>
         <span style={{ color: "var(--color-line)" }}>/</span>
         <span className="font-mono" style={{ letterSpacing: "0.04em", color: "var(--color-ink)" }}>
@@ -62,7 +62,7 @@ export default async function BestelldetailPage({
             className="text-[11px] uppercase font-medium mb-2"
             style={{ letterSpacing: "0.28em", color: "var(--color-coral)" }}
           >
-            ✦ Детали заказа
+            ✦ Order Details
           </p>
           <h1
             className="font-mono"
@@ -85,7 +85,7 @@ export default async function BestelldetailPage({
             }}
           >
             <Calendar className="w-3.5 h-3.5 not-italic" />
-            {new Date(order.erstellt_am).toLocaleDateString("ru-RU", {
+            {new Date(order.erstellt_am).toLocaleDateString("en-US", {
               day: "numeric", month: "long", year: "numeric",
             })}
           </p>
@@ -115,7 +115,7 @@ export default async function BestelldetailPage({
             style={{ letterSpacing: "0.22em", color: "var(--color-ink)" }}
           >
             <Package className="w-3.5 h-3.5" style={{ color: "var(--color-coral)" }} />
-            Состав заказа
+            Order Items
           </h2>
 
           <ul className="divide-y" style={{ borderColor: "var(--color-line)" }}>
@@ -180,11 +180,11 @@ export default async function BestelldetailPage({
 
           {/* Totals */}
           <div className="space-y-1.5 text-sm pt-4 mt-2" style={{ borderTop: "1px solid var(--color-line)" }}>
-            <Row label="Промежуточная сумма" value={fmt(order.subtotal_cents / 100)} />
+            <Row label="Subtotal" value={fmt(order.subtotal_cents / 100)} />
             {order.rabatt_cents > 0 && (
-              <Row label="Скидка" value={`− ${fmt(order.rabatt_cents / 100)}`} color="var(--color-coral)" />
+              <Row label="Discount" value={`− ${fmt(order.rabatt_cents / 100)}`} color="var(--color-coral)" />
             )}
-            <Row label="включая НДС" value={fmt(order.tax_total_cents / 100)} muted />
+            <Row label="incl. VAT" value={fmt(order.tax_total_cents / 100)} muted />
 
             <div
               className="flex items-baseline justify-between pt-3 mt-2"
@@ -194,7 +194,7 @@ export default async function BestelldetailPage({
                 className="text-[11px] uppercase font-medium"
                 style={{ letterSpacing: "0.22em", color: "var(--color-ink-soft)" }}
               >
-                Итого
+                Total
               </span>
               <span
                 style={{
@@ -221,7 +221,7 @@ export default async function BestelldetailPage({
               className="text-[10px] uppercase font-medium mb-2"
               style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
             >
-              Статус
+              Status
             </p>
             <p
               style={{
@@ -242,9 +242,9 @@ export default async function BestelldetailPage({
                   color:      "var(--color-ink-mute)",
                 }}
               >
-                Оплачено{" "}
+                Paid on{" "}
                 <span style={{ color: "var(--color-ink-soft)", fontStyle: "normal" }}>
-                  {new Date(order.bezahlt_am).toLocaleDateString("ru-RU")}
+                  {new Date(order.bezahlt_am).toLocaleDateString("en-US")}
                 </span>
               </p>
             )}
@@ -261,10 +261,10 @@ export default async function BestelldetailPage({
                 style={{ letterSpacing: "0.22em", color: "var(--color-ink-mute)" }}
               >
                 <Truck className="w-3 h-3" style={{ color: "var(--color-coral)" }} />
-                Отслеживание
+                Tracking
               </p>
               <p className="text-sm">{shipmentCarrierLabel(order.tracking_carrier)}</p>
-              {order.versendet_am && <p className="text-xs">Отправлено: {new Date(order.versendet_am).toLocaleDateString('ru-RU')}</p>}
+              {order.versendet_am && <p className="text-xs">Shipped: {new Date(order.versendet_am).toLocaleDateString("en-US")}</p>}
               <p
                 className="font-mono text-sm break-all"
                 style={{ color: "var(--color-ink)" }}
@@ -279,7 +279,7 @@ export default async function BestelldetailPage({
                   className="inline-flex items-center gap-1 mt-2 text-xs transition-colors hover:text-[var(--color-coral)]"
                   style={{ color: "var(--color-ink-soft)" }}
                 >
-                  Отследить посылку <ExternalLink className="w-3 h-3" />
+                  Track Shipment <ExternalLink className="w-3 h-3" />
                 </a>
               )}
             </div>
@@ -299,7 +299,7 @@ export default async function BestelldetailPage({
                 className="text-sm"
                 style={{ fontFamily: "var(--font-display)", color: "var(--color-ink)" }}
               >
-                Счёт-фактура
+                Invoice
               </span>
             </div>
             <ExternalLink className="w-3.5 h-3.5 opacity-40" style={{ color: "var(--color-ink)" }} />

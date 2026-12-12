@@ -18,13 +18,13 @@ export type ClaimActionResult =
  */
 export async function claimBestaetigenAction(token: string): Promise<ClaimActionResult> {
   if (!token || token.length < 16) {
-    return { ok: false, error: "Токен отсутствует или некорректный." };
+    return { ok: false, error: "Token is missing or invalid." };
   }
   const customerId = await claimBestaetigen(token);
   if (!customerId) {
     return {
       ok: false,
-      error: "Не удалось подтвердить. Если сейчас обрабатывается оплата, дождитесь её завершения и повторите. Иначе запросите новую ссылку или свяжитесь с куратором.",
+      error: "Could not confirm connection. If a payment is currently being processed, please wait a moment and try again. Otherwise, request a new link or contact our concierge.",
     };
   }
   return { ok: true, customerId };
