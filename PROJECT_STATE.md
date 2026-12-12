@@ -2,7 +2,7 @@
 
 ## Initial Fork & English / USD Localization — 11 December 2026
 
-2026-12-11 20:55 UTC · (initial commit) · Independent English-language clone **Galerie der Zeit** (`galerie-der-zeit`) created from the verified Galerie du Temps baseline:
+2026-12-12 01:55 UTC · `31b772f` · Initial push to `https://github.com/Magaloko/Galerie-der-Zeit` — independent English-language clone **Galerie der Zeit** (`galerie-der-zeit`) created from the verified Galerie du Temps baseline:
 - **Repository & Identity:** Clean standalone repository at `C:\Users\Mo\Documents\galerie-der-zeit` (`package.json` name `galerie-der-zeit`, `.githooks` active, own fresh PostgreSQL database & empty catalog).
 - **Brand, Locale & Currency:** Rebranded from Galerie du Temps (`GDT`) to **Galerie der Zeit** (`GDZ`), default locale `en`, default currency `USD` (`en-US`), shipping from Vienna / Europe worldwide.
 - **Full 1:1 Surface Scope:** Public storefront (Vintage Home, Catalog, Product Detail Passport, Journal, About, Links, Contact, Shipping, Cart, Legal), Telegram Mini App (`/tg/*`) & Bot, Admin (`/admin/*`) & Mobile Operator App (`/app/*`).
