@@ -1,5 +1,9 @@
 ﻿# PROJECT_STATE — Galerie der Zeit
 
+## Live Domain `zeit.apps.dadakaev.tech` Configured — 16 December 2026
+
+2026-12-16 14:36 UTC · (this commit) · Set production domain to `https://zeit.apps.dadakaev.tech` across `.env.example`, `COOLIFY_SETUP.md`, and `src/lib/site-url.ts` build-phase fallback.
+
 ## Brand Logos, PWA Icons, Secondary Pages & Coolify Guide — 12 December 2026
 
 2026-12-12 02:04 UTC · (this commit) · Final launch polish for **Galerie der Zeit**:

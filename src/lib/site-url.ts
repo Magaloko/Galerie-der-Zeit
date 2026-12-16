@@ -50,7 +50,7 @@ function resolveSiteUrl(): string {
     // hat keine ENV-Vars. Stattdessen Placeholder zurückgeben.
     // Runtime in production wird trotzdem hart erkannt (NEXT_PHASE unset).
     if (process.env.NEXT_PHASE === "phase-production-build") {
-      return "https://galeriederzeit.com";
+      return "https://zeit.apps.dadakaev.tech";
     }
     if (process.env.NODE_ENV === "production") {
       // Hard-Error in Production. Das ist absichtlich laut — sonst gehen
@@ -71,9 +71,9 @@ function resolveSiteUrl(): string {
 
 /**
  * Convenience-Helper: vollständige URL bauen mit Pfad.
- *   siteUrl("/katalog")         → "https://galeriederzeit.com/katalog"
- *   siteUrl("/api/x?a=1")       → "https://galeriederzeit.com/api/x?a=1"
- *   siteUrl()                   → "https://galeriederzeit.com"
+ *   siteUrl("/katalog")         → "https://zeit.apps.dadakaev.tech/katalog"
+ *   siteUrl("/api/x?a=1")       → "https://zeit.apps.dadakaev.tech/api/x?a=1"
+ *   siteUrl()                   → "https://zeit.apps.dadakaev.tech"
  */
 export function siteUrl(pfad = ""): string {
   if (!pfad) return getSiteUrl();

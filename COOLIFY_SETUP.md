@@ -15,8 +15,8 @@ Configure these in **Coolify → Application → Environment Variables**.
 | `NODE_ENV` | `production` |
 | `DATABASE_URL` | `postgresql://<user>:<password>@<host>:5432/galerie_der_zeit` |
 | `NEXTAUTH_SECRET` | Random 32+ char secret (`npm run db:generate-secret` or `openssl rand -base64 32`) |
-| `NEXTAUTH_URL` | `https://galeriederzeit.com` (public origin for auth callbacks) |
-| `NEXT_PUBLIC_SITE_URL` | `https://galeriederzeit.com` (canonical URL, metadataBase, JSON-LD, email links; **Build-Time + Runtime**) |
+| `NEXTAUTH_URL` | `https://zeit.apps.dadakaev.tech` (public origin for auth callbacks) |
+| `NEXT_PUBLIC_SITE_URL` | `https://zeit.apps.dadakaev.tech` (canonical URL, metadataBase, JSON-LD, email links; **Build-Time + Runtime**) |
 | `NEXT_PUBLIC_DEFAULT_LANGUAGE` | `en` |
 | `NEXT_PUBLIC_DEFAULT_CURRENCY` | `USD` |
 | `NEXT_PUBLIC_DEFAULT_COUNTRY` | `US` (or `AT`) |
@@ -39,7 +39,7 @@ Configure these in **Coolify → Application → Environment Variables**.
 | --- | --- |
 | `STRIPE_SECRET_KEY` | `sk_live_...` |
 | `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY` | `pk_live_...` (**Build-Time + Runtime**) |
-| `STRIPE_WEBHOOK_SECRET` | `whsec_...` (Stripe webhook endpoint: `https://galeriederzeit.com/api/webhooks/stripe`) |
+| `STRIPE_WEBHOOK_SECRET` | `whsec_...` (Stripe webhook endpoint: `https://zeit.apps.dadakaev.tech/api/webhooks/stripe`) |
 | `EMAIL_PROVIDER` | `resend` (recommended) or `brevo` |
 | `EMAIL_FROM` | `noreply@galeriederzeit.com` (must be verified in provider DNS) |
 | `EMAIL_FROM_NAME` | `Galerie der Zeit` |
